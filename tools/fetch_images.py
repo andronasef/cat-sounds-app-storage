@@ -83,6 +83,22 @@ def unsplash_ok(item):
 
 # ---------- http ----------
 
+class _HttpsRedirect(urllib.request.HTTPRedirectHandler):
+    """Redirects stay on https, and the API key (Authorization) never leaves its host."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        new = urllib.parse.urlparse(newurl)
+        if new.scheme != "https":
+            raise Skip("redirect to non-https")
+        r = super().redirect_request(req, fp, code, msg, headers, newurl)
+        if r is not None and new.hostname != urllib.parse.urlparse(req.full_url).hostname:
+            r.remove_header("Authorization")
+        return r
+
+
+_opener = urllib.request.build_opener(_HttpsRedirect)
+
+
 def http(url, headers=None, limit=MAX_DOWNLOAD, wait=False):
     if wait:
         gap = 1.0 - (time.time() - _last_call[0])
@@ -94,7 +110,7 @@ def http(url, headers=None, limit=MAX_DOWNLOAD, wait=False):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", **(headers or {})})
     for attempt in (0, 1):
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with _opener.open(req, timeout=30) as r:
                 data = r.read(limit + 1)
             break
         except urllib.error.HTTPError as e:
@@ -627,6 +643,17 @@ def selftest():
            dict(good_v, labels=[{"id": "dog", "conf": 0.9}]),
            dict(good_v, labels=[{"id": "cat", "conf": 0.9}, {"id": "tiger", "conf": 0.5}])]
     res.append(ok(vision_verdict(good_v, ["cat"]) is None and all(vision_verdict(b, ["cat"]) for b in bad), "vision verdict accepts cat, rejects face/small/text/people/other"))
+    h = _HttpsRedirect()
+    r0 = urllib.request.Request("https://api.example/x", headers={"Authorization": "k"})
+    same = h.redirect_request(r0, None, 302, "Found", {}, "https://api.example/y")
+    other = h.redirect_request(r0, None, 302, "Found", {}, "https://cdn.example/y")
+    try:
+        h.redirect_request(r0, None, 302, "Found", {}, "http://api.example/y")
+        plain = False
+    except Skip:
+        plain = True
+    res.append(ok(plain and same.has_header("Authorization") and not other.has_header("Authorization"),
+                  "redirects must be https; Authorization is dropped on another host"))
     skipped = 0
     for out in ("", "\n", "not json", '{"path": "x", "error": "unreadable"}'):
         try:
