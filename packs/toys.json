@@ -17,5 +17,331 @@
     "pt-BR": "Brinquedos",
     "ru-RU": "Игрушки"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "toys-paper-bag",
+      "file": "sounds/toys/paper-bag.mp3",
+      "duration_ms": 3298,
+      "titles": {
+        "en": "Paper Bag",
+        "en-US": "Paper Bag",
+        "ar-EG": "كيس ورقي",
+        "de-DE": "Papiertüte",
+        "es-ES": "Bolsa de papel",
+        "fil-PH": "Supot na Papel",
+        "fr-FR": "Sac en papier",
+        "hi-IN": "कागज़ का थैला",
+        "id-ID": "Kantong Kertas",
+        "pt-BR": "Sacola de papel",
+        "ru-RU": "Бумажный пакет"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Objects/OBJECTS/BAG/OBJBag-Blue%20Snowball%20Microphone%2C%20CU_Paper%2C%20Rummage%20Through_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "toys-cardboard-box",
+      "file": "sounds/toys/cardboard-box.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Cardboard Box",
+        "en-US": "Cardboard Box",
+        "ar-EG": "صندوق كرتون",
+        "de-DE": "Pappkarton",
+        "es-ES": "Caja de cartón",
+        "fil-PH": "Kahon na Karton",
+        "fr-FR": "Boîte en carton",
+        "hi-IN": "गत्ते का डिब्बा",
+        "id-ID": "Kardus",
+        "pt-BR": "Caixa de papelão",
+        "ru-RU": "Картонная коробка"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Objects/OBJECTS/CONTAINER/OBJCont-Blue%20Snowball%20Microphone%2C%20CU_Box%2C%20Cardboard%2C%20Lift%20Flaps%2C%20Close%2C%20Open%2C%20Slow%2C%20Fast_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "toys-spring-boing",
+      "file": "sounds/toys/spring-boing.mp3",
+      "duration_ms": 4319,
+      "titles": {
+        "en": "Spring Boing",
+        "en-US": "Spring Boing",
+        "ar-EG": "نابض بوينغ",
+        "de-DE": "Feder-Boing",
+        "es-ES": "Boing de resorte",
+        "fil-PH": "Boing ng Spring",
+        "fr-FR": "Boing de ressort",
+        "hi-IN": "स्प्रिंग बोइंग",
+        "id-ID": "Boing Pegas",
+        "pt-BR": "Boing de mola",
+        "ru-RU": "Бойнг пружины"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Cartoon/CARTOON/BOING/TOONBoing-CU_Sproing_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "toys-fridge-door",
+      "file": "sounds/toys/fridge-door.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Fridge Door",
+        "en-US": "Fridge Door",
+        "ar-EG": "باب الثلاجة",
+        "de-DE": "Kühlschranktür",
+        "es-ES": "Puerta de la nevera",
+        "fil-PH": "Pinto ng Ref",
+        "fr-FR": "Porte du frigo",
+        "hi-IN": "फ्रिज का दरवाज़ा",
+        "id-ID": "Pintu Kulkas",
+        "pt-BR": "Porta da geladeira",
+        "ru-RU": "Дверца холодильника"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Doors/DOORS/APPLIANCE/DOORAppl-Samsung%20Galaxy%20Smartphone_Refrigerator%2C%20Open%2C%20Close_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "toys-fish-splash",
+      "file": "sounds/toys/fish-splash.mp3",
+      "duration_ms": 1207,
+      "titles": {
+        "en": "Fish Splash",
+        "en-US": "Fish Splash",
+        "ar-EG": "رشّة سمكة",
+        "de-DE": "Fisch-Platscher",
+        "es-ES": "Chapoteo de pez",
+        "fil-PH": "Talsik ng Isda",
+        "fr-FR": "Éclaboussure de poisson",
+        "hi-IN": "मछली की छपाक",
+        "id-ID": "Percikan Ikan",
+        "pt-BR": "Splash de peixe",
+        "ru-RU": "Всплеск рыбы"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Water/WATER/SPLASH/WATRSplsh-Samsung%20Galaxy%20Smartphone%2C%20CU_Water%2C%20Splash%2C%20Small_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "toys-wing-flutter",
+      "file": "sounds/toys/wing-flutter.mp3",
+      "duration_ms": 7084,
+      "titles": {
+        "en": "Wing Flutter",
+        "en-US": "Wing Flutter",
+        "ar-EG": "رفرفة الأجنحة",
+        "de-DE": "Flügelschlag",
+        "es-ES": "Aleteo",
+        "fil-PH": "Pagaspas ng Pakpak",
+        "fr-FR": "Battement d'ailes",
+        "hi-IN": "पंखों की फड़फड़ाहट",
+        "id-ID": "Kepakan Sayap",
+        "pt-BR": "Bater de asas",
+        "ru-RU": "Хлопанье крыльев"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Elfman-Rox",
+      "source_url": "https://freesound.org/people/Elfman-Rox/sounds/238555/"
+    },
+    {
+      "id": "toys-cricket",
+      "file": "sounds/toys/cricket.mp3",
+      "duration_ms": 7932,
+      "titles": {
+        "en": "Cricket",
+        "en-US": "Cricket",
+        "ar-EG": "صرصور الليل",
+        "de-DE": "Grille",
+        "es-ES": "Grillo",
+        "fil-PH": "Kuliglig",
+        "fr-FR": "Grillon",
+        "hi-IN": "झींगुर",
+        "id-ID": "Jangkrik",
+        "pt-BR": "Grilo",
+        "ru-RU": "Сверчок"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "kmckinney7",
+      "source_url": "https://freesound.org/people/kmckinney7/sounds/353073/"
+    },
+    {
+      "id": "toys-dry-leaves",
+      "file": "sounds/toys/dry-leaves.mp3",
+      "duration_ms": 7014,
+      "titles": {
+        "en": "Dry Leaves",
+        "en-US": "Dry Leaves",
+        "ar-EG": "أوراق جافة",
+        "de-DE": "Trockenes Laub",
+        "es-ES": "Hojas secas",
+        "fil-PH": "Tuyong Dahon",
+        "fr-FR": "Feuilles sèches",
+        "hi-IN": "सूखे पत्ते",
+        "id-ID": "Daun Kering",
+        "pt-BR": "Folhas secas",
+        "ru-RU": "Сухие листья"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "giddster",
+      "source_url": "https://freesound.org/people/giddster/sounds/437356/"
+    },
+    {
+      "id": "toys-tape",
+      "file": "sounds/toys/tape.mp3",
+      "duration_ms": 6042,
+      "titles": {
+        "en": "Tape Roll",
+        "en-US": "Tape Roll",
+        "ar-EG": "شريط لاصق",
+        "de-DE": "Klebebandrolle",
+        "es-ES": "Rollo de cinta",
+        "fil-PH": "Rolyo ng Tape",
+        "fr-FR": "Rouleau de scotch",
+        "hi-IN": "टेप का रोल",
+        "id-ID": "Gulungan Selotip",
+        "pt-BR": "Rolo de fita",
+        "ru-RU": "Рулон скотча"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "SomeoneCool15",
+      "source_url": "https://freesound.org/people/SomeoneCool15/sounds/423775/"
+    },
+    {
+      "id": "toys-pen-cap",
+      "file": "sounds/toys/pen-cap.mp3",
+      "duration_ms": 952,
+      "titles": {
+        "en": "Pen Cap Drop",
+        "en-US": "Pen Cap Drop",
+        "ar-EG": "سقوط غطاء القلم",
+        "de-DE": "Stiftkappe fällt",
+        "es-ES": "Tapa de bolígrafo",
+        "fil-PH": "Takip ng Bolpen",
+        "fr-FR": "Bouchon de stylo",
+        "hi-IN": "पेन की टोपी गिरी",
+        "id-ID": "Tutup Pulpen Jatuh",
+        "pt-BR": "Tampa de caneta",
+        "ru-RU": "Колпачок ручки"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Plastic/PLASTIC/IMPACT/PLASImpt-Blue%20Snowball%20Microphone%2C%20MCU_Ink%20Cap%2C%20Small%2C%20Drop%2C%20Spin_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "toys-spoon-bowl",
+      "file": "sounds/toys/spoon-bowl.mp3",
+      "duration_ms": 8371,
+      "titles": {
+        "en": "Spoon on Bowl",
+        "en-US": "Spoon on Bowl",
+        "ar-EG": "ملعقة على الوعاء",
+        "de-DE": "Löffel auf Napf",
+        "es-ES": "Cuchara en el cuenco",
+        "fil-PH": "Kutsara sa Mangkok",
+        "fr-FR": "Cuillère sur bol",
+        "hi-IN": "कटोरे पर चम्मच",
+        "id-ID": "Sendok di Mangkuk",
+        "pt-BR": "Colher na tigela",
+        "ru-RU": "Ложка о миску"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "simosco",
+      "source_url": "https://freesound.org/people/simosco/sounds/235573/"
+    },
+    {
+      "id": "toys-food-can",
+      "file": "sounds/toys/food-can.mp3",
+      "duration_ms": 3784,
+      "titles": {
+        "en": "Cat Food Can",
+        "en-US": "Cat Food Can",
+        "ar-EG": "علبة طعام القطط",
+        "de-DE": "Katzenfutterdose",
+        "es-ES": "Lata de comida de gato",
+        "fil-PH": "Lata ng Pagkain ng Pusa",
+        "fr-FR": "Boîte de pâtée",
+        "hi-IN": "बिल्ली के खाने का डिब्बा",
+        "id-ID": "Kaleng Makanan Kucing",
+        "pt-BR": "Lata de ração",
+        "ru-RU": "Банка кошачьего корма"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "MLaudio",
+      "source_url": "https://freesound.org/people/MLaudio/sounds/531474/"
+    },
+    {
+      "id": "toys-dripping-tap",
+      "file": "sounds/toys/dripping-tap.mp3",
+      "duration_ms": 7988,
+      "titles": {
+        "en": "Dripping Tap",
+        "en-US": "Dripping Tap",
+        "ar-EG": "صنبور يقطر",
+        "de-DE": "Tropfender Wasserhahn",
+        "es-ES": "Grifo goteando",
+        "fil-PH": "Tumutulong Gripo",
+        "fr-FR": "Robinet qui goutte",
+        "hi-IN": "टपकता नल",
+        "id-ID": "Keran Menetes",
+        "pt-BR": "Torneira pingando",
+        "ru-RU": "Капающий кран"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "RutgerMuller",
+      "source_url": "https://freesound.org/people/RutgerMuller/sounds/50753/"
+    }
+  ]
 }

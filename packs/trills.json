@@ -17,5 +17,281 @@
     "pt-BR": "Trinados e pios",
     "ru-RU": "Трели и чириканье"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "trills-trill-1",
+      "file": "sounds/trills/trill-1.mp3",
+      "duration_ms": 1163,
+      "titles": {
+        "en": "Cat Trill 1",
+        "en-US": "Cat Trill 1",
+        "ar-EG": "ترنيمة قط 1",
+        "de-DE": "Katzentriller 1",
+        "es-ES": "Trino de gato 1",
+        "fil-PH": "Trill ng Pusa 1",
+        "fr-FR": "Roucoulement de chat 1",
+        "hi-IN": "बिल्ली की ट्रिल 1",
+        "id-ID": "Trill Kucing 1",
+        "pt-BR": "Trinado de gato 1",
+        "ru-RU": "Трель кота 1"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "MBPL",
+      "source_url": "https://freesound.org/people/MBPL/sounds/668822/"
+    },
+    {
+      "id": "trills-trill-2",
+      "file": "sounds/trills/trill-2.mp3",
+      "duration_ms": 804,
+      "titles": {
+        "en": "Cat Trill 2",
+        "en-US": "Cat Trill 2",
+        "ar-EG": "ترنيمة قط 2",
+        "de-DE": "Katzentriller 2",
+        "es-ES": "Trino de gato 2",
+        "fil-PH": "Trill ng Pusa 2",
+        "fr-FR": "Roucoulement de chat 2",
+        "hi-IN": "बिल्ली की ट्रिल 2",
+        "id-ID": "Trill Kucing 2",
+        "pt-BR": "Trinado de gato 2",
+        "ru-RU": "Трель кота 2"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "MBPL",
+      "source_url": "https://freesound.org/people/MBPL/sounds/668821/"
+    },
+    {
+      "id": "trills-trill-3",
+      "file": "sounds/trills/trill-3.mp3",
+      "duration_ms": 319,
+      "titles": {
+        "en": "Cat Trill 3",
+        "en-US": "Cat Trill 3",
+        "ar-EG": "ترنيمة قط 3",
+        "de-DE": "Katzentriller 3",
+        "es-ES": "Trino de gato 3",
+        "fil-PH": "Trill ng Pusa 3",
+        "fr-FR": "Roucoulement de chat 3",
+        "hi-IN": "बिल्ली की ट्रिल 3",
+        "id-ID": "Trill Kucing 3",
+        "pt-BR": "Trinado de gato 3",
+        "ru-RU": "Трель кота 3"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "MBPL",
+      "source_url": "https://freesound.org/people/MBPL/sounds/668820/"
+    },
+    {
+      "id": "trills-trill-5",
+      "file": "sounds/trills/trill-5.mp3",
+      "duration_ms": 459,
+      "titles": {
+        "en": "Cat Trill 5",
+        "en-US": "Cat Trill 5",
+        "ar-EG": "ترنيمة قط 5",
+        "de-DE": "Katzentriller 5",
+        "es-ES": "Trino de gato 5",
+        "fil-PH": "Trill ng Pusa 5",
+        "fr-FR": "Roucoulement de chat 5",
+        "hi-IN": "बिल्ली की ट्रिल 5",
+        "id-ID": "Trill Kucing 5",
+        "pt-BR": "Trinado de gato 5",
+        "ru-RU": "Трель кота 5"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "MBPL",
+      "source_url": "https://freesound.org/people/MBPL/sounds/668824/"
+    },
+    {
+      "id": "trills-trill-6",
+      "file": "sounds/trills/trill-6.mp3",
+      "duration_ms": 735,
+      "titles": {
+        "en": "Cat Trill 6",
+        "en-US": "Cat Trill 6",
+        "ar-EG": "ترنيمة قط 6",
+        "de-DE": "Katzentriller 6",
+        "es-ES": "Trino de gato 6",
+        "fil-PH": "Trill ng Pusa 6",
+        "fr-FR": "Roucoulement de chat 6",
+        "hi-IN": "बिल्ली की ट्रिल 6",
+        "id-ID": "Trill Kucing 6",
+        "pt-BR": "Trinado de gato 6",
+        "ru-RU": "Трель кота 6"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "MBPL",
+      "source_url": "https://freesound.org/people/MBPL/sounds/668823/"
+    },
+    {
+      "id": "trills-quiet-trill",
+      "file": "sounds/trills/quiet-trill.mp3",
+      "duration_ms": 697,
+      "titles": {
+        "en": "Quiet Trill",
+        "en-US": "Quiet Trill",
+        "ar-EG": "ترنيمة هادئة",
+        "de-DE": "Leiser Triller",
+        "es-ES": "Trino suave",
+        "fil-PH": "Tahimik na Trill",
+        "fr-FR": "Roucoulement doux",
+        "hi-IN": "धीमी ट्रिल",
+        "id-ID": "Trill Pelan",
+        "pt-BR": "Trinado suave",
+        "ru-RU": "Тихая трель"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "CatPhony",
+      "source_url": "https://freesound.org/people/CatPhony/sounds/850104/"
+    },
+    {
+      "id": "trills-chatter-trill",
+      "file": "sounds/trills/chatter-trill.mp3",
+      "duration_ms": 3462,
+      "titles": {
+        "en": "Chatter Trill",
+        "en-US": "Chatter Trill",
+        "ar-EG": "ترنيمة ثرثارة",
+        "de-DE": "Schnatter-Triller",
+        "es-ES": "Trino parlanchín",
+        "fil-PH": "Madaldal na Trill",
+        "fr-FR": "Trille bavard",
+        "hi-IN": "बतियाती ट्रिल",
+        "id-ID": "Trill Cerewet",
+        "pt-BR": "Trinado tagarela",
+        "ru-RU": "Болтливая трель"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "CatPhony",
+      "source_url": "https://freesound.org/people/CatPhony/sounds/850103/"
+    },
+    {
+      "id": "trills-chirping",
+      "file": "sounds/trills/chirping.mp3",
+      "duration_ms": 1536,
+      "titles": {
+        "en": "Soft Chirping",
+        "en-US": "Soft Chirping",
+        "ar-EG": "زقزقة ناعمة",
+        "de-DE": "Sanftes Zwitschern",
+        "es-ES": "Pío suave",
+        "fil-PH": "Mahinang Huni",
+        "fr-FR": "Gazouillis doux",
+        "hi-IN": "धीमी चहक",
+        "id-ID": "Kicau Lembut",
+        "pt-BR": "Piado suave",
+        "ru-RU": "Тихое чирикание"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "yahsay",
+      "source_url": "https://freesound.org/people/yahsay/sounds/842520/"
+    },
+    {
+      "id": "trills-trilling",
+      "file": "sounds/trills/trilling.mp3",
+      "duration_ms": 8321,
+      "titles": {
+        "en": "Happy Trilling",
+        "en-US": "Happy Trilling",
+        "ar-EG": "ترنيم سعيد",
+        "de-DE": "Fröhliches Trillern",
+        "es-ES": "Trinos felices",
+        "fil-PH": "Masayang Trill",
+        "fr-FR": "Roucoulements joyeux",
+        "hi-IN": "खुश ट्रिलिंग",
+        "id-ID": "Trill Riang",
+        "pt-BR": "Trinados felizes",
+        "ru-RU": "Радостные трели"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "jsbarrett",
+      "source_url": "https://freesound.org/people/jsbarrett/sounds/200336/"
+    },
+    {
+      "id": "trills-chirps",
+      "file": "sounds/trills/chirps.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Chirp Chirp",
+        "en-US": "Chirp Chirp",
+        "ar-EG": "زقزق زقزق",
+        "de-DE": "Tschirp Tschirp",
+        "es-ES": "Pío pío",
+        "fil-PH": "Tsirp Tsirp",
+        "fr-FR": "Cui-cui",
+        "hi-IN": "चीं चीं",
+        "id-ID": "Cit Cit",
+        "pt-BR": "Piu piu",
+        "ru-RU": "Чирик-чирик"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Tyler31898",
+      "source_url": "https://freesound.org/people/Tyler31898/sounds/634174/"
+    },
+    {
+      "id": "trills-chirp-meow",
+      "file": "sounds/trills/chirp-meow.mp3",
+      "duration_ms": 1608,
+      "titles": {
+        "en": "Chirpy Meow",
+        "en-US": "Chirpy Meow",
+        "ar-EG": "مواء مزقزق",
+        "de-DE": "Zwitscher-Miau",
+        "es-ES": "Miau piador",
+        "fil-PH": "Huni-Ngiyaw",
+        "fr-FR": "Miaou gazouillant",
+        "hi-IN": "चहकती म्याऊँ",
+        "id-ID": "Meong Berkicau",
+        "pt-BR": "Miau piador",
+        "ru-RU": "Чирикающее мяу"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC-BY-4.0",
+      "author": "Jacko_2026",
+      "source_url": "https://freesound.org/people/Jacko_2026/sounds/754473/"
+    }
+  ]
 }
