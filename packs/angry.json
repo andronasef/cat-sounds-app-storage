@@ -17,5 +17,306 @@
     "pt-BR": "Bravo e chiado",
     "ru-RU": "Злость и шипение"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "angry-hiss-angry",
+      "file": "sounds/angry/hiss-angry.mp3",
+      "duration_ms": 2123,
+      "titles": {
+        "en": "Angry Hiss",
+        "en-US": "Angry Hiss",
+        "ar-EG": "فحيح غاضب",
+        "de-DE": "Wütendes Fauchen",
+        "es-ES": "Bufido furioso",
+        "fil-PH": "Galit na Sutsot",
+        "fr-FR": "Feulement furieux",
+        "hi-IN": "गुस्से की फुफकार",
+        "id-ID": "Desisan Marah",
+        "pt-BR": "Chiado bravo",
+        "ru-RU": "Злое шипение"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146961/"
+    },
+    {
+      "id": "angry-hiss-sharp",
+      "file": "sounds/angry/hiss-sharp.mp3",
+      "duration_ms": 1991,
+      "titles": {
+        "en": "Sharp Hiss",
+        "en-US": "Sharp Hiss",
+        "ar-EG": "فحيح حاد",
+        "de-DE": "Scharfes Fauchen",
+        "es-ES": "Bufido agudo",
+        "fil-PH": "Matalim na Sutsot",
+        "fr-FR": "Feulement sec",
+        "hi-IN": "तेज़ फुफकार",
+        "id-ID": "Desisan Tajam",
+        "pt-BR": "Chiado agudo",
+        "ru-RU": "Резкое шипение"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146962/"
+    },
+    {
+      "id": "angry-hiss-short",
+      "file": "sounds/angry/hiss-short.mp3",
+      "duration_ms": 1490,
+      "titles": {
+        "en": "Short Hiss",
+        "en-US": "Short Hiss",
+        "ar-EG": "فحيح قصير",
+        "de-DE": "Kurzes Fauchen",
+        "es-ES": "Bufido corto",
+        "fil-PH": "Maikling Sutsot",
+        "fr-FR": "Feulement court",
+        "hi-IN": "छोटी फुफकार",
+        "id-ID": "Desisan Pendek",
+        "pt-BR": "Chiado curto",
+        "ru-RU": "Короткое шипение"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146963/"
+    },
+    {
+      "id": "angry-hiss-long",
+      "file": "sounds/angry/hiss-long.mp3",
+      "duration_ms": 2312,
+      "titles": {
+        "en": "Long Hiss",
+        "en-US": "Long Hiss",
+        "ar-EG": "فحيح طويل",
+        "de-DE": "Langes Fauchen",
+        "es-ES": "Bufido largo",
+        "fil-PH": "Mahabang Sutsot",
+        "fr-FR": "Long feulement",
+        "hi-IN": "लंबी फुफकार",
+        "id-ID": "Desisan Panjang",
+        "pt-BR": "Chiado longo",
+        "ru-RU": "Долгое шипение"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146960/"
+    },
+    {
+      "id": "angry-growl-low",
+      "file": "sounds/angry/growl-low.mp3",
+      "duration_ms": 2577,
+      "titles": {
+        "en": "Low Growl",
+        "en-US": "Low Growl",
+        "ar-EG": "زمجرة منخفضة",
+        "de-DE": "Tiefes Knurren",
+        "es-ES": "Gruñido grave",
+        "fil-PH": "Mababang Ungol",
+        "fr-FR": "Grognement grave",
+        "hi-IN": "धीमी गुर्राहट",
+        "id-ID": "Geraman Rendah",
+        "pt-BR": "Rosnado grave",
+        "ru-RU": "Низкое рычание"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146968/"
+    },
+    {
+      "id": "angry-hiss-male",
+      "file": "sounds/angry/hiss-male.mp3",
+      "duration_ms": 675,
+      "titles": {
+        "en": "Male Cat Hiss",
+        "en-US": "Male Cat Hiss",
+        "ar-EG": "فحيح قط ذكر",
+        "de-DE": "Kater faucht",
+        "es-ES": "Bufido de gato macho",
+        "fil-PH": "Sutsot ng Lalaking Pusa",
+        "fr-FR": "Feulement de matou",
+        "hi-IN": "नर बिल्ली की फुफकार",
+        "id-ID": "Desis Kucing Jantan",
+        "pt-BR": "Chiado de gato macho",
+        "ru-RU": "Шипение кота"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "aunrea",
+      "source_url": "https://freesound.org/people/aunrea/sounds/485952/"
+    },
+    {
+      "id": "angry-snowball-hiss",
+      "file": "sounds/angry/snowball-hiss.mp3",
+      "duration_ms": 974,
+      "titles": {
+        "en": "Close Cat Hiss",
+        "en-US": "Close Cat Hiss",
+        "ar-EG": "فحيح قريب",
+        "de-DE": "Nahes Fauchen",
+        "es-ES": "Bufido cercano",
+        "fil-PH": "Malapit na Sutsot",
+        "fr-FR": "Feulement proche",
+        "hi-IN": "पास की फुफकार",
+        "id-ID": "Desisan Dekat",
+        "pt-BR": "Chiado de perto",
+        "ru-RU": "Шипение вблизи"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Hiss_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "angry-growl-hiss",
+      "file": "sounds/angry/growl-hiss.mp3",
+      "duration_ms": 5355,
+      "titles": {
+        "en": "Growl Then Hiss",
+        "en-US": "Growl Then Hiss",
+        "ar-EG": "زمجرة ثم فحيح",
+        "de-DE": "Knurren, dann Fauchen",
+        "es-ES": "Gruñido y luego bufido",
+        "fil-PH": "Ungol, Tapos Sutsot",
+        "fr-FR": "Grognement puis feulement",
+        "hi-IN": "गुर्राहट फिर फुफकार",
+        "id-ID": "Geram Lalu Desis",
+        "pt-BR": "Rosnado e depois chiado",
+        "ru-RU": "Рычание, потом шипение"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "dinoroki",
+      "source_url": "https://freesound.org/people/dinoroki/sounds/679954/"
+    },
+    {
+      "id": "angry-furious",
+      "file": "sounds/angry/furious.mp3",
+      "duration_ms": 7807,
+      "titles": {
+        "en": "Furious Growl",
+        "en-US": "Furious Growl",
+        "ar-EG": "زمجرة غاضبة جداً",
+        "de-DE": "Wütendes Knurren",
+        "es-ES": "Gruñido furioso",
+        "fil-PH": "Galit na Ungol",
+        "fr-FR": "Grognement furieux",
+        "hi-IN": "भयंकर गुर्राहट",
+        "id-ID": "Geraman Marah",
+        "pt-BR": "Rosnado furioso",
+        "ru-RU": "Яростное рычание"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Islabonita",
+      "source_url": "https://freesound.org/people/Islabonita/sounds/471059/"
+    },
+    {
+      "id": "angry-meows",
+      "file": "sounds/angry/meows.mp3",
+      "duration_ms": 8620,
+      "titles": {
+        "en": "Angry Meows",
+        "en-US": "Angry Meows",
+        "ar-EG": "مواء غاضب",
+        "de-DE": "Wütendes Miauen",
+        "es-ES": "Maullidos enfadados",
+        "fil-PH": "Galit na Meow",
+        "fr-FR": "Miaulements en colère",
+        "hi-IN": "गुस्से वाला म्याऊं",
+        "id-ID": "Meong Marah",
+        "pt-BR": "Miados bravos",
+        "ru-RU": "Злое мяуканье"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Kinoton",
+      "source_url": "https://freesound.org/people/Kinoton/sounds/656619/"
+    },
+    {
+      "id": "angry-witch-angry",
+      "file": "sounds/angry/witch-angry.mp3",
+      "duration_ms": 7870,
+      "titles": {
+        "en": "Rough Cat Growl",
+        "en-US": "Rough Cat Growl",
+        "ar-EG": "زمجرة خشنة",
+        "de-DE": "Rauhes Knurren",
+        "es-ES": "Gruñido áspero",
+        "fil-PH": "Magaspang na Ungol",
+        "fr-FR": "Grognement rauque",
+        "hi-IN": "खुरदरी गुर्राहट",
+        "id-ID": "Geraman Serak",
+        "pt-BR": "Rosnado áspero",
+        "ru-RU": "Хриплое рычание"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-CU_Witch%27s%2C%20Angry_The%20Designer%27s%20Choice_GNRL1.mp3"
+    },
+    {
+      "id": "angry-snowball-angry",
+      "file": "sounds/angry/snowball-angry.mp3",
+      "duration_ms": 7998,
+      "titles": {
+        "en": "Furious Cat",
+        "en-US": "Furious Cat",
+        "ar-EG": "قط هائج",
+        "de-DE": "Wütende Katze",
+        "es-ES": "Gato furioso",
+        "fil-PH": "Galit na Pusa",
+        "fr-FR": "Chat furieux",
+        "hi-IN": "भड़की हुई बिल्ली",
+        "id-ID": "Kucing Murka",
+        "pt-BR": "Gato furioso",
+        "ru-RU": "Разъярённая кошка"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Cat%2C%20Witch%27s%2C%20Angry%2C%20Horror_Nicholas%20Judy_TDC.mp3"
+    }
+  ]
 }

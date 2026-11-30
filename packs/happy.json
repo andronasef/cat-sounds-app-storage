@@ -17,5 +17,306 @@
     "pt-BR": "Feliz e fofo",
     "ru-RU": "Радость и милота"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "happy-whirr",
+      "file": "sounds/happy/whirr.mp3",
+      "duration_ms": 840,
+      "titles": {
+        "en": "Happy Whirr",
+        "en-US": "Happy Whirr",
+        "ar-EG": "همهمة سعيدة",
+        "de-DE": "Fröhliches Gurren",
+        "es-ES": "Ronroneo feliz",
+        "fil-PH": "Masayang Ungol",
+        "fr-FR": "Gazouillis heureux",
+        "hi-IN": "खुश गुनगुनाहट",
+        "id-ID": "Dengung Senang",
+        "pt-BR": "Ronco feliz",
+        "ru-RU": "Радостное урчание"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "steffcaffrey",
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/415107/"
+    },
+    {
+      "id": "happy-pearl",
+      "file": "sounds/happy/pearl.mp3",
+      "duration_ms": 936,
+      "titles": {
+        "en": "Pearl Hello",
+        "en-US": "Pearl Hello",
+        "ar-EG": "تحية بيرل",
+        "de-DE": "Pearls Gruß",
+        "es-ES": "Saludo de Pearl",
+        "fil-PH": "Bati ni Pearl",
+        "fr-FR": "Salut de Pearl",
+        "hi-IN": "पर्ल का नमस्ते",
+        "id-ID": "Sapaan Pearl",
+        "pt-BR": "Olá da Pearl",
+        "ru-RU": "Приветствие Перл"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Sadiquecat",
+      "source_url": "https://freesound.org/people/Sadiquecat/sounds/844502/"
+    },
+    {
+      "id": "happy-twit-hello",
+      "file": "sounds/happy/twit-hello.mp3",
+      "duration_ms": 408,
+      "titles": {
+        "en": "Hello Twit",
+        "en-US": "Hello Twit",
+        "ar-EG": "تحية زقزقة",
+        "de-DE": "Zwitscher-Gruß",
+        "es-ES": "Gorjeo de saludo",
+        "fil-PH": "Bating Huni",
+        "fr-FR": "Gazouillis de salut",
+        "hi-IN": "नमस्ते की चहक",
+        "id-ID": "Cicit Salam",
+        "pt-BR": "Piado de olá",
+        "ru-RU": "Приветственный чирик"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "steffcaffrey",
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262311/"
+    },
+    {
+      "id": "happy-twit-happy",
+      "file": "sounds/happy/twit-happy.mp3",
+      "duration_ms": 479,
+      "titles": {
+        "en": "Happy Twit",
+        "en-US": "Happy Twit",
+        "ar-EG": "زقزقة سعيدة",
+        "de-DE": "Fröhliches Zwitschern",
+        "es-ES": "Gorjeo feliz",
+        "fil-PH": "Masayang Huni",
+        "fr-FR": "Gazouillis joyeux",
+        "hi-IN": "खुशी की चहक",
+        "id-ID": "Cicit Senang",
+        "pt-BR": "Piado feliz",
+        "ru-RU": "Радостный чирик"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "steffcaffrey",
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262310/"
+    },
+    {
+      "id": "happy-mew-purr",
+      "file": "sounds/happy/mew-purr.mp3",
+      "duration_ms": 1412,
+      "titles": {
+        "en": "Mew Purr",
+        "en-US": "Mew Purr",
+        "ar-EG": "مواء وخرخرة",
+        "de-DE": "Mauzen und Schnurren",
+        "es-ES": "Maullido y ronroneo",
+        "fil-PH": "Ngiyaw at Hilik",
+        "fr-FR": "Miaou et ronron",
+        "hi-IN": "म्याऊं और घुरघुराहट",
+        "id-ID": "Meong dan Dengkur",
+        "pt-BR": "Miado e ronronar",
+        "ru-RU": "Мяу и мурлыканье"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Kerzoven",
+      "source_url": "https://opengameart.org/sites/default/files/cat_mewpurr.wav"
+    },
+    {
+      "id": "happy-soft-mew",
+      "file": "sounds/happy/soft-mew.mp3",
+      "duration_ms": 2001,
+      "titles": {
+        "en": "Soft Mew",
+        "en-US": "Soft Mew",
+        "ar-EG": "مواء ناعم",
+        "de-DE": "Sanftes Mauzen",
+        "es-ES": "Maullido suave",
+        "fil-PH": "Malambing na Ngiyaw",
+        "fr-FR": "Doux miaou",
+        "hi-IN": "कोमल म्याऊं",
+        "id-ID": "Meong Lembut",
+        "pt-BR": "Miado suave",
+        "ru-RU": "Нежное мяу"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Kerzoven",
+      "source_url": "https://opengameart.org/sites/default/files/cat_softmew.wav"
+    },
+    {
+      "id": "happy-purr-meow",
+      "file": "sounds/happy/purr-meow.mp3",
+      "duration_ms": 1729,
+      "titles": {
+        "en": "Meow And Purr",
+        "en-US": "Meow And Purr",
+        "ar-EG": "مواء مع خرخرة",
+        "de-DE": "Miau mit Schnurren",
+        "es-ES": "Miau con ronroneo",
+        "fil-PH": "Meow at Hilik",
+        "fr-FR": "Miaou avec ronron",
+        "hi-IN": "म्याऊं के साथ घुरघुराहट",
+        "id-ID": "Meong Sambil Dengkur",
+        "pt-BR": "Miau com ronronar",
+        "ru-RU": "Мяу с мурлыканьем"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "sokworks",
+      "source_url": "https://freesound.org/people/sokworks/sounds/866534/"
+    },
+    {
+      "id": "happy-twit-purr",
+      "file": "sounds/happy/twit-purr.mp3",
+      "duration_ms": 446,
+      "titles": {
+        "en": "Twit Purr",
+        "en-US": "Twit Purr",
+        "ar-EG": "خرخرة زقزقة",
+        "de-DE": "Zwitscher-Schnurren",
+        "es-ES": "Gorjeo ronroneo",
+        "fil-PH": "Huni at Hilik",
+        "fr-FR": "Ronron gazouillé",
+        "hi-IN": "चहक भरी घुरघुराहट",
+        "id-ID": "Dengkur Cicit",
+        "pt-BR": "Ronronar piado",
+        "ru-RU": "Чирик с мурлыканьем"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "steffcaffrey",
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262308/"
+    },
+    {
+      "id": "happy-twitter",
+      "file": "sounds/happy/twitter.mp3",
+      "duration_ms": 535,
+      "titles": {
+        "en": "Twitter Purr",
+        "en-US": "Twitter Purr",
+        "ar-EG": "خرخرة مغردة",
+        "de-DE": "Trillerndes Schnurren",
+        "es-ES": "Ronroneo trinado",
+        "fil-PH": "Humuning Hilik",
+        "fr-FR": "Ronron chantant",
+        "hi-IN": "चहकती घुरघुराहट",
+        "id-ID": "Dengkur Berkicau",
+        "pt-BR": "Ronronar gorjeado",
+        "ru-RU": "Щебечущее мурлыканье"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "steffcaffrey",
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262307/"
+    },
+    {
+      "id": "happy-twit-quick",
+      "file": "sounds/happy/twit-quick.mp3",
+      "duration_ms": 364,
+      "titles": {
+        "en": "Quick Twit",
+        "en-US": "Quick Twit",
+        "ar-EG": "زقزقة سريعة",
+        "de-DE": "Kurzes Zwitschern",
+        "es-ES": "Gorjeo rápido",
+        "fil-PH": "Mabilis na Huni",
+        "fr-FR": "Gazouillis rapide",
+        "hi-IN": "छोटी चहक",
+        "id-ID": "Cicit Singkat",
+        "pt-BR": "Piado rápido",
+        "ru-RU": "Быстрый чирик"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "steffcaffrey",
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262309/"
+    },
+    {
+      "id": "happy-mew-purr-two",
+      "file": "sounds/happy/mew-purr-two.mp3",
+      "duration_ms": 2329,
+      "titles": {
+        "en": "Mew Purr Two",
+        "en-US": "Mew Purr Two",
+        "ar-EG": "مواء وخرخرة ٢",
+        "de-DE": "Mauzen und Schnurren 2",
+        "es-ES": "Maullido y ronroneo 2",
+        "fil-PH": "Ngiyaw at Hilik 2",
+        "fr-FR": "Miaou et ronron 2",
+        "hi-IN": "म्याऊं और घुरघुराहट 2",
+        "id-ID": "Meong dan Dengkur 2",
+        "pt-BR": "Miado e ronronar 2",
+        "ru-RU": "Мяу и мурлыканье 2"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Kerzoven",
+      "source_url": "https://opengameart.org/sites/default/files/cat_mewpurr2.wav"
+    },
+    {
+      "id": "happy-purr-then",
+      "file": "sounds/happy/purr-then.mp3",
+      "duration_ms": 5400,
+      "titles": {
+        "en": "Purr Then Mew",
+        "en-US": "Purr Then Mew",
+        "ar-EG": "خرخرة ثم مواء",
+        "de-DE": "Schnurren, dann Mauzen",
+        "es-ES": "Ronroneo y luego maullido",
+        "fil-PH": "Hilik, Tapos Ngiyaw",
+        "fr-FR": "Ronron puis miaou",
+        "hi-IN": "घुरघुराहट फिर म्याऊं",
+        "id-ID": "Dengkur Lalu Meong",
+        "pt-BR": "Ronronar e depois miado",
+        "ru-RU": "Мурлыканье, потом мяу"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "patchytherat",
+      "source_url": "https://freesound.org/people/patchytherat/sounds/532220/"
+    }
+  ]
 }
