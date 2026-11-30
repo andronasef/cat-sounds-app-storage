@@ -17,5 +17,281 @@
     "pt-BR": "Ronronar",
     "ru-RU": "Мурлыканье"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "purr-calm",
+      "file": "sounds/purr/calm.mp3",
+      "duration_ms": 25000,
+      "titles": {
+        "en": "Calm Purr",
+        "en-US": "Calm Purr",
+        "ar-EG": "خرخرة هادئة",
+        "de-DE": "Ruhiges Schnurren",
+        "es-ES": "Ronroneo tranquilo",
+        "fil-PH": "Kalmadong Hilik",
+        "fr-FR": "Ronronnement calme",
+        "hi-IN": "शांत घुरघुराहट",
+        "id-ID": "Dengkuran Tenang",
+        "pt-BR": "Ronronar calmo",
+        "ru-RU": "Спокойное мурлыканье"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/cat-purring-3-s1010.html"
+    },
+    {
+      "id": "purr-warm",
+      "file": "sounds/purr/warm.mp3",
+      "duration_ms": 15322,
+      "titles": {
+        "en": "Warm Purr",
+        "en-US": "Warm Purr",
+        "ar-EG": "خرخرة دافئة",
+        "de-DE": "Warmes Schnurren",
+        "es-ES": "Ronroneo cálido",
+        "fil-PH": "Mainit na Hilik",
+        "fr-FR": "Ronronnement chaleureux",
+        "hi-IN": "गर्म घुरघुराहट",
+        "id-ID": "Dengkuran Hangat",
+        "pt-BR": "Ronronar quentinho",
+        "ru-RU": "Тёплое мурлыканье"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat_Cat%20Purring%2C%20Looped_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "purr-sleepy-loop",
+      "file": "sounds/purr/sleepy-loop.mp3",
+      "duration_ms": 5654,
+      "titles": {
+        "en": "Sleepy Purr",
+        "en-US": "Sleepy Purr",
+        "ar-EG": "خرخرة نعسانة",
+        "de-DE": "Schläfriges Schnurren",
+        "es-ES": "Ronroneo somnoliento",
+        "fil-PH": "Inaantok na Hilik",
+        "fr-FR": "Ronronnement endormi",
+        "hi-IN": "नींद भरी घुरघुराहट",
+        "id-ID": "Dengkuran Mengantuk",
+        "pt-BR": "Ronronar sonolento",
+        "ru-RU": "Сонное мурлыканье"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "Kerzoven",
+      "source_url": "https://opengameart.org/sites/default/files/cat_purrsleepy_loop.wav"
+    },
+    {
+      "id": "purr-throat",
+      "file": "sounds/purr/throat.mp3",
+      "duration_ms": 20000,
+      "titles": {
+        "en": "Throat Purr",
+        "en-US": "Throat Purr",
+        "ar-EG": "خرخرة الحلق",
+        "de-DE": "Kehliges Schnurren",
+        "es-ES": "Ronroneo de garganta",
+        "fil-PH": "Hilik sa Lalamunan",
+        "fr-FR": "Ronronnement de gorge",
+        "hi-IN": "गले की घुरघुराहट",
+        "id-ID": "Dengkuran Tenggorokan",
+        "pt-BR": "Ronronar de garganta",
+        "ru-RU": "Мурлыканье из горла"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "nicola_ariutti",
+      "source_url": "https://freesound.org/people/nicola_ariutti/sounds/331690/"
+    },
+    {
+      "id": "purr-forest",
+      "file": "sounds/purr/forest.mp3",
+      "duration_ms": 25000,
+      "titles": {
+        "en": "Forest Cat Purr",
+        "en-US": "Forest Cat Purr",
+        "ar-EG": "خرخرة قط الغابات",
+        "de-DE": "Waldkatzen-Schnurren",
+        "es-ES": "Ronroneo de gato del bosque",
+        "fil-PH": "Hilik ng Forest Cat",
+        "fr-FR": "Ronron de chat des forêts",
+        "hi-IN": "फ़ॉरेस्ट कैट की घुरघुराहट",
+        "id-ID": "Dengkuran Kucing Hutan",
+        "pt-BR": "Ronronar de gato da floresta",
+        "ru-RU": "Мурлыканье лесной кошки"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "TSP-Talk",
+      "source_url": "https://freesound.org/people/TSP-Talk/sounds/846064/"
+    },
+    {
+      "id": "purr-kitten",
+      "file": "sounds/purr/kitten.mp3",
+      "duration_ms": 15283,
+      "titles": {
+        "en": "Kitten Purr",
+        "en-US": "Kitten Purr",
+        "ar-EG": "خرخرة قطة صغيرة",
+        "de-DE": "Kätzchen-Schnurren",
+        "es-ES": "Ronroneo de gatito",
+        "fil-PH": "Hilik ng Kuting",
+        "fr-FR": "Ronron de chaton",
+        "hi-IN": "बच्चे की घुरघुराहट",
+        "id-ID": "Dengkuran Anak Kucing",
+        "pt-BR": "Ronronar de gatinho",
+        "ru-RU": "Мурлыканье котёнка"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "thegreatbelow",
+      "source_url": "https://freesound.org/people/thegreatbelow/sounds/584319/"
+    },
+    {
+      "id": "purr-sleeping",
+      "file": "sounds/purr/sleeping.mp3",
+      "duration_ms": 25000,
+      "titles": {
+        "en": "Sleeping Kitten",
+        "en-US": "Sleeping Kitten",
+        "ar-EG": "قطة صغيرة نائمة",
+        "de-DE": "Schlafendes Kätzchen",
+        "es-ES": "Gatito dormido",
+        "fil-PH": "Natutulog na Kuting",
+        "fr-FR": "Chaton endormi",
+        "hi-IN": "सोता हुआ बच्चा",
+        "id-ID": "Anak Kucing Tidur",
+        "pt-BR": "Gatinho dormindo",
+        "ru-RU": "Спящий котёнок"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "skoul",
+      "source_url": "https://freesound.org/people/skoul/sounds/546842/"
+    },
+    {
+      "id": "purr-long",
+      "file": "sounds/purr/long.mp3",
+      "duration_ms": 25000,
+      "titles": {
+        "en": "Long Purr",
+        "en-US": "Long Purr",
+        "ar-EG": "خرخرة طويلة",
+        "de-DE": "Langes Schnurren",
+        "es-ES": "Ronroneo largo",
+        "fil-PH": "Mahabang Hilik",
+        "fr-FR": "Long ronronnement",
+        "hi-IN": "लंबी घुरघुराहट",
+        "id-ID": "Dengkuran Panjang",
+        "pt-BR": "Ronronar longo",
+        "ru-RU": "Долгое мурлыканье"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/cat-purring-2-s0981.html"
+    },
+    {
+      "id": "purr-loud",
+      "file": "sounds/purr/loud.mp3",
+      "duration_ms": 10041,
+      "titles": {
+        "en": "Loud Purr",
+        "en-US": "Loud Purr",
+        "ar-EG": "خرخرة عالية",
+        "de-DE": "Lautes Schnurren",
+        "es-ES": "Ronroneo fuerte",
+        "fil-PH": "Malakas na Hilik",
+        "fr-FR": "Ronronnement fort",
+        "hi-IN": "तेज़ घुरघुराहट",
+        "id-ID": "Dengkuran Keras",
+        "pt-BR": "Ronronar alto",
+        "ru-RU": "Громкое мурлыканье"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/cat-purr-s0436.html"
+    },
+    {
+      "id": "purr-active-loop",
+      "file": "sounds/purr/active-loop.mp3",
+      "duration_ms": 8313,
+      "titles": {
+        "en": "Active Purr",
+        "en-US": "Active Purr",
+        "ar-EG": "خرخرة نشيطة",
+        "de-DE": "Lebhaftes Schnurren",
+        "es-ES": "Ronroneo activo",
+        "fil-PH": "Masiglang Hilik",
+        "fr-FR": "Ronronnement vif",
+        "hi-IN": "सक्रिय घुरघुराहट",
+        "id-ID": "Dengkuran Aktif",
+        "pt-BR": "Ronronar animado",
+        "ru-RU": "Бодрое мурлыканье"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Kerzoven",
+      "source_url": "https://opengameart.org/sites/default/files/cat_purractive_loop.wav"
+    },
+    {
+      "id": "purr-rain",
+      "file": "sounds/purr/rain.mp3",
+      "duration_ms": 8198,
+      "titles": {
+        "en": "Rain Purr",
+        "en-US": "Rain Purr",
+        "ar-EG": "خرخرة تحت المطر",
+        "de-DE": "Schnurren im Regen",
+        "es-ES": "Ronroneo bajo la lluvia",
+        "fil-PH": "Hilik sa Ulan",
+        "fr-FR": "Ronron sous la pluie",
+        "hi-IN": "बारिश में घुरघुराहट",
+        "id-ID": "Dengkuran Saat Hujan",
+        "pt-BR": "Ronronar na chuva",
+        "ru-RU": "Мурлыканье под дождём"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "TSP-Talk",
+      "source_url": "https://freesound.org/people/TSP-Talk/sounds/801280/"
+    }
+  ]
 }

@@ -17,5 +17,356 @@
     "pt-BR": "Gatinho",
     "ru-RU": "Котёнок"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "kitten-cute",
+      "file": "sounds/kitten/cute.mp3",
+      "duration_ms": 604,
+      "titles": {
+        "en": "Cute Mew",
+        "en-US": "Cute Mew",
+        "ar-EG": "مواء لطيف",
+        "de-DE": "Süßes Mauzen",
+        "es-ES": "Maullido tierno",
+        "fil-PH": "Cute na Ngiyaw",
+        "fr-FR": "Miaou mignon",
+        "hi-IN": "प्यारा म्याऊं",
+        "id-ID": "Meong Imut",
+        "pt-BR": "Miadinho fofo",
+        "ru-RU": "Милое мяу"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Breviceps",
+      "source_url": "https://freesound.org/people/Breviceps/sounds/448084/"
+    },
+    {
+      "id": "kitten-young",
+      "file": "sounds/kitten/young.mp3",
+      "duration_ms": 8063,
+      "titles": {
+        "en": "Young Mew",
+        "en-US": "Young Mew",
+        "ar-EG": "مواء صغير السن",
+        "de-DE": "Junges Mauzen",
+        "es-ES": "Maullido joven",
+        "fil-PH": "Batang Ngiyaw",
+        "fr-FR": "Jeune miaou",
+        "hi-IN": "नन्हा म्याऊं",
+        "id-ID": "Meong Muda",
+        "pt-BR": "Miado jovem",
+        "ru-RU": "Юное мяу"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "XxTamisxx",
+      "source_url": "https://freesound.org/people/XxTamisxx/sounds/735643/"
+    },
+    {
+      "id": "kitten-tiny",
+      "file": "sounds/kitten/tiny.mp3",
+      "duration_ms": 7265,
+      "titles": {
+        "en": "Tiny Mew",
+        "en-US": "Tiny Mew",
+        "ar-EG": "مواء صغير جداً",
+        "de-DE": "Winziges Mauzen",
+        "es-ES": "Maullido diminuto",
+        "fil-PH": "Maliit na Ngiyaw",
+        "fr-FR": "Tout petit miaou",
+        "hi-IN": "नन्हा सा म्याऊं",
+        "id-ID": "Meong Mungil",
+        "pt-BR": "Miado pequenino",
+        "ru-RU": "Крошечное мяу"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "barkenov",
+      "source_url": "https://freesound.org/people/barkenov/sounds/440697/"
+    },
+    {
+      "id": "kitten-little",
+      "file": "sounds/kitten/little.mp3",
+      "duration_ms": 8526,
+      "titles": {
+        "en": "Little Mew",
+        "en-US": "Little Mew",
+        "ar-EG": "مواء صغير",
+        "de-DE": "Kleines Mauzen",
+        "es-ES": "Maullidito",
+        "fil-PH": "Munting Ngiyaw",
+        "fr-FR": "Petit miaou",
+        "hi-IN": "छोटा म्याऊं",
+        "id-ID": "Meong Kecil",
+        "pt-BR": "Miadinho",
+        "ru-RU": "Маленькое мяу"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "lolamadeus",
+      "source_url": "https://freesound.org/people/lolamadeus/sounds/196251/"
+    },
+    {
+      "id": "kitten-small",
+      "file": "sounds/kitten/small.mp3",
+      "duration_ms": 872,
+      "titles": {
+        "en": "Small Mew",
+        "en-US": "Small Mew",
+        "ar-EG": "مواء ضعيف",
+        "de-DE": "Leises Mauzen",
+        "es-ES": "Maullido suave",
+        "fil-PH": "Mahinang Ngiyaw",
+        "fr-FR": "Miaou discret",
+        "hi-IN": "धीमा म्याऊं",
+        "id-ID": "Meong Lirih",
+        "pt-BR": "Miado baixinho",
+        "ru-RU": "Тихое мяу"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "nathan-osman",
+      "source_url": "https://freesound.org/people/nathan-osman/sounds/686775/"
+    },
+    {
+      "id": "kitten-needy",
+      "file": "sounds/kitten/needy.mp3",
+      "duration_ms": 8141,
+      "titles": {
+        "en": "Needy Kitten",
+        "en-US": "Needy Kitten",
+        "ar-EG": "قطة صغيرة تطلب الاهتمام",
+        "de-DE": "Bedürftiges Kätzchen",
+        "es-ES": "Gatito necesitado",
+        "fil-PH": "Kutíng na Naghahanap",
+        "fr-FR": "Chaton en manque",
+        "hi-IN": "ज़रूरतमंद बच्चा",
+        "id-ID": "Anak Kucing Manja",
+        "pt-BR": "Gatinho carente",
+        "ru-RU": "Котёнок просит внимания"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Countrygirls13",
+      "source_url": "https://freesound.org/people/Countrygirls13/sounds/725043/"
+    },
+    {
+      "id": "kitten-two-months",
+      "file": "sounds/kitten/two-months.mp3",
+      "duration_ms": 7984,
+      "titles": {
+        "en": "Kitten Two Months",
+        "en-US": "Kitten Two Months",
+        "ar-EG": "قطة عمرها شهران",
+        "de-DE": "Kätzchen, zwei Monate",
+        "es-ES": "Gatito de dos meses",
+        "fil-PH": "Kuting, Dalawang Buwan",
+        "fr-FR": "Chaton de deux mois",
+        "hi-IN": "दो महीने का बच्चा",
+        "id-ID": "Anak Kucing 2 Bulan",
+        "pt-BR": "Gatinho de dois meses",
+        "ru-RU": "Котёнок два месяца"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/mewing-kitten-2-months-s0372.html"
+    },
+    {
+      "id": "kitten-three-weeks",
+      "file": "sounds/kitten/three-weeks.mp3",
+      "duration_ms": 7508,
+      "titles": {
+        "en": "Kitten Three Weeks",
+        "en-US": "Kitten Three Weeks",
+        "ar-EG": "قطة عمرها ثلاثة أسابيع",
+        "de-DE": "Kätzchen, drei Wochen",
+        "es-ES": "Gatito de tres semanas",
+        "fil-PH": "Kuting, Tatlong Linggo",
+        "fr-FR": "Chaton de trois semaines",
+        "hi-IN": "तीन हफ़्ते का बच्चा",
+        "id-ID": "Anak Kucing 3 Minggu",
+        "pt-BR": "Gatinho de três semanas",
+        "ru-RU": "Котёнок три недели"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/mewing-kitten-3-weeks-s0390.html"
+    },
+    {
+      "id": "kitten-calling",
+      "file": "sounds/kitten/calling.mp3",
+      "duration_ms": 3859,
+      "titles": {
+        "en": "Calling Mom",
+        "en-US": "Calling Mom",
+        "ar-EG": "ينادي أمه",
+        "de-DE": "Ruft Mama",
+        "es-ES": "Llamando a mamá",
+        "fil-PH": "Tinatawag si Nanay",
+        "fr-FR": "Appelle maman",
+        "hi-IN": "माँ को पुकारना",
+        "id-ID": "Memanggil Induk",
+        "pt-BR": "Chamando a mamãe",
+        "ru-RU": "Зовёт маму"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "luisdigital",
+      "source_url": "https://freesound.org/people/luisdigital/sounds/691892/"
+    },
+    {
+      "id": "kitten-lost",
+      "file": "sounds/kitten/lost.mp3",
+      "duration_ms": 4000,
+      "titles": {
+        "en": "Lost Kitten",
+        "en-US": "Lost Kitten",
+        "ar-EG": "قطة ضائعة",
+        "de-DE": "Verlorenes Kätzchen",
+        "es-ES": "Gatito perdido",
+        "fil-PH": "Nawawalang Kuting",
+        "fr-FR": "Chaton perdu",
+        "hi-IN": "खोया हुआ बच्चा",
+        "id-ID": "Anak Kucing Hilang",
+        "pt-BR": "Gatinho perdido",
+        "ru-RU": "Потерянный котёнок"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "luisdigital",
+      "source_url": "https://freesound.org/people/luisdigital/sounds/691891/"
+    },
+    {
+      "id": "kitten-where",
+      "file": "sounds/kitten/where.mp3",
+      "duration_ms": 5000,
+      "titles": {
+        "en": "Where Is Mom",
+        "en-US": "Where Is Mom",
+        "ar-EG": "أين أمي",
+        "de-DE": "Wo ist Mama",
+        "es-ES": "¿Dónde está mamá?",
+        "fil-PH": "Nasaan si Nanay",
+        "fr-FR": "Où est maman",
+        "hi-IN": "माँ कहाँ है",
+        "id-ID": "Di Mana Induk",
+        "pt-BR": "Cadê a mamãe",
+        "ru-RU": "Где мама"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "luisdigital",
+      "source_url": "https://freesound.org/people/luisdigital/sounds/691890/"
+    },
+    {
+      "id": "kitten-attention",
+      "file": "sounds/kitten/attention.mp3",
+      "duration_ms": 3995,
+      "titles": {
+        "en": "Attention Please",
+        "en-US": "Attention Please",
+        "ar-EG": "انتبهوا من فضلكم",
+        "de-DE": "Aufmerksamkeit bitte",
+        "es-ES": "Atención, por favor",
+        "fil-PH": "Pansin Naman",
+        "fr-FR": "Attention s'il vous plaît",
+        "hi-IN": "ध्यान दीजिए",
+        "id-ID": "Perhatikan Aku",
+        "pt-BR": "Atenção, por favor",
+        "ru-RU": "Внимание, пожалуйста"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Luke100000",
+      "source_url": "https://freesound.org/people/Luke100000/sounds/476918/"
+    },
+    {
+      "id": "kitten-snowball",
+      "file": "sounds/kitten/snowball.mp3",
+      "duration_ms": 7248,
+      "titles": {
+        "en": "Kitten Calls",
+        "en-US": "Kitten Calls",
+        "ar-EG": "نداءات القطة الصغيرة",
+        "de-DE": "Kätzchenrufe",
+        "es-ES": "Llamados de gatito",
+        "fil-PH": "Tawag ng Kuting",
+        "fr-FR": "Appels de chaton",
+        "hi-IN": "बच्चे की पुकार",
+        "id-ID": "Panggilan Anak Kucing",
+        "pt-BR": "Chamados de gatinho",
+        "ru-RU": "Зов котёнка"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Nicholas A. Judy",
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Kitten%2C%20Meow_Nicholas%20Judy_TDC.mp3"
+    },
+    {
+      "id": "kitten-evil",
+      "file": "sounds/kitten/evil.mp3",
+      "duration_ms": 4338,
+      "titles": {
+        "en": "Evil Mew",
+        "en-US": "Evil Mew",
+        "ar-EG": "مواء شرير",
+        "de-DE": "Böses Mauzen",
+        "es-ES": "Maullido malvado",
+        "fil-PH": "Masamang Ngiyaw",
+        "fr-FR": "Miaou maléfique",
+        "hi-IN": "शरारती म्याऊं",
+        "id-ID": "Meong Jahat",
+        "pt-BR": "Miado maligno",
+        "ru-RU": "Злое мяу"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "kyles",
+      "source_url": "https://freesound.org/people/kyles/sounds/51809/"
+    }
+  ]
 }
