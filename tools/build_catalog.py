@@ -14,6 +14,8 @@ LOCALES = ["en", "en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN",
 COLORS = {"butter", "blush", "lilac", "mint", "peach"}
 MOODS = {"calm", "happy", "sleepy", "angry", "shock"}
 LICENSES = {"CC0", "CC-BY-3.0", "CC-BY-4.0"}
+IMAGE_SIDE = (256, 384)
+IMAGE_MAX_BYTES = 40960
 IMAGE_LICENSES = {"CC0", "PDM", "CC-BY-2.0", "CC-BY-2.5", "CC-BY-3.0", "CC-BY-4.0", "Unsplash", "Pexels"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 MIN_VISIBLE = 6
@@ -28,6 +30,34 @@ def check_titles(t, where, errs):
             errs.append(f"{where}: titles.{k} missing or empty")
 
 
+def webp_size(data):
+    """(width, height) of a WebP from its first chunk header, or None."""
+    if len(data) < 30 or data[:4] != b"RIFF" or data[8:12] != b"WEBP":
+        return None
+    kind, p = data[12:16], data[20:]
+    if kind == b"VP8 " and p[3:6] == b"\x9d\x01\x2a":
+        return int.from_bytes(p[6:8], "little") & 0x3FFF, int.from_bytes(p[8:10], "little") & 0x3FFF
+    if kind == b"VP8L" and p[0] == 0x2F:
+        v = int.from_bytes(p[1:5], "little")
+        return (v & 0x3FFF) + 1, ((v >> 14) & 0x3FFF) + 1
+    if kind == b"VP8X":
+        return int.from_bytes(p[4:7], "little") + 1, int.from_bytes(p[7:10], "little") + 1
+    return None
+
+
+def check_image_file(path, where, errs):
+    data = path.read_bytes()
+    if len(data) > IMAGE_MAX_BYTES:
+        errs.append(f"{where}: image is {len(data)} bytes, max {IMAGE_MAX_BYTES}")
+    size = webp_size(data)
+    if size is None:
+        errs.append(f"{where}: image is not a WebP")
+    elif size[0] != size[1]:
+        errs.append(f"{where}: image must be square, is {size[0]}x{size[1]}")
+    elif not IMAGE_SIDE[0] <= size[0] <= IMAGE_SIDE[1]:
+        errs.append(f"{where}: image side must be {IMAGE_SIDE[0]}-{IMAGE_SIDE[1]} px, is {size[0]}")
+
+
 def check_image(root, obj, expected, where, errs):
     """Validate the optional image + image_credit of a sound or pack."""
     img = obj.get("image")
@@ -38,6 +68,8 @@ def check_image(root, obj, expected, where, errs):
         return
     if not (root / img).is_file():
         errs.append(f"{where}: image {img} does not exist")
+    else:
+        check_image_file(root / img, where, errs)
     cr = obj.get("image_credit")
     if not isinstance(cr, dict):
         errs.append(f"{where}: image_credit missing")
@@ -110,6 +142,26 @@ def validate(root, packs):
                 errs.append(f"{w}: source_url must start with https://")
             if not isinstance(s.get("author"), str) or not s["author"].strip():
                 errs.append(f"{w}: author is empty")
+    # one source photo may serve two targets only when declared and far apart
+    users = {}
+    for f, p in packs:
+        if isinstance(p.get("order"), int):
+            if p.get("image"):
+                users.setdefault(p["image_credit"].get("source_url") if isinstance(p.get("image_credit"), dict) else None, []).append(
+                    (f"cover:{p.get('id')}", p["order"], p))
+            for s in p.get("sounds", []):
+                if s.get("image"):
+                    users.setdefault(s["image_credit"].get("source_url") if isinstance(s.get("image_credit"), dict) else None, []).append(
+                        (s.get("id"), p["order"], s))
+    orders = {i: o for group in users.values() for i, o, _ in group}
+    for url, group in users.items():
+        for tid, order, obj in group[1:]:
+            first = group[0][0]
+            ref = obj.get("image_reuse_of")
+            if ref != first:
+                errs.append(f"{tid}: image source {url} already used by {first} (declare image_reuse_of)")
+            elif abs(orders[first] - order) < 3:
+                errs.append(f"{tid}: reused image of {first} must be 3+ pack positions away")
     # survival rule (Pitfall 8, D-02)
     cat = root / "catalog.json"
     if cat.is_file():
@@ -181,7 +233,12 @@ def run(root, check_only):
 
 
 def selftest():
-    def mk(root, sounds_a=6, sounds_b=5, title_missing=False, bad_slug=False):
+    def webp(w, h, pad=0):
+        v = (w - 1) | ((h - 1) << 14)
+        body = b"\x2f" + v.to_bytes(4, "little") + b"\0" * (12 + pad)
+        return b"RIFF" + (4 + 8 + len(body)).to_bytes(4, "little") + b"WEBP" + b"VP8L" + len(body).to_bytes(4, "little") + body
+
+    def mk(root, sounds_a=6, sounds_b=5, title_missing=False, bad_slug=False, img=None):
         (root / "packs").mkdir(parents=True)
         (root / "tools").mkdir()
         (root / "tools" / "removed_ids.txt").write_text("# none\n")
@@ -199,6 +256,12 @@ def selftest():
                 snds.append({"id": sid, "file": f"sounds/{pid}/{slug}.mp3", "duration_ms": 500, "titles": st,
                              "face": {"fur": 0, "mood": "calm"}, "license": "CC0", "author": "a",
                              "source_url": "https://example.org/x"})
+            if img is not None and pid == "aaa":
+                (root / "images" / "aaa").mkdir(parents=True)
+                (root / "images" / "aaa" / "aaa-s0.webp").write_bytes(img.get("data", webp(320, 320)))
+                snds[0]["image"] = img.get("path", "images/aaa/aaa-s0.webp")
+                snds[0]["image_credit"] = {"title": "t", "author": "a", "license": img.get("license", "CC0"),
+                                           "source_url": img.get("source", "https://example.org/p")}
             (root / "packs" / f"{pid}.json").write_text(json.dumps(
                 {"id": pid, "emoji": "x", "color": "butter", "locked": False, "order": order,
                  "titles": titles, "sounds": snds}))
@@ -226,6 +289,38 @@ def selftest():
     assert validate(d3, load_packs(d3)), "removed id must fail"
     (d3 / "tools" / "removed_ids.txt").write_text("aaa-s0\n")
     assert not validate(d3, load_packs(d3)), "listed removed id must pass"
+    assert not validate(*(lambda t: (t, load_packs(t)))(tree(img={}))), "valid image must pass"
+    bad = {
+        "wrong path": {"path": "images/aaa/other.webp"},
+        "non-WebP": {"data": b"x" * 40},
+        "non-square": {"data": webp(320, 256)},
+        "400 px": {"data": webp(400, 400)},
+        "oversized": {"data": webp(320, 320, IMAGE_MAX_BYTES)},
+        "SA licence": {"license": "CC-BY-SA-4.0"},
+        "http source": {"source": "http://example.org/p"},
+    }
+    for name, kw in bad.items():
+        t = tree(img=kw)
+        assert validate(t, load_packs(t)), f"{name} must fail"
+    t = tree(img={})
+    (t / "images" / "aaa" / "aaa-s0.webp").unlink()
+    assert validate(t, load_packs(t)), "missing image file must fail"
+    # same source on two targets: needs image_reuse_of and 3+ positions between packs
+    t = tree(img={})
+    pb = json.loads((t / "packs" / "bbb.json").read_text())
+    (t / "images" / "bbb").mkdir()
+    (t / "images" / "bbb" / "bbb-s0.webp").write_bytes(webp(320, 320))
+    pb["sounds"][0].update(image="images/bbb/bbb-s0.webp",
+                           image_credit=json.loads((t / "packs" / "aaa.json").read_text())["sounds"][0]["image_credit"])
+    pb["order"] = 5
+    (t / "packs" / "bbb.json").write_text(json.dumps(pb))
+    assert validate(t, load_packs(t)), "undeclared duplicate source must fail"
+    pb["sounds"][0]["image_reuse_of"] = "aaa-s0"
+    (t / "packs" / "bbb.json").write_text(json.dumps(pb))
+    assert not validate(t, load_packs(t)), "declared far-apart reuse must pass"
+    pb["order"] = 3
+    (t / "packs" / "bbb.json").write_text(json.dumps(pb))
+    assert validate(t, load_packs(t)), "reuse of a near pack must fail"
     print("selftest ok")
     return 0
 
