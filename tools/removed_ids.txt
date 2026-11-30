@@ -1,1 +1,11 @@
 # removed ids: one sound id per line. Ids listed here may disappear from catalog.json; every other shipped id must survive.
+# Big Cats is lion + tiger only (owner rule); retired before 1.0.0 shipped
+bigcats-cougar-growl
+bigcats-leopard-cough
+bigcats-lynx-huff
+bigcats-serval-hiss
+bigcats-caracal-kitten-1
+bigcats-caracal-kitten-2
+bigcats-caracal-kitten-3
+bigcats-caracal-kitten-4
+bigcats-caracal-kitten-5

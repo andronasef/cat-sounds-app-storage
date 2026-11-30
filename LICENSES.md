@@ -161,19 +161,10 @@ Every clip is a real recording published under CC0 or a Creative Commons Attribu
 - Lion Call - geoffvt - CC0 - https://freesound.org/people/geoffvt/sounds/838526/
 - Tiger Snarl - schots - CC0 - https://freesound.org/people/schots/sounds/439280/
 - Lion Growl - GJ55GB - CC0 - https://freesound.org/people/GJ55GB/sounds/488348/
-- Cougar Growl - redaxoid - CC0 - https://freesound.org/people/redaxoid/sounds/881060/
 - Lion Bellow - Bidone - CC0 - https://freesound.org/people/Bidone/sounds/69572/
 - Tiger Cry - Bidone - CC0 - https://freesound.org/people/Bidone/sounds/67357/
 - Zoo Tiger - lauramellis - CC0 - https://freesound.org/people/lauramellis/sounds/263115/
 - Tiger Roars - jeremywen - CC-BY-4.0 - https://freesound.org/people/jeremywen/sounds/347258/
-- Leopard Cough - drobiumdesign - CC-BY-3.0 - https://freesound.org/people/drobiumdesign/sounds/346402/
-- Lynx Huff - TheKingOfGeeks360 - CC0 - https://freesound.org/people/TheKingOfGeeks360/sounds/844316/
-- Serval Hiss - TheKingOfGeeks360 - CC0 - https://freesound.org/people/TheKingOfGeeks360/sounds/867552/
-- Caracal Kitten 1 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647635/
-- Caracal Kitten 2 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647634/
-- Caracal Kitten 3 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647633/
-- Caracal Kitten 4 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647639/
-- Caracal Kitten 5 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647638/
 
 ## Mama & Kittens (mama)
 
