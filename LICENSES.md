@@ -156,15 +156,45 @@ Every clip is a real recording published under CC0 or a Creative Commons Attribu
 
 ## Big Cats (bigcats)
 
-_No clips yet._
-
+- Lion Roar - Bidone - CC0 - https://freesound.org/people/Bidone/sounds/69570/
+- Tiger Roar - eZZin - CC0 - https://freesound.org/people/eZZin/sounds/811790/
+- Lion Call - geoffvt - CC0 - https://freesound.org/people/geoffvt/sounds/838526/
+- Tiger Snarl - schots - CC0 - https://freesound.org/people/schots/sounds/439280/
+- Lion Growl - GJ55GB - CC0 - https://freesound.org/people/GJ55GB/sounds/488348/
+- Cougar Growl - redaxoid - CC0 - https://freesound.org/people/redaxoid/sounds/881060/
+- Lion Bellow - Bidone - CC0 - https://freesound.org/people/Bidone/sounds/69572/
+- Tiger Cry - Bidone - CC0 - https://freesound.org/people/Bidone/sounds/67357/
+- Zoo Tiger - lauramellis - CC0 - https://freesound.org/people/lauramellis/sounds/263115/
+- Tiger Roars - jeremywen - CC-BY-4.0 - https://freesound.org/people/jeremywen/sounds/347258/
+- Leopard Cough - drobiumdesign - CC-BY-3.0 - https://freesound.org/people/drobiumdesign/sounds/346402/
+- Lynx Huff - TheKingOfGeeks360 - CC0 - https://freesound.org/people/TheKingOfGeeks360/sounds/844316/
+- Serval Hiss - TheKingOfGeeks360 - CC0 - https://freesound.org/people/TheKingOfGeeks360/sounds/867552/
+- Caracal Kitten 1 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647635/
+- Caracal Kitten 2 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647634/
+- Caracal Kitten 3 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647633/
+- Caracal Kitten 4 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647639/
+- Caracal Kitten 5 - druulian - CC0 - https://freesound.org/people/druulian/sounds/647638/
 
 ## Mama & Kittens (mama)
 
-_No clips yet._
-
+- Calling Mom - Tompalompa - CC0 - https://freesound.org/people/Tompalompa/sounds/475913/
+- Nursing Purr - sounds_from_palestine - CC0 - https://freesound.org/people/sounds_from_palestine/sounds/811900/
+- Feeding Purr - barkenov - CC0 - https://freesound.org/people/barkenov/sounds/440698/
+- Kitten Chorus - Rehanjo - CC0 - https://freesound.org/people/Rehanjo/sounds/593604/
+- Kitten Squeaks - videog - CC0 - https://freesound.org/people/videog/sounds/149191/
+- Mother Purr - SieuAmThanh - CC0 - https://freesound.org/people/SieuAmThanh/sounds/400574/
 
 ## Seasonal (seasonal)
 
-_No clips yet._
-
+- Night Duet - SamuelGremaud - CC0 - https://freesound.org/people/SamuelGremaud/sounds/429191/
+- Rooftop Duet - reishugo - CC0 - https://freesound.org/people/reishugo/sounds/346907/
+- Longing Call - itiman - CC0 - https://freesound.org/people/itiman/sounds/696289/
+- Crying Call - mijilpamungkas - CC0 - https://freesound.org/people/mijilpamungkas/sounds/827534/
+- Eerie Call - simo170075 - CC0 - https://freesound.org/people/simo170075/sounds/410744/
+- Tweet Call - missozzy - CC0 - https://freesound.org/people/missozzy/sounds/172006/
+- Desperate Meow - itiman - CC0 - https://freesound.org/people/itiman/sounds/696287/
+- Smooth Call - itiman - CC0 - https://freesound.org/people/itiman/sounds/696284/
+- Sweet Call - itiman - CC0 - https://freesound.org/people/itiman/sounds/696286/
+- Soft Whine - itiman - CC0 - https://freesound.org/people/itiman/sounds/696285/
+- Beep Meow - itiman - CC0 - https://freesound.org/people/itiman/sounds/696288/
+- Courtship Spat - drummy - CC0 - https://freesound.org/people/drummy/sounds/518171/
