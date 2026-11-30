@@ -282,9 +282,20 @@ def vision_bin():
     return _vision_bin[0]
 
 
+def parse_vision(stdout):
+    """First JSON line of vision.swift output; Skip when it trapped (empty) or reported an error."""
+    try:
+        v = json.loads(stdout.splitlines()[0])
+    except (IndexError, json.JSONDecodeError) as e:
+        raise Skip("vision failed") from e
+    if "error" in v:
+        raise Skip("vision: " + str(v["error"]))
+    return v
+
+
 def vision(path):
     r = subprocess.run([str(vision_bin()), str(path)], capture_output=True, text=True)
-    return json.loads(r.stdout.splitlines()[0])
+    return parse_vision(r.stdout)
 
 
 def vision_verdict(v, expect):
@@ -616,6 +627,13 @@ def selftest():
            dict(good_v, labels=[{"id": "dog", "conf": 0.9}]),
            dict(good_v, labels=[{"id": "cat", "conf": 0.9}, {"id": "tiger", "conf": 0.5}])]
     res.append(ok(vision_verdict(good_v, ["cat"]) is None and all(vision_verdict(b, ["cat"]) for b in bad), "vision verdict accepts cat, rejects face/small/text/people/other"))
+    skipped = 0
+    for out in ("", "\n", "not json", '{"path": "x", "error": "unreadable"}'):
+        try:
+            parse_vision(out)
+        except Skip:
+            skipped += 1
+    res.append(ok(skipped == 4 and parse_vision(json.dumps(good_v) + "\n") == good_v, "vision output: empty, garbage and unreadable skip the candidate"))
     # the Pexels key must never reach a file
     dummy = "selftest-dummy-" + "key-0123456789"
     old = os.environ.get("PEXELS_API_KEY")
