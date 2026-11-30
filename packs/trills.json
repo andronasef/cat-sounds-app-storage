@@ -1,0 +1,21 @@
+{
+  "id": "trills",
+  "emoji": "🎶",
+  "color": "lilac",
+  "locked": true,
+  "order": 8,
+  "titles": {
+    "en": "Trills & Chirps",
+    "en-US": "Trills & Chirps",
+    "ar-EG": "زقزقة وهديل",
+    "de-DE": "Trillern & Zirpen",
+    "es-ES": "Trinos y gorjeos",
+    "fil-PH": "Huni at Huni",
+    "fr-FR": "Trilles et gazouillis",
+    "hi-IN": "चहचहाहट",
+    "id-ID": "Kicauan & Cericit",
+    "pt-BR": "Trinados e pios",
+    "ru-RU": "Трели и чириканье"
+  },
+  "sounds": []
+}

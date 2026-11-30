@@ -1,0 +1,21 @@
+{
+  "id": "bigcats",
+  "emoji": "🦁",
+  "color": "peach",
+  "locked": true,
+  "order": 10,
+  "titles": {
+    "en": "Big Cats",
+    "en-US": "Big Cats",
+    "ar-EG": "القطط الكبيرة",
+    "de-DE": "Großkatzen",
+    "es-ES": "Grandes felinos",
+    "fil-PH": "Malalaking Pusa",
+    "fr-FR": "Grands félins",
+    "hi-IN": "बड़ी बिल्लियां",
+    "id-ID": "Kucing Besar",
+    "pt-BR": "Grandes felinos",
+    "ru-RU": "Большие кошки"
+  },
+  "sounds": []
+}

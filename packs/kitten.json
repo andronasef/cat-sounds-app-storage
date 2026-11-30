@@ -1,0 +1,21 @@
+{
+  "id": "kitten",
+  "emoji": "🍼",
+  "color": "blush",
+  "locked": false,
+  "order": 2,
+  "titles": {
+    "en": "Kitten",
+    "en-US": "Kitten",
+    "ar-EG": "قطة صغيرة",
+    "de-DE": "Kätzchen",
+    "es-ES": "Gatito",
+    "fil-PH": "Kuting",
+    "fr-FR": "Chaton",
+    "hi-IN": "बिल्ली का बच्चा",
+    "id-ID": "Anak Kucing",
+    "pt-BR": "Gatinho",
+    "ru-RU": "Котёнок"
+  },
+  "sounds": []
+}

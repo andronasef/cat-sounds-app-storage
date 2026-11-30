@@ -1,0 +1,21 @@
+{
+  "id": "seasonal",
+  "emoji": "🎃",
+  "color": "blush",
+  "locked": true,
+  "order": 12,
+  "titles": {
+    "en": "Seasonal",
+    "en-US": "Seasonal",
+    "ar-EG": "موسمي",
+    "de-DE": "Saisonal",
+    "es-ES": "De temporada",
+    "fil-PH": "Pang-panahon",
+    "fr-FR": "De saison",
+    "hi-IN": "मौसमी",
+    "id-ID": "Musiman",
+    "pt-BR": "Sazonal",
+    "ru-RU": "Сезонные"
+  },
+  "sounds": []
+}

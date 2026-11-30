@@ -1,0 +1,21 @@
+{
+  "id": "mama",
+  "emoji": "🐈",
+  "color": "butter",
+  "locked": true,
+  "order": 11,
+  "titles": {
+    "en": "Mama & Kittens",
+    "en-US": "Mama & Kittens",
+    "ar-EG": "الأم وصغارها",
+    "de-DE": "Mama & Kätzchen",
+    "es-ES": "Mamá y gatitos",
+    "fil-PH": "Nanay at Kuting",
+    "fr-FR": "Maman et chatons",
+    "hi-IN": "माँ और बच्चे",
+    "id-ID": "Induk & Anak",
+    "pt-BR": "Mamãe e filhotes",
+    "ru-RU": "Мама и котята"
+  },
+  "sounds": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "meow",
+  "emoji": "🐱",
+  "color": "butter",
+  "locked": false,
+  "order": 1,
+  "titles": {
+    "en": "Meow",
+    "en-US": "Meow",
+    "ar-EG": "مواء",
+    "de-DE": "Miau",
+    "es-ES": "Miau",
+    "fil-PH": "Meow",
+    "fr-FR": "Miaou",
+    "hi-IN": "म्याऊं",
+    "id-ID": "Meong",
+    "pt-BR": "Miau",
+    "ru-RU": "Мяу"
+  },
+  "sounds": []
+}

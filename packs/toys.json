@@ -1,0 +1,21 @@
+{
+  "id": "toys",
+  "emoji": "🧶",
+  "color": "mint",
+  "locked": true,
+  "order": 9,
+  "titles": {
+    "en": "Toys",
+    "en-US": "Toys",
+    "ar-EG": "ألعاب",
+    "de-DE": "Spielzeug",
+    "es-ES": "Juguetes",
+    "fil-PH": "Laruan",
+    "fr-FR": "Jouets",
+    "hi-IN": "खिलौने",
+    "id-ID": "Mainan",
+    "pt-BR": "Brinquedos",
+    "ru-RU": "Игрушки"
+  },
+  "sounds": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "purr",
+  "emoji": "😴",
+  "color": "lilac",
+  "locked": false,
+  "order": 3,
+  "titles": {
+    "en": "Purr",
+    "en-US": "Purr",
+    "ar-EG": "خرخرة",
+    "de-DE": "Schnurren",
+    "es-ES": "Ronroneo",
+    "fil-PH": "Hagok",
+    "fr-FR": "Ronron",
+    "hi-IN": "घुरघुराहट",
+    "id-ID": "Dengkuran",
+    "pt-BR": "Ronronar",
+    "ru-RU": "Мурлыканье"
+  },
+  "sounds": []
+}

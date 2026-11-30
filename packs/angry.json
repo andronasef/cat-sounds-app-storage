@@ -1,0 +1,21 @@
+{
+  "id": "angry",
+  "emoji": "😾",
+  "color": "peach",
+  "locked": false,
+  "order": 5,
+  "titles": {
+    "en": "Angry & Hiss",
+    "en-US": "Angry & Hiss",
+    "ar-EG": "غاضب وفحيح",
+    "de-DE": "Wütend & Fauchen",
+    "es-ES": "Enfadado y bufido",
+    "fil-PH": "Galit at Sitsit",
+    "fr-FR": "Colère et sifflement",
+    "hi-IN": "गुस्सा और फुफकार",
+    "id-ID": "Marah & Mendesis",
+    "pt-BR": "Bravo e chiado",
+    "ru-RU": "Злость и шипение"
+  },
+  "sounds": []
+}

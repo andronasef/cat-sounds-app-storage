@@ -1,0 +1,21 @@
+{
+  "id": "fight",
+  "emoji": "💥",
+  "color": "blush",
+  "locked": true,
+  "order": 7,
+  "titles": {
+    "en": "Cat Fight",
+    "en-US": "Cat Fight",
+    "ar-EG": "عراك القطط",
+    "de-DE": "Katzenkampf",
+    "es-ES": "Pelea de gatos",
+    "fil-PH": "Away ng Pusa",
+    "fr-FR": "Bagarre de chats",
+    "hi-IN": "बिल्लियों की लड़ाई",
+    "id-ID": "Kucing Berkelahi",
+    "pt-BR": "Briga de gatos",
+    "ru-RU": "Кошачья драка"
+  },
+  "sounds": []
+}

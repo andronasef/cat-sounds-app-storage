@@ -1,0 +1,21 @@
+{
+  "id": "happy",
+  "emoji": "😻",
+  "color": "mint",
+  "locked": false,
+  "order": 4,
+  "titles": {
+    "en": "Happy & Cute",
+    "en-US": "Happy & Cute",
+    "ar-EG": "سعيد ولطيف",
+    "de-DE": "Glücklich & Süß",
+    "es-ES": "Feliz y tierno",
+    "fil-PH": "Masaya at Cute",
+    "fr-FR": "Heureux et mignon",
+    "hi-IN": "खुश और क्यूट",
+    "id-ID": "Senang & Lucu",
+    "pt-BR": "Feliz e fofo",
+    "ru-RU": "Радость и милота"
+  },
+  "sounds": []
+}

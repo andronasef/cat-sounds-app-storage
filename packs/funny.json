@@ -1,0 +1,21 @@
+{
+  "id": "funny",
+  "emoji": "😹",
+  "color": "butter",
+  "locked": false,
+  "order": 6,
+  "titles": {
+    "en": "Funny",
+    "en-US": "Funny",
+    "ar-EG": "مضحك",
+    "de-DE": "Lustig",
+    "es-ES": "Gracioso",
+    "fil-PH": "Nakakatawa",
+    "fr-FR": "Drôle",
+    "hi-IN": "मज़ेदार",
+    "id-ID": "Lucu",
+    "pt-BR": "Engraçado",
+    "ru-RU": "Смешные"
+  },
+  "sounds": []
+}
