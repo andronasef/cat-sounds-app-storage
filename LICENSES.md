@@ -189,3 +189,9 @@ Every clip is a real recording published under CC0 or a Creative Commons Attribu
 - Soft Whine - itiman - CC0 - https://freesound.org/people/itiman/sounds/696285/
 - Beep Meow - itiman - CC0 - https://freesound.org/people/itiman/sounds/696288/
 - Courtship Spat - drummy - CC0 - https://freesound.org/people/drummy/sounds/518171/
+
+## Photos
+
+Tile and cover photos, with author, license and source.
+
+- meow-classic - MEOW! - cogdogblog - CC0 - https://www.flickr.com/photos/37996646802@N01/54613647507

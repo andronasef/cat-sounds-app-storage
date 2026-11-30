@@ -41,7 +41,14 @@
       },
       "license": "CC0",
       "author": "steffcaffrey",
-      "source_url": "https://freesound.org/people/steffcaffrey/sounds/479272/"
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/479272/",
+      "image": "images/meow/meow-classic.webp",
+      "image_credit": {
+        "title": "MEOW!",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/54613647507"
+      }
     },
     {
       "id": "meow-double",

@@ -19,6 +19,12 @@ python3 -I tools/fetch.py add-direct meow tiny --audio-url <mp3 url> --source-ur
 `add` checks license, vocabulary and loudness, normalizes with `tools/norm.sh`, then appends the sound to
 `packs/<pack>.json`. Fill the other title locales in that JSON by hand.
 
+## Photos
+
+A sound or pack may carry `image` and `image_credit` (`title`, `author`, `license`, `source_url`).
+Sound photos live at `images/<pack>/<sound id>.webp`, pack covers at `images/covers/<pack id>.webp`.
+Allowed licenses: CC0, PDM, CC-BY-2.0/2.5/3.0/4.0, Unsplash, Pexels. Each photo is credited in `LICENSES.md`.
+
 ## Rebuild
 
 ```sh

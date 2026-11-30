@@ -14,6 +14,7 @@ LOCALES = ["en", "en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN",
 COLORS = {"butter", "blush", "lilac", "mint", "peach"}
 MOODS = {"calm", "happy", "sleepy", "angry", "shock"}
 LICENSES = {"CC0", "CC-BY-3.0", "CC-BY-4.0"}
+IMAGE_LICENSES = {"CC0", "PDM", "CC-BY-2.0", "CC-BY-2.5", "CC-BY-3.0", "CC-BY-4.0", "Unsplash", "Pexels"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 MIN_VISIBLE = 6
 
@@ -25,6 +26,29 @@ def check_titles(t, where, errs):
     for k in LOCALES:
         if not isinstance(t.get(k), str) or not t[k].strip():
             errs.append(f"{where}: titles.{k} missing or empty")
+
+
+def check_image(root, obj, expected, where, errs):
+    """Validate the optional image + image_credit of a sound or pack."""
+    img = obj.get("image")
+    if img is None:
+        return
+    if img != expected:
+        errs.append(f"{where}: image must be {expected}")
+        return
+    if not (root / img).is_file():
+        errs.append(f"{where}: image {img} does not exist")
+    cr = obj.get("image_credit")
+    if not isinstance(cr, dict):
+        errs.append(f"{where}: image_credit missing")
+        return
+    for k in ("title", "author", "license", "source_url"):
+        if not isinstance(cr.get(k), str) or not cr[k].strip():
+            errs.append(f"{where}: image_credit.{k} missing or empty")
+    if cr.get("license") not in IMAGE_LICENSES:
+        errs.append(f"{where}: bad image license {cr.get('license')!r}")
+    if not str(cr.get("source_url", "")).startswith("https://"):
+        errs.append(f"{where}: image_credit.source_url must start with https://")
 
 
 def load_packs(root):
@@ -53,6 +77,7 @@ def validate(root, packs):
         if not isinstance(p.get("emoji"), str) or not p.get("emoji"):
             errs.append(f"{pid}: emoji missing")
         check_titles(p.get("titles"), f"{pid}", errs)
+        check_image(root, p, f"images/covers/{pid}.webp", pid, errs)
         for s in p.get("sounds", []):
             sid = s.get("id", "?")
             w = f"{pid}/{sid}"
@@ -69,6 +94,7 @@ def validate(root, packs):
             elif not (root / s["file"]).is_file():
                 errs.append(f"{w}: file {s['file']} does not exist")
             check_titles(s.get("titles"), w, errs)
+            check_image(root, s, f"images/{pid}/{sid}.webp", w, errs)
             face = s.get("face") or {}
             fur = face.get("fur")
             if not isinstance(fur, int) or isinstance(fur, bool) or not 0 <= fur <= 5:
@@ -99,16 +125,25 @@ def validate(root, packs):
     return errs
 
 
+def with_image(src, base):
+    """Copy the optional image fields of src onto the output dict base."""
+    for k in ("image", "image_credit"):
+        if k in src:
+            base[k] = src[k]
+    return base
+
+
 def build(root, packs):
     out = []
+    photos = []
     for _, p in sorted(packs, key=lambda x: x[1]["order"]):
         sounds = p.get("sounds", [])
-        out.append({
+        out.append(with_image(p, {
             "id": p["id"], "emoji": p["emoji"], "color": p["color"], "locked": p["locked"],
             "hidden": len(sounds) < MIN_VISIBLE, "order": p["order"], "titles": p["titles"],
-            "sounds": [{k: s[k] for k in ("id", "file", "duration_ms", "titles", "face", "license", "author", "source_url")}
+            "sounds": [with_image(s, {k: s[k] for k in ("id", "file", "duration_ms", "titles", "face", "license", "author", "source_url")})
                        for s in sounds],
-        })
+        }))
     catalog = json.dumps({"version": 1, "packs": out}, ensure_ascii=False, separators=(",", ":")) + "\n"
     lic = ["# Licenses and credits", "",
            "Every clip is a real recording published under CC0 or a Creative Commons Attribution license.", ""]
@@ -118,6 +153,14 @@ def build(root, packs):
             lic += ["_No clips yet._", ""]
         for s in p["sounds"]:
             lic.append(f"- {s['titles']['en']} - {s['author']} - {s['license']} - {s['source_url']}")
+        lic.append("")
+        if "image" in p:
+            photos.append((f"{p['id']} (cover)", p["image_credit"]))
+        photos += [(s["id"], s["image_credit"]) for s in p["sounds"] if "image" in s]
+    if photos:
+        lic += ["## Photos", "", "Tile and cover photos, with author, license and source.", ""]
+        for target, c in photos:
+            lic.append(f"- {target} - {c['title']} - {c['author']} - {c['license']} - {c['source_url']}")
         lic.append("")
     return catalog, "\n".join(lic)
 
