@@ -17,6 +17,13 @@
     "pt-BR": "Mamãe e filhotes",
     "ru-RU": "Мама и котята"
   },
+  "image": "images/covers/mama.webp",
+  "image_credit": {
+    "title": "A mother cat nurses her kittens",
+    "author": "Maximus Beaumont",
+    "license": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-mother-cat-nurses-her-kittens-k6i1NKpSKW0"
+  },
   "sounds": [
     {
       "id": "mama-calling-mom",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "Tompalompa",
-      "source_url": "https://freesound.org/people/Tompalompa/sounds/475913/"
+      "source_url": "https://freesound.org/people/Tompalompa/sounds/475913/",
+      "image": "images/mama/mama-calling-mom.webp",
+      "image_credit": {
+        "title": "white cat with kittens",
+        "author": "Guslin Al-Fikrah",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/white-cat-with-kittens-i5tI_m3prA8"
+      }
     },
     {
       "id": "mama-nursing-purr",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "sounds_from_palestine",
-      "source_url": "https://freesound.org/people/sounds_from_palestine/sounds/811900/"
+      "source_url": "https://freesound.org/people/sounds_from_palestine/sounds/811900/",
+      "image": "images/mama/mama-nursing-purr.webp",
+      "image_credit": {
+        "title": "Two orange kittens nursing from their mother",
+        "author": "Ogie",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/two-orange-kittens-nursing-from-their-mother-2XQRaVFx7mo"
+      }
     },
     {
       "id": "mama-feeding-purr",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "barkenov",
-      "source_url": "https://freesound.org/people/barkenov/sounds/440698/"
+      "source_url": "https://freesound.org/people/barkenov/sounds/440698/",
+      "image": "images/mama/mama-feeding-purr.webp",
+      "image_credit": {
+        "title": "Mother cat nursing her kitten on stone steps",
+        "author": "Syawish Rehman",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/mother-cat-nursing-her-kitten-on-stone-steps-B3-yxVfDaw4"
+      }
     },
     {
       "id": "mama-kitten-chorus",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "Rehanjo",
-      "source_url": "https://freesound.org/people/Rehanjo/sounds/593604/"
+      "source_url": "https://freesound.org/people/Rehanjo/sounds/593604/",
+      "image": "images/mama/mama-kitten-chorus.webp",
+      "image_credit": {
+        "title": "Kitten Litter",
+        "author": "mnsc",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/49976053@N00/54916709912"
+      }
     },
     {
       "id": "mama-kitten-squeaks",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "videog",
-      "source_url": "https://freesound.org/people/videog/sounds/149191/"
+      "source_url": "https://freesound.org/people/videog/sounds/149191/",
+      "image": "images/mama/mama-kitten-squeaks.webp",
+      "image_credit": {
+        "title": "A mother cat of Meitei domestic cat breed (Meitei house cat variety) suckling her only little newborn baby kitten 02",
+        "author": "Haoreima",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_mother_cat_of_Meitei_domestic_cat_breed_(Meitei_house_cat_variety)_suckling_her_only_little_newborn_baby_kitten_02.jpg"
+      }
     },
     {
       "id": "mama-mother-purr",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "SieuAmThanh",
-      "source_url": "https://freesound.org/people/SieuAmThanh/sounds/400574/"
+      "source_url": "https://freesound.org/people/SieuAmThanh/sounds/400574/",
+      "image": "images/mama/mama-mother-purr.webp",
+      "image_credit": {
+        "title": "Cat grooming kitten",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3584089/free-photo-image-two-cats-animal"
+      }
     }
   ]
 }

@@ -21,7 +21,7 @@ python3 -I tools/fetch.py add-direct meow tiny --audio-url <mp3 url> --source-ur
 
 ## Photos
 
-A sound or pack may carry `image` and `image_credit` (`title`, `author`, `license`, `source_url`).
+Every sound and every pack needs an `image` and `image_credit` (`title`, `author`, `license`, `source_url`); the catalog does not build without them.
 Sound photos live at `images/<pack>/<sound id>.webp`, pack covers at `images/covers/<pack id>.webp`
 (320 px square WebP, at most 40 KB). Allowed licenses: CC0, PDM, Unsplash, Pexels, CC-BY-2.0/2.5/3.0/4.0.
 Never NC, ND, SA, editorial, people, text, logos or watermarks. Each photo is credited in `LICENSES.md`.

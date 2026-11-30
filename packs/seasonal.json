@@ -17,6 +17,13 @@
     "pt-BR": "Sazonal",
     "ru-RU": "Сезонные"
   },
+  "image": "images/covers/seasonal.webp",
+  "image_credit": {
+    "title": "Mocha Siberian Cat",
+    "author": "Kurtfetherolf",
+    "license": "PDM",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mocha_Siberian_Cat.JPG"
+  },
   "sounds": [
     {
       "id": "seasonal-night-duet",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "SamuelGremaud",
-      "source_url": "https://freesound.org/people/SamuelGremaud/sounds/429191/"
+      "source_url": "https://freesound.org/people/SamuelGremaud/sounds/429191/",
+      "image": "images/seasonal/seasonal-night-duet.webp",
+      "image_credit": {
+        "title": "a cat sitting on the ground next to a bike",
+        "author": "Artur Ament",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-sitting-on-the-ground-next-to-a-bike-cVLafkRk1aU"
+      }
     },
     {
       "id": "seasonal-rooftop-duet",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "reishugo",
-      "source_url": "https://freesound.org/people/reishugo/sounds/346907/"
+      "source_url": "https://freesound.org/people/reishugo/sounds/346907/",
+      "image": "images/seasonal/seasonal-rooftop-duet.webp",
+      "image_credit": {
+        "title": "A couple of cats sitting on top of a roof",
+        "author": "Tatiana Mokhova",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-couple-of-cats-sitting-on-top-of-a-roof-IquH9O34Iv0"
+      }
     },
     {
       "id": "seasonal-longing-call",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "itiman",
-      "source_url": "https://freesound.org/people/itiman/sounds/696289/"
+      "source_url": "https://freesound.org/people/itiman/sounds/696289/",
+      "image": "images/seasonal/seasonal-longing-call.webp",
+      "image_credit": {
+        "title": "A black and white cat looks up at the moon",
+        "author": "David Vilches",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-black-and-white-cat-looks-up-at-the-moon-o5ay0-VG_4c"
+      }
     },
     {
       "id": "seasonal-crying-call",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "mijilpamungkas",
-      "source_url": "https://freesound.org/people/mijilpamungkas/sounds/827534/"
+      "source_url": "https://freesound.org/people/mijilpamungkas/sounds/827534/",
+      "image": "images/seasonal/seasonal-crying-call.webp",
+      "image_credit": {
+        "title": "Seal Point Siamese Kitten",
+        "author": "Beltandpants at en.wikipedia (William Winters",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seal_Point_Siamese_Kitten.JPG"
+      }
     },
     {
       "id": "seasonal-eerie-call",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "simo170075",
-      "source_url": "https://freesound.org/people/simo170075/sounds/410744/"
+      "source_url": "https://freesound.org/people/simo170075/sounds/410744/",
+      "image": "images/seasonal/seasonal-eerie-call.webp",
+      "image_credit": {
+        "title": "Silhouette shot cat tree orange",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3302479/free-photo-image-cat-halloween-statue-silhouette"
+      }
     },
     {
       "id": "seasonal-tweet-call",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "missozzy",
-      "source_url": "https://freesound.org/people/missozzy/sounds/172006/"
+      "source_url": "https://freesound.org/people/missozzy/sounds/172006/",
+      "image": "images/seasonal/seasonal-tweet-call.webp",
+      "image_credit": {
+        "title": "brown tabby cat under white flowers",
+        "author": "Andréas BRUN",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-tabby-cat-under-white-flowers-S0X6zU26ICc"
+      }
     },
     {
       "id": "seasonal-desperate-meow",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "itiman",
-      "source_url": "https://freesound.org/people/itiman/sounds/696287/"
+      "source_url": "https://freesound.org/people/itiman/sounds/696287/",
+      "image": "images/seasonal/seasonal-desperate-meow.webp",
+      "image_credit": {
+        "title": "RT903128",
+        "author": "roland",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/35034347371@N01/52564510054"
+      }
     },
     {
       "id": "seasonal-smooth-call",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "itiman",
-      "source_url": "https://freesound.org/people/itiman/sounds/696284/"
+      "source_url": "https://freesound.org/people/itiman/sounds/696284/",
+      "image": "images/seasonal/seasonal-smooth-call.webp",
+      "image_credit": {
+        "title": "2025/365/6 Ms, Supervisor",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/54251653621"
+      }
     },
     {
       "id": "seasonal-sweet-call",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "itiman",
-      "source_url": "https://freesound.org/people/itiman/sounds/696286/"
+      "source_url": "https://freesound.org/people/itiman/sounds/696286/",
+      "image": "images/seasonal/seasonal-sweet-call.webp",
+      "image_credit": {
+        "title": "Christmas Background",
+        "author": "Travel Photographer",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/christmas-background-R7RWYRIPB0"
+      }
     },
     {
       "id": "seasonal-soft-whine",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "itiman",
-      "source_url": "https://freesound.org/people/itiman/sounds/696285/"
+      "source_url": "https://freesound.org/people/itiman/sounds/696285/",
+      "image": "images/seasonal/seasonal-soft-whine.webp",
+      "image_credit": {
+        "title": "a cat laying in a field of flowers",
+        "author": "Maiken Ingvordsen",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-laying-in-a-field-of-flowers-xPjL34cxtk8"
+      }
     },
     {
       "id": "seasonal-beep-meow",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "itiman",
-      "source_url": "https://freesound.org/people/itiman/sounds/696288/"
+      "source_url": "https://freesound.org/people/itiman/sounds/696288/",
+      "image": "images/seasonal/seasonal-beep-meow.webp",
+      "image_credit": {
+        "title": "brown tabby cat on snow",
+        "author": "Sandra",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-tabby-cat-on-snow-41dAczoRYJY"
+      }
     },
     {
       "id": "seasonal-courtship-spat",
@@ -316,7 +400,14 @@
       },
       "license": "CC0",
       "author": "drummy",
-      "source_url": "https://freesound.org/people/drummy/sounds/518171/"
+      "source_url": "https://freesound.org/people/drummy/sounds/518171/",
+      "image": "images/seasonal/seasonal-courtship-spat.webp",
+      "image_credit": {
+        "title": "a couple of cats standing next to each other",
+        "author": "Sarah Shull",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-couple-of-cats-standing-next-to-each-other-1bUwO-hplm4"
+      }
     }
   ]
 }

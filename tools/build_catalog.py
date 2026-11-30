@@ -59,9 +59,10 @@ def check_image_file(path, where, errs):
 
 
 def check_image(root, obj, expected, where, errs):
-    """Validate the optional image + image_credit of a sound or pack."""
+    """Validate the image + image_credit of a sound or pack; a photo is mandatory."""
     img = obj.get("image")
     if img is None:
+        errs.append(f"{where}: image missing (every sound and pack needs a photo)")
         return
     if img != expected:
         errs.append(f"{where}: image must be {expected}")
@@ -238,7 +239,13 @@ def selftest():
         body = b"\x2f" + v.to_bytes(4, "little") + b"\0" * (12 + pad)
         return b"RIFF" + (4 + 8 + len(body)).to_bytes(4, "little") + b"WEBP" + b"VP8L" + len(body).to_bytes(4, "little") + body
 
-    def mk(root, sounds_a=6, sounds_b=5, title_missing=False, bad_slug=False, img=None):
+    def photo(root, obj, path, source):
+        (root / path).parent.mkdir(parents=True, exist_ok=True)
+        (root / path).write_bytes(webp(320, 320))
+        obj["image"] = path
+        obj["image_credit"] = {"title": "t", "author": "a", "license": "CC0", "source_url": source}
+
+    def mk(root, sounds_a=6, sounds_b=5, title_missing=False, bad_slug=False, img=None, no_photo=None):
         (root / "packs").mkdir(parents=True)
         (root / "tools").mkdir()
         (root / "tools" / "removed_ids.txt").write_text("# none\n")
@@ -253,18 +260,22 @@ def selftest():
                 st = dict(titles)
                 if title_missing and pid == "aaa" and i == 0:
                     del st["ru-RU"]
-                snds.append({"id": sid, "file": f"sounds/{pid}/{slug}.mp3", "duration_ms": 500, "titles": st,
-                             "face": {"fur": 0, "mood": "calm"}, "license": "CC0", "author": "a",
-                             "source_url": "https://example.org/x"})
+                snd = {"id": sid, "file": f"sounds/{pid}/{slug}.mp3", "duration_ms": 500, "titles": st,
+                       "face": {"fur": 0, "mood": "calm"}, "license": "CC0", "author": "a",
+                       "source_url": "https://example.org/x"}
+                if not (no_photo == "sound" and pid == "aaa" and i == 0):
+                    photo(root, snd, f"images/{pid}/{sid}.webp", f"https://example.org/{sid}")
+                snds.append(snd)
             if img is not None and pid == "aaa":
-                (root / "images" / "aaa").mkdir(parents=True)
                 (root / "images" / "aaa" / "aaa-s0.webp").write_bytes(img.get("data", webp(320, 320)))
                 snds[0]["image"] = img.get("path", "images/aaa/aaa-s0.webp")
                 snds[0]["image_credit"] = {"title": "t", "author": "a", "license": img.get("license", "CC0"),
                                            "source_url": img.get("source", "https://example.org/p")}
-            (root / "packs" / f"{pid}.json").write_text(json.dumps(
-                {"id": pid, "emoji": "x", "color": "butter", "locked": False, "order": order,
-                 "titles": titles, "sounds": snds}))
+            pack = {"id": pid, "emoji": "x", "color": "butter", "locked": False, "order": order,
+                    "titles": titles, "sounds": snds}
+            if not (no_photo == "pack" and pid == "aaa"):
+                photo(root, pack, f"images/covers/{pid}.webp", f"https://example.org/{pid}-cover")
+            (root / "packs" / f"{pid}.json").write_text(json.dumps(pack))
 
     def tree(**kw):
         d = Path(tempfile.mkdtemp())
@@ -308,8 +319,6 @@ def selftest():
     # same source on two targets: needs image_reuse_of and 3+ positions between packs
     t = tree(img={})
     pb = json.loads((t / "packs" / "bbb.json").read_text())
-    (t / "images" / "bbb").mkdir()
-    (t / "images" / "bbb" / "bbb-s0.webp").write_bytes(webp(320, 320))
     pb["sounds"][0].update(image="images/bbb/bbb-s0.webp",
                            image_credit=json.loads((t / "packs" / "aaa.json").read_text())["sounds"][0]["image_credit"])
     pb["order"] = 5
@@ -321,6 +330,10 @@ def selftest():
     pb["order"] = 3
     (t / "packs" / "bbb.json").write_text(json.dumps(pb))
     assert validate(t, load_packs(t)), "reuse of a near pack must fail"
+    for what in ("sound", "pack"):
+        t = tree(no_photo=what)
+        errs = validate(t, load_packs(t))
+        assert any("image missing" in e for e in errs), f"{what} without a photo must fail"
     print("selftest ok")
     return 0
 

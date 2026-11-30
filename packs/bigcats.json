@@ -17,6 +17,13 @@
     "pt-BR": "Grandes felinos",
     "ru-RU": "Большие кошки"
   },
+  "image": "images/covers/bigcats.webp",
+  "image_credit": {
+    "title": "Male lion portrait, carnivore wildlife",
+    "author": "Openverse",
+    "license": "CC0",
+    "source_url": "https://www.rawpixel.com/image/11189395/male-lion-portrait-carnivore-wildlife"
+  },
   "sounds": [
     {
       "id": "bigcats-lion-roar",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "Bidone",
-      "source_url": "https://freesound.org/people/Bidone/sounds/69570/"
+      "source_url": "https://freesound.org/people/Bidone/sounds/69570/",
+      "image": "images/bigcats/bigcats-lion-roar.webp",
+      "image_credit": {
+        "title": "Lion roaring.",
+        "author": "Michelle Frechette",
+        "license": "CC0",
+        "source_url": "https://wordpress.org/photos/photo/42061b26a7/"
+      }
     },
     {
       "id": "bigcats-tiger-roar",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "eZZin",
-      "source_url": "https://freesound.org/people/eZZin/sounds/811790/"
+      "source_url": "https://freesound.org/people/eZZin/sounds/811790/",
+      "image": "images/bigcats/bigcats-tiger-roar.webp",
+      "image_credit": {
+        "title": "a tiger with its mouth open",
+        "author": "Tarryn Grignet",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-tiger-with-its-mouth-open-b79Pq2wmuek"
+      }
     },
     {
       "id": "bigcats-lion-call",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "geoffvt",
-      "source_url": "https://freesound.org/people/geoffvt/sounds/838526/"
+      "source_url": "https://freesound.org/people/geoffvt/sounds/838526/",
+      "image": "images/bigcats/bigcats-lion-call.webp",
+      "image_credit": {
+        "title": "Male lion standing, carnivore wildlife",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/11189515/male-lion-standing-carnivore-wildlife"
+      }
     },
     {
       "id": "bigcats-tiger-snarl",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "schots",
-      "source_url": "https://freesound.org/people/schots/sounds/439280/"
+      "source_url": "https://freesound.org/people/schots/sounds/439280/",
+      "image": "images/bigcats/bigcats-tiger-snarl.webp",
+      "image_credit": {
+        "title": "Siberian Tiger",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/11176169/siberian-tiger"
+      }
     },
     {
       "id": "bigcats-lion-growl",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "GJ55GB",
-      "source_url": "https://freesound.org/people/GJ55GB/sounds/488348/"
+      "source_url": "https://freesound.org/people/GJ55GB/sounds/488348/",
+      "image": "images/bigcats/bigcats-lion-growl.webp",
+      "image_credit": {
+        "title": "Lion growling",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6035079/lion-growling-free-public-domain-cc0-image"
+      }
     },
     {
       "id": "bigcats-lion-bellow",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "Bidone",
-      "source_url": "https://freesound.org/people/Bidone/sounds/69572/"
+      "source_url": "https://freesound.org/people/Bidone/sounds/69572/",
+      "image": "images/bigcats/bigcats-lion-bellow.webp",
+      "image_credit": {
+        "title": "Male lion mane wild yawning",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3298076/free-photo-image-animal-lion-south-africa"
+      }
     },
     {
       "id": "bigcats-tiger-cry",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "Bidone",
-      "source_url": "https://freesound.org/people/Bidone/sounds/67357/"
+      "source_url": "https://freesound.org/people/Bidone/sounds/67357/",
+      "image": "images/bigcats/bigcats-tiger-cry.webp",
+      "image_credit": {
+        "title": "Tiger cubs dusty road",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3300092/free-photo-image-tiger-animal-cc0"
+      }
     },
     {
       "id": "bigcats-zoo-tiger",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "lauramellis",
-      "source_url": "https://freesound.org/people/lauramellis/sounds/263115/"
+      "source_url": "https://freesound.org/people/lauramellis/sounds/263115/",
+      "image": "images/bigcats/bigcats-zoo-tiger.webp",
+      "image_credit": {
+        "title": "Tiger yawning widely with eyes closed",
+        "author": "Bob Brewer",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/tiger-yawning-widely-with-eyes-closed-RN4pOUx2c0E"
+      }
     },
     {
       "id": "bigcats-tiger-zoo-roar",
@@ -241,7 +304,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "jeremywen",
-      "source_url": "https://freesound.org/people/jeremywen/sounds/347258/"
+      "source_url": "https://freesound.org/people/jeremywen/sounds/347258/",
+      "image": "images/bigcats/bigcats-tiger-zoo-roar.webp",
+      "image_credit": {
+        "title": "resting white tiger",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5938723/resting-white-tiger"
+      }
     }
   ]
 }

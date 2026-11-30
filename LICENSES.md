@@ -328,3 +328,33 @@ Tile and cover photos, with author, license and source.
 - trills-trilling - 02403jfChurch and Monastery of Guadalupe Makati Cityfvf 05 - Judgefloro - PDM - https://commons.wikimedia.org/wiki/File:02403jfChurch_and_Monastery_of_Guadalupe_Makati_Cityfvf_05.jpg
 - trills-chirps - a cat sitting on a window sill - Laura Seidlitz - Unsplash - https://unsplash.com/photos/a-cat-sitting-on-a-window-sill-w58VcKYYBEg
 - trills-chirp-meow - brown tabby cat - Jae Park - Unsplash - https://unsplash.com/photos/brown-tabby-cat-7GX5aICb5i4
+- bigcats (cover) - Male lion portrait, carnivore wildlife - Openverse - CC0 - https://www.rawpixel.com/image/11189395/male-lion-portrait-carnivore-wildlife
+- bigcats-lion-roar - Lion roaring. - Michelle Frechette - CC0 - https://wordpress.org/photos/photo/42061b26a7/
+- bigcats-tiger-roar - a tiger with its mouth open - Tarryn Grignet - Unsplash - https://unsplash.com/photos/a-tiger-with-its-mouth-open-b79Pq2wmuek
+- bigcats-lion-call - Male lion standing, carnivore wildlife - Openverse - CC0 - https://www.rawpixel.com/image/11189515/male-lion-standing-carnivore-wildlife
+- bigcats-tiger-snarl - Siberian Tiger - Openverse - CC0 - https://www.rawpixel.com/image/11176169/siberian-tiger
+- bigcats-lion-growl - Lion growling - Openverse - CC0 - https://www.rawpixel.com/image/6035079/lion-growling-free-public-domain-cc0-image
+- bigcats-lion-bellow - Male lion mane wild yawning - Openverse - CC0 - https://www.rawpixel.com/image/3298076/free-photo-image-animal-lion-south-africa
+- bigcats-tiger-cry - Tiger cubs dusty road - Openverse - CC0 - https://www.rawpixel.com/image/3300092/free-photo-image-tiger-animal-cc0
+- bigcats-zoo-tiger - Tiger yawning widely with eyes closed - Bob Brewer - Unsplash - https://unsplash.com/photos/tiger-yawning-widely-with-eyes-closed-RN4pOUx2c0E
+- bigcats-tiger-zoo-roar - resting white tiger - Openverse - CC0 - https://www.rawpixel.com/image/5938723/resting-white-tiger
+- mama (cover) - A mother cat nurses her kittens - Maximus Beaumont - Unsplash - https://unsplash.com/photos/a-mother-cat-nurses-her-kittens-k6i1NKpSKW0
+- mama-calling-mom - white cat with kittens - Guslin Al-Fikrah - Unsplash - https://unsplash.com/photos/white-cat-with-kittens-i5tI_m3prA8
+- mama-nursing-purr - Two orange kittens nursing from their mother - Ogie - Unsplash - https://unsplash.com/photos/two-orange-kittens-nursing-from-their-mother-2XQRaVFx7mo
+- mama-feeding-purr - Mother cat nursing her kitten on stone steps - Syawish Rehman - Unsplash - https://unsplash.com/photos/mother-cat-nursing-her-kitten-on-stone-steps-B3-yxVfDaw4
+- mama-kitten-chorus - Kitten Litter - mnsc - CC0 - https://www.flickr.com/photos/49976053@N00/54916709912
+- mama-kitten-squeaks - A mother cat of Meitei domestic cat breed (Meitei house cat variety) suckling her only little newborn baby kitten 02 - Haoreima - CC0 - https://commons.wikimedia.org/wiki/File:A_mother_cat_of_Meitei_domestic_cat_breed_(Meitei_house_cat_variety)_suckling_her_only_little_newborn_baby_kitten_02.jpg
+- mama-mother-purr - Cat grooming kitten - Openverse - CC0 - https://www.rawpixel.com/image/3584089/free-photo-image-two-cats-animal
+- seasonal (cover) - Mocha Siberian Cat - Kurtfetherolf - PDM - https://commons.wikimedia.org/wiki/File:Mocha_Siberian_Cat.JPG
+- seasonal-night-duet - a cat sitting on the ground next to a bike - Artur Ament - Unsplash - https://unsplash.com/photos/a-cat-sitting-on-the-ground-next-to-a-bike-cVLafkRk1aU
+- seasonal-rooftop-duet - A couple of cats sitting on top of a roof - Tatiana Mokhova - Unsplash - https://unsplash.com/photos/a-couple-of-cats-sitting-on-top-of-a-roof-IquH9O34Iv0
+- seasonal-longing-call - A black and white cat looks up at the moon - David Vilches - Unsplash - https://unsplash.com/photos/a-black-and-white-cat-looks-up-at-the-moon-o5ay0-VG_4c
+- seasonal-crying-call - Seal Point Siamese Kitten - Beltandpants at en.wikipedia (William Winters - PDM - https://commons.wikimedia.org/wiki/File:Seal_Point_Siamese_Kitten.JPG
+- seasonal-eerie-call - Silhouette shot cat tree orange - Openverse - CC0 - https://www.rawpixel.com/image/3302479/free-photo-image-cat-halloween-statue-silhouette
+- seasonal-tweet-call - brown tabby cat under white flowers - Andréas BRUN - Unsplash - https://unsplash.com/photos/brown-tabby-cat-under-white-flowers-S0X6zU26ICc
+- seasonal-desperate-meow - RT903128 - roland - CC0 - https://www.flickr.com/photos/35034347371@N01/52564510054
+- seasonal-smooth-call - 2025/365/6 Ms, Supervisor - cogdogblog - CC0 - https://www.flickr.com/photos/37996646802@N01/54251653621
+- seasonal-sweet-call - Christmas Background - Travel Photographer - CC0 - https://stocksnap.io/photo/christmas-background-R7RWYRIPB0
+- seasonal-soft-whine - a cat laying in a field of flowers - Maiken Ingvordsen - Unsplash - https://unsplash.com/photos/a-cat-laying-in-a-field-of-flowers-xPjL34cxtk8
+- seasonal-beep-meow - brown tabby cat on snow - Sandra - Unsplash - https://unsplash.com/photos/brown-tabby-cat-on-snow-41dAczoRYJY
+- seasonal-courtship-spat - a couple of cats standing next to each other - Sarah Shull - Unsplash - https://unsplash.com/photos/a-couple-of-cats-standing-next-to-each-other-1bUwO-hplm4

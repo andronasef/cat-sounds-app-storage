@@ -670,54 +670,59 @@
   },
   "bigcats": {
     "terms": [
-      "lion",
-      "tiger",
-      "big cat"
+      "lion roaring",
+      "tiger roaring",
+      "tiger snarling",
+      "lion face"
     ],
     "expect": [
       "lion",
       "tiger",
-      "big_cat",
-      "leopard",
-      "cheetah",
-      "feline",
-      "cougar"
+      "big_cat"
     ],
     "cover_terms": [
       "lion portrait",
-      "tiger portrait"
+      "tiger portrait",
+      "lion roaring"
     ],
     "sounds": {
       "bigcats-lion-roar": [
-        "lion roaring"
+        "lion roaring",
+        "lion roar mouth open"
       ],
       "bigcats-tiger-roar": [
-        "tiger roaring"
+        "tiger roaring",
+        "tiger roar mouth open"
       ],
       "bigcats-lion-call": [
         "lioness",
-        "lion standing"
+        "lion standing",
+        "lion calling"
       ],
       "bigcats-tiger-snarl": [
-        "tiger snarling"
+        "tiger snarling",
+        "tiger teeth"
       ],
       "bigcats-lion-growl": [
         "lion growling",
-        "lion face"
+        "lion face close up"
       ],
       "bigcats-lion-bellow": [
-        "male lion mane"
+        "male lion mane",
+        "lion yawning"
       ],
       "bigcats-tiger-cry": [
         "tiger cub",
-        "tiger face"
+        "tiger face close up"
       ],
       "bigcats-zoo-tiger": [
-        "tiger zoo"
+        "tiger",
+        "tiger sitting"
       ],
       "bigcats-tiger-zoo-roar": [
         "white tiger",
-        "tiger walking"
+        "tiger walking",
+        "tiger in water"
       ]
     }
   },
@@ -769,8 +774,9 @@
       "adult_cat"
     ],
     "cover_terms": [
-      "cat at night",
-      "cat on rooftop moon"
+      "cat halloween black cat pumpkin",
+      "cat on rooftop moon",
+      "cat in autumn leaves"
     ],
     "sounds": {
       "seasonal-night-duet": [
@@ -783,14 +789,40 @@
         "cat looking at moon"
       ],
       "seasonal-crying-call": [
-        "cat crying"
+        "cat crying window night",
+        "cat in winter window"
       ],
       "seasonal-eerie-call": [
-        "cat glowing eyes",
-        "black cat night"
+        "black cat halloween",
+        "black cat glowing eyes night"
       ],
       "seasonal-courtship-spat": [
-        "two cats outside"
+        "two cats outside",
+        "two cats garden spring"
+      ],
+      "seasonal-tweet-call": [
+        "cat spring blossoms",
+        "cat spring flowers"
+      ],
+      "seasonal-desperate-meow": [
+        "cat autumn leaves",
+        "cat autumn"
+      ],
+      "seasonal-smooth-call": [
+        "cat in snow",
+        "cat winter snow"
+      ],
+      "seasonal-sweet-call": [
+        "cat christmas tree",
+        "cat winter holiday"
+      ],
+      "seasonal-soft-whine": [
+        "cat summer sun",
+        "cat summer garden"
+      ],
+      "seasonal-beep-meow": [
+        "cat in rain",
+        "cat autumn rain"
       ]
     }
   }
