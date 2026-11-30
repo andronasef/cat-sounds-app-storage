@@ -17,5 +17,381 @@
     "pt-BR": "Engraçado",
     "ru-RU": "Смешные"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "funny-cameron-howl",
+      "file": "sounds/funny/cameron-howl.mp3",
+      "duration_ms": 958,
+      "titles": {
+        "en": "Cameron Howl",
+        "en-US": "Cameron Howl",
+        "ar-EG": "عواء كاميرون",
+        "de-DE": "Camerons Heulen",
+        "es-ES": "Aullido de Cameron",
+        "fil-PH": "Alulong ni Cameron",
+        "fr-FR": "Hurlement de Cameron",
+        "hi-IN": "कैमरन की चीख",
+        "id-ID": "Lolongan Cameron",
+        "pt-BR": "Uivo da Cameron",
+        "ru-RU": "Вой Кэмерон"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "RadicalAns",
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523044/"
+    },
+    {
+      "id": "funny-toy-hunter",
+      "file": "sounds/funny/toy-hunter.mp3",
+      "duration_ms": 1077,
+      "titles": {
+        "en": "Toy Hunter",
+        "en-US": "Toy Hunter",
+        "ar-EG": "صائد اللعب",
+        "de-DE": "Spielzeugjäger",
+        "es-ES": "Cazador de juguetes",
+        "fil-PH": "Mangangaso ng Laruan",
+        "fr-FR": "Chasseur de jouets",
+        "hi-IN": "खिलौना शिकारी",
+        "id-ID": "Pemburu Mainan",
+        "pt-BR": "Caçador de brinquedos",
+        "ru-RU": "Охотник за игрушками"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "RadicalAns",
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523038/"
+    },
+    {
+      "id": "funny-hallway-howl",
+      "file": "sounds/funny/hallway-howl.mp3",
+      "duration_ms": 829,
+      "titles": {
+        "en": "Hallway Howl",
+        "en-US": "Hallway Howl",
+        "ar-EG": "عواء الممر",
+        "de-DE": "Flur-Heulen",
+        "es-ES": "Aullido del pasillo",
+        "fil-PH": "Alulong sa Pasilyo",
+        "fr-FR": "Hurlement du couloir",
+        "hi-IN": "गलियारे की चीख",
+        "id-ID": "Lolongan Lorong",
+        "pt-BR": "Uivo do corredor",
+        "ru-RU": "Вой в коридоре"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "RadicalAns",
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523034/"
+    },
+    {
+      "id": "funny-attention-please",
+      "file": "sounds/funny/attention-please.mp3",
+      "duration_ms": 1041,
+      "titles": {
+        "en": "Attention Please",
+        "en-US": "Attention Please",
+        "ar-EG": "انتباه من فضلك",
+        "de-DE": "Aufmerksamkeit, bitte",
+        "es-ES": "Atención, por favor",
+        "fil-PH": "Pansin Po",
+        "fr-FR": "Attention, s'il vous plaît",
+        "hi-IN": "ध्यान दीजिए",
+        "id-ID": "Perhatian, Dong",
+        "pt-BR": "Atenção, por favor",
+        "ru-RU": "Внимание, пожалуйста"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "RadicalAns",
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523042/"
+    },
+    {
+      "id": "funny-complaint",
+      "file": "sounds/funny/complaint.mp3",
+      "duration_ms": 2170,
+      "titles": {
+        "en": "Cat Complaint",
+        "en-US": "Cat Complaint",
+        "ar-EG": "شكوى قط",
+        "de-DE": "Katzenbeschwerde",
+        "es-ES": "Queja de gato",
+        "fil-PH": "Reklamo ng Pusa",
+        "fr-FR": "Plainte de chat",
+        "hi-IN": "बिल्ली की शिकायत",
+        "id-ID": "Keluhan Kucing",
+        "pt-BR": "Reclamação de gato",
+        "ru-RU": "Жалоба кота"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146976/"
+    },
+    {
+      "id": "funny-grumble",
+      "file": "sounds/funny/grumble.mp3",
+      "duration_ms": 1368,
+      "titles": {
+        "en": "Big Grumble",
+        "en-US": "Big Grumble",
+        "ar-EG": "تذمر كبير",
+        "de-DE": "Großes Murren",
+        "es-ES": "Gran gruñido",
+        "fil-PH": "Malaking Reklamo",
+        "fr-FR": "Grosse bougonnerie",
+        "hi-IN": "बड़ी बड़बड़",
+        "id-ID": "Gerutuan Besar",
+        "pt-BR": "Grande resmungo",
+        "ru-RU": "Большое ворчание"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146975/"
+    },
+    {
+      "id": "funny-bathtub-concert",
+      "file": "sounds/funny/bathtub-concert.mp3",
+      "duration_ms": 7712,
+      "titles": {
+        "en": "Bathtub Concert",
+        "en-US": "Bathtub Concert",
+        "ar-EG": "حفلة الحوض",
+        "de-DE": "Badewannenkonzert",
+        "es-ES": "Concierto en la bañera",
+        "fil-PH": "Konsiyerto sa Bathtub",
+        "fr-FR": "Concert dans la baignoire",
+        "hi-IN": "बाथटब कॉन्सर्ट",
+        "id-ID": "Konser Bak Mandi",
+        "pt-BR": "Show na banheira",
+        "ru-RU": "Концерт в ванне"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "tcurless",
+      "source_url": "https://freesound.org/people/tcurless/sounds/826683/"
+    },
+    {
+      "id": "funny-dramatic-cry",
+      "file": "sounds/funny/dramatic-cry.mp3",
+      "duration_ms": 5304,
+      "titles": {
+        "en": "Dramatic Cry",
+        "en-US": "Dramatic Cry",
+        "ar-EG": "بكاء درامي",
+        "de-DE": "Dramatisches Weinen",
+        "es-ES": "Llanto dramático",
+        "fil-PH": "Dramatikong Iyak",
+        "fr-FR": "Pleurs dramatiques",
+        "hi-IN": "नाटकीय रोना",
+        "id-ID": "Tangisan Dramatis",
+        "pt-BR": "Choro dramático",
+        "ru-RU": "Драматичный плач"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "robibbi",
+      "source_url": "https://freesound.org/people/robibbi/sounds/760948/"
+    },
+    {
+      "id": "funny-scream",
+      "file": "sounds/funny/scream.mp3",
+      "duration_ms": 1434,
+      "titles": {
+        "en": "Cat Scream",
+        "en-US": "Cat Scream",
+        "ar-EG": "صراخ قط",
+        "de-DE": "Katzenschrei",
+        "es-ES": "Grito de gato",
+        "fil-PH": "Sigaw ng Pusa",
+        "fr-FR": "Cri de chat",
+        "hi-IN": "बिल्ली की चीख",
+        "id-ID": "Jeritan Kucing",
+        "pt-BR": "Grito de gato",
+        "ru-RU": "Крик кота"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "16FPanskaRollerova_Adriena",
+      "source_url": "https://freesound.org/people/16FPanskaRollerova_Adriena/sounds/498844/"
+    },
+    {
+      "id": "funny-wacky-cats",
+      "file": "sounds/funny/wacky-cats.mp3",
+      "duration_ms": 7964,
+      "titles": {
+        "en": "Wacky Cats",
+        "en-US": "Wacky Cats",
+        "ar-EG": "قطط مجنونة",
+        "de-DE": "Verrückte Katzen",
+        "es-ES": "Gatos locos",
+        "fil-PH": "Mga Kakaibang Pusa",
+        "fr-FR": "Chats déjantés",
+        "hi-IN": "सनकी बिल्लियाँ",
+        "id-ID": "Kucing Gila",
+        "pt-BR": "Gatos malucos",
+        "ru-RU": "Чокнутые коты"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Mastersoundboy2005",
+      "source_url": "https://freesound.org/people/Mastersoundboy2005/sounds/754973/"
+    },
+    {
+      "id": "funny-short-yowl",
+      "file": "sounds/funny/short-yowl.mp3",
+      "duration_ms": 943,
+      "titles": {
+        "en": "Short Yowl",
+        "en-US": "Short Yowl",
+        "ar-EG": "نواح قصير",
+        "de-DE": "Kurzes Jaulen",
+        "es-ES": "Maullido corto",
+        "fil-PH": "Maikling Angil",
+        "fr-FR": "Court miaulement plaintif",
+        "hi-IN": "छोटी चीख",
+        "id-ID": "Lolongan Pendek",
+        "pt-BR": "Miado curto",
+        "ru-RU": "Короткий вой"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "HenKonen",
+      "source_url": "https://freesound.org/people/HenKonen/sounds/682082/"
+    },
+    {
+      "id": "funny-salem-squawk",
+      "file": "sounds/funny/salem-squawk.mp3",
+      "duration_ms": 802,
+      "titles": {
+        "en": "Salem Squawk",
+        "en-US": "Salem Squawk",
+        "ar-EG": "صرخة سالم",
+        "de-DE": "Salems Krächzen",
+        "es-ES": "Chillido de Salem",
+        "fil-PH": "Tili ni Salem",
+        "fr-FR": "Cri de Salem",
+        "hi-IN": "सलेम की चीख",
+        "id-ID": "Pekikan Salem",
+        "pt-BR": "Grasnado do Salem",
+        "ru-RU": "Крик Салема"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "springtwister",
+      "source_url": "https://freesound.org/people/springtwister/sounds/516516/"
+    },
+    {
+      "id": "funny-alien-howl",
+      "file": "sounds/funny/alien-howl.mp3",
+      "duration_ms": 1428,
+      "titles": {
+        "en": "Alien Howl",
+        "en-US": "Alien Howl",
+        "ar-EG": "عواء فضائي",
+        "de-DE": "Alien-Heulen",
+        "es-ES": "Aullido alienígena",
+        "fil-PH": "Alulong na Alien",
+        "fr-FR": "Hurlement d'extraterrestre",
+        "hi-IN": "एलियन चीख",
+        "id-ID": "Lolongan Alien",
+        "pt-BR": "Uivo alienígena",
+        "ru-RU": "Вой пришельца"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "RadicalAns",
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523041/"
+    },
+    {
+      "id": "funny-night-serenade",
+      "file": "sounds/funny/night-serenade.mp3",
+      "duration_ms": 1160,
+      "titles": {
+        "en": "Night Serenade",
+        "en-US": "Night Serenade",
+        "ar-EG": "سيرينادة الليل",
+        "de-DE": "Nachtserenade",
+        "es-ES": "Serenata nocturna",
+        "fil-PH": "Serenata sa Gabi",
+        "fr-FR": "Sérénade nocturne",
+        "hi-IN": "रात की सेरेनेड",
+        "id-ID": "Serenada Malam",
+        "pt-BR": "Serenata noturna",
+        "ru-RU": "Ночная серенада"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "RadicalAns",
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523040/"
+    },
+    {
+      "id": "funny-russian-blue",
+      "file": "sounds/funny/russian-blue.mp3",
+      "duration_ms": 6631,
+      "titles": {
+        "en": "Blue Yowler",
+        "en-US": "Blue Yowler",
+        "ar-EG": "المواء الأزرق",
+        "de-DE": "Blauer Jauler",
+        "es-ES": "Maullador azul",
+        "fil-PH": "Asul na Nag-aangil",
+        "fr-FR": "Le hurleur bleu",
+        "hi-IN": "नीला चीखने वाला",
+        "id-ID": "Si Biru Melolong",
+        "pt-BR": "Uivador azul",
+        "ru-RU": "Голубой певец"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "olivierklein",
+      "source_url": "https://freesound.org/people/olivierklein/sounds/815301/"
+    }
+  ]
 }

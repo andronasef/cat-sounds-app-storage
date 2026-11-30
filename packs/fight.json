@@ -17,5 +17,431 @@
     "pt-BR": "Briga de gatos",
     "ru-RU": "Кошачья драка"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "fight-two-cats",
+      "file": "sounds/fight/two-cats.mp3",
+      "duration_ms": 8831,
+      "titles": {
+        "en": "Two Cats Fighting",
+        "en-US": "Two Cats Fighting",
+        "ar-EG": "قطتان تتقاتلان",
+        "de-DE": "Zwei kämpfende Katzen",
+        "es-ES": "Dos gatos peleando",
+        "fil-PH": "Dalawang Pusang Nag-aaway",
+        "fr-FR": "Deux chats qui se battent",
+        "hi-IN": "दो बिल्लियाँ लड़ रही हैं",
+        "id-ID": "Dua Kucing Berkelahi",
+        "pt-BR": "Dois gatos brigando",
+        "ru-RU": "Два кота дерутся"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/two-cats-fighting-s0817.html"
+    },
+    {
+      "id": "fight-street-fight",
+      "file": "sounds/fight/street-fight.mp3",
+      "duration_ms": 7799,
+      "titles": {
+        "en": "Street Fight",
+        "en-US": "Street Fight",
+        "ar-EG": "عراك الشارع",
+        "de-DE": "Straßenkampf",
+        "es-ES": "Pelea callejera",
+        "fil-PH": "Away sa Kalye",
+        "fr-FR": "Bagarre de rue",
+        "hi-IN": "सड़क की लड़ाई",
+        "id-ID": "Berkelahi di Jalan",
+        "pt-BR": "Briga de rua",
+        "ru-RU": "Уличная драка"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Rudmer_Rotteveel",
+      "source_url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/316914/"
+    },
+    {
+      "id": "fight-cat-fight",
+      "file": "sounds/fight/cat-fight.mp3",
+      "duration_ms": 2119,
+      "titles": {
+        "en": "Night Fight",
+        "en-US": "Night Fight",
+        "ar-EG": "عراك الليل",
+        "de-DE": "Nachtkampf",
+        "es-ES": "Pelea nocturna",
+        "fil-PH": "Away sa Gabi",
+        "fr-FR": "Bagarre nocturne",
+        "hi-IN": "रात की लड़ाई",
+        "id-ID": "Berkelahi Malam",
+        "pt-BR": "Briga noturna",
+        "ru-RU": "Ночная драка"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "jess90",
+      "source_url": "https://freesound.org/people/jess90/sounds/647307/"
+    },
+    {
+      "id": "fight-attack",
+      "file": "sounds/fight/attack.mp3",
+      "duration_ms": 5027,
+      "titles": {
+        "en": "Cat Attack",
+        "en-US": "Cat Attack",
+        "ar-EG": "هجوم قط",
+        "de-DE": "Katzenangriff",
+        "es-ES": "Ataque de gato",
+        "fil-PH": "Atake ng Pusa",
+        "fr-FR": "Attaque de chat",
+        "hi-IN": "बिल्ली का हमला",
+        "id-ID": "Serangan Kucing",
+        "pt-BR": "Ataque de gato",
+        "ru-RU": "Атака кота"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146972/"
+    },
+    {
+      "id": "fight-scream",
+      "file": "sounds/fight/scream.mp3",
+      "duration_ms": 5435,
+      "titles": {
+        "en": "Alley Scream",
+        "en-US": "Alley Scream",
+        "ar-EG": "صرخة الزقاق",
+        "de-DE": "Gassenschrei",
+        "es-ES": "Grito del callejón",
+        "fil-PH": "Sigaw sa Eskinita",
+        "fr-FR": "Cri de ruelle",
+        "hi-IN": "गली की चीख",
+        "id-ID": "Jeritan Gang",
+        "pt-BR": "Grito do beco",
+        "ru-RU": "Крик в переулке"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Sadiquecat",
+      "source_url": "https://freesound.org/people/Sadiquecat/sounds/766726/"
+    },
+    {
+      "id": "fight-bossy-scream",
+      "file": "sounds/fight/bossy-scream.mp3",
+      "duration_ms": 1899,
+      "titles": {
+        "en": "Bossy Scream",
+        "en-US": "Bossy Scream",
+        "ar-EG": "صرخة المتسلط",
+        "de-DE": "Chef-Schrei",
+        "es-ES": "Grito mandón",
+        "fil-PH": "Sigaw ng Amo",
+        "fr-FR": "Cri autoritaire",
+        "hi-IN": "रौब भरी चीख",
+        "id-ID": "Jeritan Galak",
+        "pt-BR": "Grito mandão",
+        "ru-RU": "Властный крик"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "StormMiguel",
+      "source_url": "https://freesound.org/people/StormMiguel/sounds/191938/"
+    },
+    {
+      "id": "fight-swat-fuss",
+      "file": "sounds/fight/swat-fuss.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Angry Fuss",
+        "en-US": "Angry Fuss",
+        "ar-EG": "ضجة غاضبة",
+        "de-DE": "Wütendes Theater",
+        "es-ES": "Berrinche furioso",
+        "fil-PH": "Galit na Gulo",
+        "fr-FR": "Colère bruyante",
+        "hi-IN": "गुस्से का हंगामा",
+        "id-ID": "Ribut Marah",
+        "pt-BR": "Escândalo bravo",
+        "ru-RU": "Злой скандал"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "BeKind2AllBeings",
+      "source_url": "https://freesound.org/people/BeKind2AllBeings/sounds/717805/"
+    },
+    {
+      "id": "fight-howl-growl",
+      "file": "sounds/fight/howl-growl.mp3",
+      "duration_ms": 5270,
+      "titles": {
+        "en": "Growl and Howl",
+        "en-US": "Growl and Howl",
+        "ar-EG": "زمجرة وعواء",
+        "de-DE": "Knurren und Heulen",
+        "es-ES": "Gruñido y aullido",
+        "fil-PH": "Ungol at Alulong",
+        "fr-FR": "Grognement et hurlement",
+        "hi-IN": "गुर्राहट और चीख",
+        "id-ID": "Geraman dan Lolongan",
+        "pt-BR": "Rosnado e uivo",
+        "ru-RU": "Рык и вой"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146967/"
+    },
+    {
+      "id": "fight-howling-growls",
+      "file": "sounds/fight/howling-growls.mp3",
+      "duration_ms": 7381,
+      "titles": {
+        "en": "Howling Growls",
+        "en-US": "Howling Growls",
+        "ar-EG": "زمجرات عاوية",
+        "de-DE": "Heulendes Knurren",
+        "es-ES": "Gruñidos aullantes",
+        "fil-PH": "Mga Alulong na Ungol",
+        "fr-FR": "Grognements hurlants",
+        "hi-IN": "चीखती गुर्राहट",
+        "id-ID": "Geraman Melolong",
+        "pt-BR": "Rosnados uivantes",
+        "ru-RU": "Воющее рычание"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146966/"
+    },
+    {
+      "id": "fight-howl-two",
+      "file": "sounds/fight/howl-two.mp3",
+      "duration_ms": 5401,
+      "titles": {
+        "en": "Fury Howl",
+        "en-US": "Fury Howl",
+        "ar-EG": "عواء الغضب",
+        "de-DE": "Wutgeheul",
+        "es-ES": "Aullido de furia",
+        "fil-PH": "Alulong ng Galit",
+        "fr-FR": "Hurlement de fureur",
+        "hi-IN": "क्रोध की चीख",
+        "id-ID": "Lolongan Murka",
+        "pt-BR": "Uivo de fúria",
+        "ru-RU": "Яростный вой"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146965/"
+    },
+    {
+      "id": "fight-howl-one",
+      "file": "sounds/fight/howl-one.mp3",
+      "duration_ms": 5763,
+      "titles": {
+        "en": "Battle Howl",
+        "en-US": "Battle Howl",
+        "ar-EG": "عواء المعركة",
+        "de-DE": "Kampfgeheul",
+        "es-ES": "Aullido de batalla",
+        "fil-PH": "Alulong sa Labanan",
+        "fr-FR": "Hurlement de combat",
+        "hi-IN": "जंग की चीख",
+        "id-ID": "Lolongan Perang",
+        "pt-BR": "Uivo de batalha",
+        "ru-RU": "Боевой вой"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Zabuhailo",
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146964/"
+    },
+    {
+      "id": "fight-growl-1",
+      "file": "sounds/fight/growl-1.mp3",
+      "duration_ms": 1723,
+      "titles": {
+        "en": "Growling Cat 1",
+        "en-US": "Growling Cat 1",
+        "ar-EG": "قط يزمجر 1",
+        "de-DE": "Knurrende Katze 1",
+        "es-ES": "Gato gruñendo 1",
+        "fil-PH": "Umuungol na Pusa 1",
+        "fr-FR": "Chat qui grogne 1",
+        "hi-IN": "गुर्राती बिल्ली 1",
+        "id-ID": "Kucing Menggeram 1",
+        "pt-BR": "Gato rosnando 1",
+        "ru-RU": "Рычащий кот 1"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/growling-cat-1-s1885.html"
+    },
+    {
+      "id": "fight-growl-2",
+      "file": "sounds/fight/growl-2.mp3",
+      "duration_ms": 2972,
+      "titles": {
+        "en": "Growling Cat 2",
+        "en-US": "Growling Cat 2",
+        "ar-EG": "قط يزمجر 2",
+        "de-DE": "Knurrende Katze 2",
+        "es-ES": "Gato gruñendo 2",
+        "fil-PH": "Umuungol na Pusa 2",
+        "fr-FR": "Chat qui grogne 2",
+        "hi-IN": "गुर्राती बिल्ली 2",
+        "id-ID": "Kucing Menggeram 2",
+        "pt-BR": "Gato rosnando 2",
+        "ru-RU": "Рычащий кот 2"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/growling-cat-2-s1886.html"
+    },
+    {
+      "id": "fight-growl-3",
+      "file": "sounds/fight/growl-3.mp3",
+      "duration_ms": 4590,
+      "titles": {
+        "en": "Growling Cat 3",
+        "en-US": "Growling Cat 3",
+        "ar-EG": "قط يزمجر 3",
+        "de-DE": "Knurrende Katze 3",
+        "es-ES": "Gato gruñendo 3",
+        "fil-PH": "Umuungol na Pusa 3",
+        "fr-FR": "Chat qui grogne 3",
+        "hi-IN": "गुर्राती बिल्ली 3",
+        "id-ID": "Kucing Menggeram 3",
+        "pt-BR": "Gato rosnando 3",
+        "ru-RU": "Рычащий кот 3"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/growling-cat-3-s1887.html"
+    },
+    {
+      "id": "fight-growl-4",
+      "file": "sounds/fight/growl-4.mp3",
+      "duration_ms": 6426,
+      "titles": {
+        "en": "Growling Cat 4",
+        "en-US": "Growling Cat 4",
+        "ar-EG": "قط يزمجر 4",
+        "de-DE": "Knurrende Katze 4",
+        "es-ES": "Gato gruñendo 4",
+        "fil-PH": "Umuungol na Pusa 4",
+        "fr-FR": "Chat qui grogne 4",
+        "hi-IN": "गुर्राती बिल्ली 4",
+        "id-ID": "Kucing Menggeram 4",
+        "pt-BR": "Gato rosnando 4",
+        "ru-RU": "Рычащий кот 4"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/growling-cat-4-s1888.html"
+    },
+    {
+      "id": "fight-roar-1",
+      "file": "sounds/fight/roar-1.mp3",
+      "duration_ms": 1195,
+      "titles": {
+        "en": "Cat Roar 1",
+        "en-US": "Cat Roar 1",
+        "ar-EG": "زئير قط 1",
+        "de-DE": "Katzengebrüll 1",
+        "es-ES": "Rugido de gato 1",
+        "fil-PH": "Atungal ng Pusa 1",
+        "fr-FR": "Rugissement de chat 1",
+        "hi-IN": "बिल्ली की दहाड़ 1",
+        "id-ID": "Raungan Kucing 1",
+        "pt-BR": "Rugido de gato 1",
+        "ru-RU": "Рык кота 1"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/cat-roar-1-s1881.html"
+    },
+    {
+      "id": "fight-roar-2",
+      "file": "sounds/fight/roar-2.mp3",
+      "duration_ms": 930,
+      "titles": {
+        "en": "Cat Roar 2",
+        "en-US": "Cat Roar 2",
+        "ar-EG": "زئير قط 2",
+        "de-DE": "Katzengebrüll 2",
+        "es-ES": "Rugido de gato 2",
+        "fil-PH": "Atungal ng Pusa 2",
+        "fr-FR": "Rugissement de chat 2",
+        "hi-IN": "बिल्ली की दहाड़ 2",
+        "id-ID": "Raungan Kucing 2",
+        "pt-BR": "Rugido de gato 2",
+        "ru-RU": "Рык кота 2"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Joseph Sardin",
+      "source_url": "https://bigsoundbank.com/cat-roar-2-s1882.html"
+    }
+  ]
 }
