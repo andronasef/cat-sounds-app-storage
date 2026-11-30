@@ -17,6 +17,13 @@
     "pt-BR": "Brinquedos",
     "ru-RU": "Игрушки"
   },
+  "image": "images/covers/toys.webp",
+  "image_credit": {
+    "title": "tabby cat sitting white chair",
+    "author": "Openverse",
+    "license": "CC0",
+    "source_url": "https://www.rawpixel.com/image/3286118/free-photo-image-cat-kitten-flower"
+  },
   "sounds": [
     {
       "id": "toys-paper-bag",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Objects/OBJECTS/BAG/OBJBag-Blue%20Snowball%20Microphone%2C%20CU_Paper%2C%20Rummage%20Through_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Objects/OBJECTS/BAG/OBJBag-Blue%20Snowball%20Microphone%2C%20CU_Paper%2C%20Rummage%20Through_Nicholas%20Judy_TDC.mp3",
+      "image": "images/toys/toys-paper-bag.webp",
+      "image_credit": {
+        "title": "IMG_2684",
+        "author": "oscar_wilde_",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/202416051@N08/54463199034"
+      }
     },
     {
       "id": "toys-cardboard-box",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Objects/OBJECTS/CONTAINER/OBJCont-Blue%20Snowball%20Microphone%2C%20CU_Box%2C%20Cardboard%2C%20Lift%20Flaps%2C%20Close%2C%20Open%2C%20Slow%2C%20Fast_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Objects/OBJECTS/CONTAINER/OBJCont-Blue%20Snowball%20Microphone%2C%20CU_Box%2C%20Cardboard%2C%20Lift%20Flaps%2C%20Close%2C%20Open%2C%20Slow%2C%20Fast_Nicholas%20Judy_TDC.mp3",
+      "image": "images/toys/toys-cardboard-box.webp",
+      "image_credit": {
+        "title": "Cat in a box",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/8811971/cat-box"
+      }
     },
     {
       "id": "toys-spring-boing",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Cartoon/CARTOON/BOING/TOONBoing-CU_Sproing_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Cartoon/CARTOON/BOING/TOONBoing-CU_Sproing_Nicholas%20Judy_TDC.mp3",
+      "image": "images/toys/toys-spring-boing.webp",
+      "image_credit": {
+        "title": "Free cat image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5920821/free-cat-image-public-domain-animal-cc0-photo"
+      }
     },
     {
       "id": "toys-fridge-door",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Doors/DOORS/APPLIANCE/DOORAppl-Samsung%20Galaxy%20Smartphone_Refrigerator%2C%20Open%2C%20Close_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Doors/DOORS/APPLIANCE/DOORAppl-Samsung%20Galaxy%20Smartphone_Refrigerator%2C%20Open%2C%20Close_Nicholas%20Judy_TDC.mp3",
+      "image": "images/toys/toys-fridge-door.webp",
+      "image_credit": {
+        "title": "A tabby cat sits on top of a refrigerator",
+        "author": "Quan Jing",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-tabby-cat-sits-on-top-of-a-refrigerator-jftNBx-T6LQ"
+      }
     },
     {
       "id": "toys-fish-splash",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Water/WATER/SPLASH/WATRSplsh-Samsung%20Galaxy%20Smartphone%2C%20CU_Water%2C%20Splash%2C%20Small_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Water/WATER/SPLASH/WATRSplsh-Samsung%20Galaxy%20Smartphone%2C%20CU_Water%2C%20Splash%2C%20Small_Nicholas%20Judy_TDC.mp3",
+      "image": "images/toys/toys-fish-splash.webp",
+      "image_credit": {
+        "title": "a cat looking at a fish",
+        "author": "Andre Ferreira",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-looking-at-a-fish-rlz_-BWLSAI"
+      }
     },
     {
       "id": "toys-wing-flutter",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "Elfman-Rox",
-      "source_url": "https://freesound.org/people/Elfman-Rox/sounds/238555/"
+      "source_url": "https://freesound.org/people/Elfman-Rox/sounds/238555/",
+      "image": "images/toys/toys-wing-flutter.webp",
+      "image_credit": {
+        "title": "a cat playing with a toy on the floor",
+        "author": "nader saremi",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-playing-with-a-toy-on-the-floor-mVaQFEFN_Nk"
+      }
     },
     {
       "id": "toys-cricket",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "kmckinney7",
-      "source_url": "https://freesound.org/people/kmckinney7/sounds/353073/"
+      "source_url": "https://freesound.org/people/kmckinney7/sounds/353073/",
+      "image": "images/toys/toys-cricket.webp",
+      "image_credit": {
+        "title": "brown cat",
+        "author": "nattarin kraiwachirasit",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-cat-CopFwtu1sN4"
+      }
     },
     {
       "id": "toys-dry-leaves",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "giddster",
-      "source_url": "https://freesound.org/people/giddster/sounds/437356/"
+      "source_url": "https://freesound.org/people/giddster/sounds/437356/",
+      "image": "images/toys/toys-dry-leaves.webp",
+      "image_credit": {
+        "title": "a cat is sitting in a pile of leaves",
+        "author": "Andrei Pogrebnyak",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-is-sitting-in-a-pile-of-leaves-prf-lHm7tUg"
+      }
     },
     {
       "id": "toys-tape",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "SomeoneCool15",
-      "source_url": "https://freesound.org/people/SomeoneCool15/sounds/423775/"
+      "source_url": "https://freesound.org/people/SomeoneCool15/sounds/423775/",
+      "image": "images/toys/toys-tape.webp",
+      "image_credit": {
+        "title": "a cat is playing with a toy on a couch",
+        "author": "Piotr Musioł",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-is-playing-with-a-toy-on-a-couch-FcXjhj-elDA"
+      }
     },
     {
       "id": "toys-pen-cap",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Plastic/PLASTIC/IMPACT/PLASImpt-Blue%20Snowball%20Microphone%2C%20MCU_Ink%20Cap%2C%20Small%2C%20Drop%2C%20Spin_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Plastic/PLASTIC/IMPACT/PLASImpt-Blue%20Snowball%20Microphone%2C%20MCU_Ink%20Cap%2C%20Small%2C%20Drop%2C%20Spin_Nicholas%20Judy_TDC.mp3",
+      "image": "images/toys/toys-pen-cap.webp",
+      "image_credit": {
+        "title": "a cat playing with a ball",
+        "author": "Anastasiya D",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-playing-with-a-ball-1r1yUyOGURM"
+      }
     },
     {
       "id": "toys-spoon-bowl",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "simosco",
-      "source_url": "https://freesound.org/people/simosco/sounds/235573/"
+      "source_url": "https://freesound.org/people/simosco/sounds/235573/",
+      "image": "images/toys/toys-spoon-bowl.webp",
+      "image_credit": {
+        "title": "cat eating cat food in pet bowl",
+        "author": "Konstantinos Feggoulis",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/cat-eating-cat-food-in-pet-bowl-q9HWfccm4-0"
+      }
     },
     {
       "id": "toys-food-can",
@@ -316,7 +400,14 @@
       },
       "license": "CC0",
       "author": "MLaudio",
-      "source_url": "https://freesound.org/people/MLaudio/sounds/531474/"
+      "source_url": "https://freesound.org/people/MLaudio/sounds/531474/",
+      "image": "images/toys/toys-food-can.webp",
+      "image_credit": {
+        "title": "Orange cat eating dry food from a bowl",
+        "author": "Javier Garcia Chavez",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/orange-cat-eating-dry-food-from-a-bowl-1V1xzKSqR14"
+      }
     },
     {
       "id": "toys-dripping-tap",
@@ -341,7 +432,14 @@
       },
       "license": "CC0",
       "author": "RutgerMuller",
-      "source_url": "https://freesound.org/people/RutgerMuller/sounds/50753/"
+      "source_url": "https://freesound.org/people/RutgerMuller/sounds/50753/",
+      "image": "images/toys/toys-dripping-tap.webp",
+      "image_credit": {
+        "title": "A cat drinking water from a faucet in a bathroom sink",
+        "author": "Sugarman Joe",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-drinking-water-from-a-faucet-in-a-bathroom-sink-ofQGFkGx7_U"
+      }
     }
   ]
 }

@@ -107,8 +107,9 @@
   "toys": {
     "terms": [
       "cat playing with toy",
-      "kitten playing",
-      "cat toy"
+      "kitten playing toy",
+      "cat batting toy mouse",
+      "cat playing wand"
     ],
     "expect": [
       "cat",
@@ -117,63 +118,62 @@
       "toy"
     ],
     "cover_terms": [
-      "cat playing with toy",
-      "kitten with toy mouse"
+      "cat playing with toy mouse",
+      "kitten playing with ball"
     ],
     "sounds": {
       "toys-paper-bag": [
         "cat in paper bag",
-        "cat paper bag"
+        "cat playing in bag"
       ],
       "toys-cardboard-box": [
         "cat in cardboard box",
-        "cat in box"
+        "cat playing box"
       ],
       "toys-spring-boing": [
         "cat playing with spring toy",
-        "cat pouncing"
+        "cat pouncing toy"
       ],
       "toys-fridge-door": [
-        "cat in kitchen",
-        "cat looking at fridge"
+        "cat looking in open fridge",
+        "cat on kitchen counter"
       ],
       "toys-fish-splash": [
-        "cat fishing",
+        "cat paw in water",
         "cat looking at fish bowl",
-        "cat near water"
+        "cat watching fish"
       ],
       "toys-wing-flutter": [
-        "cat watching bird",
-        "cat chasing butterfly",
-        "cat feather toy"
+        "cat feather wand toy",
+        "cat chasing feather",
+        "cat catching butterfly"
       ],
       "toys-cricket": [
         "cat hunting insect",
         "cat watching grasshopper"
       ],
       "toys-dry-leaves": [
-        "cat in autumn leaves",
-        "cat in leaves"
+        "cat playing in autumn leaves"
       ],
       "toys-tape": [
-        "cat playing with tape",
-        "cat playing with ribbon"
+        "cat playing with ribbon",
+        "cat playing with string"
       ],
       "toys-pen-cap": [
-        "cat batting toy",
+        "cat batting ball",
         "cat playing with ball"
       ],
       "toys-spoon-bowl": [
-        "cat eating bowl",
-        "cat food bowl"
+        "cat pawing bowl",
+        "cat eating bowl"
       ],
       "toys-food-can": [
         "cat eating wet food",
         "cat licking"
       ],
       "toys-dripping-tap": [
-        "cat drinking water",
-        "cat faucet"
+        "cat drinking tap",
+        "cat drinking water faucet"
       ]
     }
   },
@@ -454,7 +454,9 @@
     "terms": [
       "funny cat",
       "cat yowling",
-      "cat screaming"
+      "cat screaming",
+      "cat sleeping funny position",
+      "cat derp"
     ],
     "expect": [
       "cat",
@@ -462,12 +464,14 @@
       "adult_cat"
     ],
     "cover_terms": [
-      "funny cat",
-      "silly cat face"
+      "funny cat face",
+      "silly cat",
+      "cat tongue out"
     ],
     "sounds": {
       "funny-toy-hunter": [
-        "cat hunting toy"
+        "cat hunting toy",
+        "cat pouncing toy"
       ],
       "funny-bathtub-concert": [
         "cat in bathtub",
@@ -487,14 +491,52 @@
       "funny-grumble": [
         "fat cat",
         "big cat grumpy"
+      ],
+      "funny-cameron-howl": [
+        "cat howling",
+        "cat yowling mouth open"
+      ],
+      "funny-hallway-howl": [
+        "cat yowling hallway",
+        "cat howling indoors"
+      ],
+      "funny-attention-please": [
+        "cat demanding attention",
+        "cat standing on hind legs"
+      ],
+      "funny-complaint": [
+        "cat complaining",
+        "cat grumpy mouth open"
+      ],
+      "funny-scream": [
+        "cat screaming",
+        "cat shouting"
+      ],
+      "funny-wacky-cats": [
+        "crazy cat",
+        "cat zoomies",
+        "cat funny pose"
+      ],
+      "funny-short-yowl": [
+        "cat yawning wide",
+        "cat mouth open"
+      ],
+      "funny-salem-squawk": [
+        "black cat mouth open",
+        "black cat funny"
+      ],
+      "funny-alien-howl": [
+        "cat wide eyes",
+        "cat big eyes staring"
       ]
     }
   },
   "fight": {
     "terms": [
-      "cats fighting",
-      "cat fight",
-      "angry cat"
+      "two cats fighting",
+      "cats hissing at each other",
+      "cat swatting another cat",
+      "cats face off"
     ],
     "expect": [
       "cat",
@@ -502,28 +544,82 @@
       "adult_cat"
     ],
     "cover_terms": [
-      "cats fighting",
-      "two cats face off"
+      "two cats hissing at each other",
+      "cats fighting"
     ],
     "sounds": {
       "fight-roar-1": [
-        "cat roar",
-        "cat yelling"
+        "cat roaring",
+        "cat yelling mouth open"
       ],
       "fight-roar-2": [
         "cat snarling"
       ],
       "fight-attack": [
         "cat attacking",
-        "cat pouncing"
+        "cat pouncing on cat"
+      ],
+      "fight-two-cats": [
+        "two cats face to face",
+        "two cats hissing"
+      ],
+      "fight-street-fight": [
+        "stray cats fighting",
+        "street cats hissing"
+      ],
+      "fight-cat-fight": [
+        "cat fight",
+        "cats fighting"
+      ],
+      "fight-scream": [
+        "cat screaming",
+        "cat yowling aggressive"
+      ],
+      "fight-bossy-scream": [
+        "cat bossy",
+        "cat paw raised"
+      ],
+      "fight-swat-fuss": [
+        "cat swatting",
+        "cat paw swipe"
+      ],
+      "fight-howl-growl": [
+        "cat growling",
+        "cat snarling"
+      ],
+      "fight-howling-growls": [
+        "cat growl ears back",
+        "cat crouching growl"
+      ],
+      "fight-howl-two": [
+        "two cats staring down",
+        "cats standoff"
+      ],
+      "fight-howl-one": [
+        "cat arched back",
+        "cat fluffed tail"
+      ],
+      "fight-growl-1": [
+        "cat growling teeth"
+      ],
+      "fight-growl-2": [
+        "cat baring teeth"
+      ],
+      "fight-growl-3": [
+        "cat ears flat angry"
+      ],
+      "fight-growl-4": [
+        "tomcat snarling"
       ]
     }
   },
   "trills": {
     "terms": [
       "cat chirping",
-      "cat looking at bird",
-      "cat chattering"
+      "cat chattering",
+      "cat alert looking",
+      "cat tail up walking",
+      "cat greeting"
     ],
     "expect": [
       "cat",
@@ -532,9 +628,45 @@
     ],
     "cover_terms": [
       "cat chirping",
+      "alert cat ears up",
       "cat looking at bird window"
     ],
-    "sounds": {}
+    "sounds": {
+      "trills-trill-1": [
+        "cat tail up walking toward camera"
+      ],
+      "trills-trill-2": [
+        "cat looking up alert"
+      ],
+      "trills-trill-3": [
+        "cat greeting"
+      ],
+      "trills-trill-5": [
+        "cat watching bird window"
+      ],
+      "trills-trill-6": [
+        "cat ears up curious"
+      ],
+      "trills-quiet-trill": [
+        "cat gentle look"
+      ],
+      "trills-chatter-trill": [
+        "cat chattering at bird"
+      ],
+      "trills-chirping": [
+        "cat chirping"
+      ],
+      "trills-trilling": [
+        "cat greeting owner",
+        "cat happy tail up"
+      ],
+      "trills-chirps": [
+        "cat looking at bird"
+      ],
+      "trills-chirp-meow": [
+        "cat talking mouth open"
+      ]
+    }
   },
   "bigcats": {
     "terms": [

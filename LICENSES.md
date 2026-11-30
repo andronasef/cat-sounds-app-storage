@@ -215,6 +215,20 @@ Tile and cover photos, with author, license and source.
 - meow-senior - My Step. Back Off! - Stephen Reed - PDM - https://www.flickr.com/photos/28025634@N00/37074840872
 - meow-siamese2 - King of the cat tree - L's pets & stuff - CC0 - https://www.flickr.com/photos/36943025@N07/16951470676
 - meow-siamese3 - Cute Ragdoll cat, pet image - Openverse - CC0 - https://www.rawpixel.com/image/6039456/photo-image-public-domain-cat-cute
+- toys (cover) - tabby cat sitting white chair - Openverse - CC0 - https://www.rawpixel.com/image/3286118/free-photo-image-cat-kitten-flower
+- toys-paper-bag - IMG_2684 - oscar_wilde_ - PDM - https://www.flickr.com/photos/202416051@N08/54463199034
+- toys-cardboard-box - Cat in a box - Openverse - CC0 - https://www.rawpixel.com/image/8811971/cat-box
+- toys-spring-boing - Free cat image - Openverse - CC0 - https://www.rawpixel.com/image/5920821/free-cat-image-public-domain-animal-cc0-photo
+- toys-fridge-door - A tabby cat sits on top of a refrigerator - Quan Jing - Unsplash - https://unsplash.com/photos/a-tabby-cat-sits-on-top-of-a-refrigerator-jftNBx-T6LQ
+- toys-fish-splash - a cat looking at a fish - Andre Ferreira - Unsplash - https://unsplash.com/photos/a-cat-looking-at-a-fish-rlz_-BWLSAI
+- toys-wing-flutter - a cat playing with a toy on the floor - nader saremi - Unsplash - https://unsplash.com/photos/a-cat-playing-with-a-toy-on-the-floor-mVaQFEFN_Nk
+- toys-cricket - brown cat - nattarin kraiwachirasit - Unsplash - https://unsplash.com/photos/brown-cat-CopFwtu1sN4
+- toys-dry-leaves - a cat is sitting in a pile of leaves - Andrei Pogrebnyak - Unsplash - https://unsplash.com/photos/a-cat-is-sitting-in-a-pile-of-leaves-prf-lHm7tUg
+- toys-tape - a cat is playing with a toy on a couch - Piotr Musioł - Unsplash - https://unsplash.com/photos/a-cat-is-playing-with-a-toy-on-a-couch-FcXjhj-elDA
+- toys-pen-cap - a cat playing with a ball - Anastasiya D - Unsplash - https://unsplash.com/photos/a-cat-playing-with-a-ball-1r1yUyOGURM
+- toys-spoon-bowl - cat eating cat food in pet bowl - Konstantinos Feggoulis - Unsplash - https://unsplash.com/photos/cat-eating-cat-food-in-pet-bowl-q9HWfccm4-0
+- toys-food-can - Orange cat eating dry food from a bowl - Javier Garcia Chavez - Unsplash - https://unsplash.com/photos/orange-cat-eating-dry-food-from-a-bowl-1V1xzKSqR14
+- toys-dripping-tap - A cat drinking water from a faucet in a bathroom sink - Sugarman Joe - Unsplash - https://unsplash.com/photos/a-cat-drinking-water-from-a-faucet-in-a-bathroom-sink-ofQGFkGx7_U
 - kitten (cover) - Small Kitten Portrait - Openverse - CC0 - https://www.rawpixel.com/image/5966265/small-kitten-portrait
 - kitten-cute - Animal Face - Travel Photographer - CC0 - https://stocksnap.io/photo/animal-face-ZUILYYNGW3
 - kitten-young - Young kitten - tomkozak61 - PDM - https://www.flickr.com/photos/203970671@N02/54994662921
@@ -268,3 +282,49 @@ Tile and cover photos, with author, license and source.
 - angry-meows - silver tabby kitten on floor - Loan - Unsplash - https://unsplash.com/photos/silver-tabby-kitten-on-floor-7AIDE8PrvA0
 - angry-witch-angry - a cat with its mouth open and it's mouth wide open - Cameron Raynes - Unsplash - https://unsplash.com/photos/a-cat-with-its-mouth-open-and-its-mouth-wide-open-UWp7MTimPbs
 - angry-snowball-angry - A fluffy calico cat meowing with an open mouth - C - Unsplash - https://unsplash.com/photos/a-fluffy-calico-cat-meowing-with-an-open-mouth-zzn2Xht-tdM
+- funny (cover) - funny cat levitate in blue sky - GregS1972 - PDM - https://www.flickr.com/photos/195382194@N04/51993525374
+- funny-cameron-howl - a white cat yawning with its mouth open - Anna Karapetian - Unsplash - https://unsplash.com/photos/a-white-cat-yawning-with-its-mouth-open-ROU-ziWfUWU
+- funny-toy-hunter - brown tabby cat standing near brown mouse - Daniel Jericó - Unsplash - https://unsplash.com/photos/brown-tabby-cat-standing-near-brown-mouse-0vilxu7J-1E
+- funny-hallway-howl - A Cat Sitting On Money - freestockimages - CC0 - https://www.flickr.com/photos/49305558@N06/52638767388
+- funny-attention-please - My cat - AlexJLowry - CC0 - https://www.flickr.com/photos/204940815@N05/55587791444
+- funny-complaint - Cat on a Car Roof — A Typical Athenian Moment - pantelispan - CC0 - https://www.flickr.com/photos/162706130@N02/55334840997
+- funny-grumble - black and white cat with red tongue out - Kat D Hope - Unsplash - https://unsplash.com/photos/black-and-white-cat-with-red-tongue-out-deTwDhowGIQ
+- funny-bathtub-concert - What? I am Busy? - cogdogblog - CC0 - https://www.flickr.com/photos/37996646802@N01/54886207976
+- funny-dramatic-cry - A black and white cat lying on its back on a wooden floor in sunlight - Shane Monarc - Unsplash - https://unsplash.com/photos/black-and-white-cat-on-floor-PTeVeB8qhKw
+- funny-scream - brown tabby cat with mouth open - Ani Adigyozalyan - Unsplash - https://unsplash.com/photos/brown-tabby-cat-with-mouth-open-SFf5iN9cp94
+- funny-wacky-cats - Crazy Face - StraightEdgeSmurf - PDM - https://www.flickr.com/photos/134294785@N06/21691454326
+- funny-short-yowl - Cat mouth open - Clavecin - PDM - https://commons.wikimedia.org/wiki/File:Cat_mouth_open.jpg
+- funny-salem-squawk - Brown Tabby Cat Relaxing on Couch - LegalSmeagolian - CC0 - https://commons.wikimedia.org/wiki/File:Brown_Tabby_Cat_Relaxing_on_Couch.png
+- funny-alien-howl - Close-up tabby cat's face its - Openverse - CC0 - https://www.rawpixel.com/image/3286560/free-photo-image-pet-kitten-adorable
+- funny-night-serenade - Black cat at night - darko149 - CC0 - https://www.flickr.com/photos/203346469@N03/54770042520
+- funny-russian-blue - Russian blue cat sleeping bed - Openverse - CC0 - https://www.rawpixel.com/image/3286638/free-photo-image-cat-sleeping-bed
+- fight (cover) - a cat with its mouth open and another cat with its mouth open - Lino Jacob - Unsplash - https://unsplash.com/photos/a-cat-with-its-mouth-open-and-another-cat-with-its-mouth-open-UVX5w4fKrSI
+- fight-two-cats - Two cats playing with each other in the grass - Debashis - Unsplash - https://unsplash.com/photos/two-cats-playing-with-each-other-in-the-grass-Rhj-MGE5UuY
+- fight-street-fight - orange and brown tabby cat on pavement near body of water - Peter Lam CH - Unsplash - https://unsplash.com/photos/orange-and-brown-tabby-cat-on-pavement-near-body-of-water-0iNLhORjMGM
+- fight-cat-fight - Cat fight on the roof - Shaamunensu - CC0 - https://commons.wikimedia.org/wiki/File:Cat_fight_on_the_roof.jpg
+- fight-attack - a couple of cats playing with each other on a street - Halogen Condense - Unsplash - https://unsplash.com/photos/a-couple-of-cats-playing-with-each-other-on-a-street-B9NqVRYbx58
+- fight-scream - a cat yawning next to a cat sitting on the ground - Diogo Cardoso - Unsplash - https://unsplash.com/photos/a-cat-yawning-next-to-a-cat-sitting-on-the-ground-7h2-E6cYsP8
+- fight-bossy-scream - a cat yawns while sitting next to another cat - Paola Nunes - Unsplash - https://unsplash.com/photos/a-cat-yawns-while-sitting-next-to-another-cat-OyzyzZ1JVEQ
+- fight-swat-fuss - two cats playing with each other on a table - Aishah Rahman - Unsplash - https://unsplash.com/photos/two-cats-playing-with-each-other-on-a-table-kDlw3knOdzk
+- fight-howl-growl - a close up of two cats near one another - Yurii Khomitskyi - Unsplash - https://unsplash.com/photos/a-close-up-of-two-cats-near-one-another-7DcvEIY_5OI
+- fight-howling-growls - two brown tabby cats on wood planks - Nathalie Jolie - Unsplash - https://unsplash.com/photos/two-brown-tabby-cats-on-wood-planks-nKzeG3iE_Qg
+- fight-howl-two - a couple of cats playing - Shawn Rain - Unsplash - https://unsplash.com/photos/a-couple-of-cats-playing-TDMYWhZs6oI
+- fight-howl-one - Two cats playfully wrestling on a tiled floor - Andy Luo - Unsplash - https://unsplash.com/photos/two-cats-playfully-wrestling-on-a-tiled-floor-lSVfhXzTWFw
+- fight-growl-1 - shallow focus photo of white and gray cat - A S - Unsplash - https://unsplash.com/photos/shallow-focus-photo-of-white-and-gray-cat-J7rRzjba-kY
+- fight-growl-2 - kitten baring its teeth yawn - Openverse - CC0 - https://www.rawpixel.com/image/3286589/free-photo-image-yawn-tabby-adorable
+- fight-growl-3 - A black cat yawns widely, showing sharp teeth - Matt H - Unsplash - https://unsplash.com/photos/a-black-cat-yawns-widely-showing-sharp-teeth-kTursf0RqFk
+- fight-growl-4 - A ginger cat is yawning with eyes closed - Sorin Basangeac - Unsplash - https://unsplash.com/photos/a-ginger-cat-is-yawning-with-eyes-closed-xEINU3C4AfY
+- fight-roar-1 - Silent roar - darko149 - CC0 - https://www.flickr.com/photos/203346469@N03/55390748889
+- fight-roar-2 - A black and white cat with orange eyes speaks - norapitch puntutaecha - Unsplash - https://unsplash.com/photos/a-black-and-white-cat-with-orange-eyes-speaks-6qDN30JLwHU
+- trills (cover) - a cat sitting on a window sill looking out the window - Madalyn Cox - Unsplash - https://unsplash.com/photos/a-cat-sitting-on-a-window-sill-looking-out-the-window-xfoXuDxDp1I
+- trills-trill-1 - Cat greeting its owner (Unsplash) - Ella Jardim daniellajardim - CC0 - https://commons.wikimedia.org/wiki/File:Cat_greeting_its_owner_(Unsplash).jpg
+- trills-trill-2 - black and grey tabby cat - Laura Chouette - Unsplash - https://unsplash.com/photos/black-and-grey-tabby-cat-g6Ny4dvHlE0
+- trills-trill-3 - A cat sits in a window above a pigeon - Jean Rennard - Unsplash - https://unsplash.com/photos/a-cat-sits-in-a-window-above-a-pigeon-C-Z8eAYNvK0
+- trills-trill-5 - A cat is looking out of a window - Thomas Delacrétaz - Unsplash - https://unsplash.com/photos/a-cat-is-looking-out-of-a-window-OzrmMHMdYkU
+- trills-trill-6 - brown tabby cat on white wooden window - Bogdan Farca - Unsplash - https://unsplash.com/photos/brown-tabby-cat-on-white-wooden-window-CEx86maLUSc
+- trills-quiet-trill - orange tabby cat on yellow surface - Kabo - Unsplash - https://unsplash.com/photos/orange-tabby-cat-on-yellow-surface-p6yH8VmGqxo
+- trills-chatter-trill - a close up of a cat's face with a blurry background - Yang - Unsplash - https://unsplash.com/photos/a-close-up-of-a-cats-face-with-a-blurry-background-G4A14c4leT4
+- trills-chirping - A cat sits by a birdcage on a windowsill - Biki Z - Unsplash - https://unsplash.com/photos/a-cat-sits-by-a-birdcage-on-a-windowsill-4Z7hO0DS_oc
+- trills-trilling - 02403jfChurch and Monastery of Guadalupe Makati Cityfvf 05 - Judgefloro - PDM - https://commons.wikimedia.org/wiki/File:02403jfChurch_and_Monastery_of_Guadalupe_Makati_Cityfvf_05.jpg
+- trills-chirps - a cat sitting on a window sill - Laura Seidlitz - Unsplash - https://unsplash.com/photos/a-cat-sitting-on-a-window-sill-w58VcKYYBEg
+- trills-chirp-meow - brown tabby cat - Jae Park - Unsplash - https://unsplash.com/photos/brown-tabby-cat-7GX5aICb5i4

@@ -17,6 +17,13 @@
     "pt-BR": "Engraçado",
     "ru-RU": "Смешные"
   },
+  "image": "images/covers/funny.webp",
+  "image_credit": {
+    "title": "funny cat levitate in blue sky",
+    "author": "GregS1972",
+    "license": "PDM",
+    "source_url": "https://www.flickr.com/photos/195382194@N04/51993525374"
+  },
   "sounds": [
     {
       "id": "funny-cameron-howl",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "RadicalAns",
-      "source_url": "https://freesound.org/people/RadicalAns/sounds/523044/"
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523044/",
+      "image": "images/funny/funny-cameron-howl.webp",
+      "image_credit": {
+        "title": "a white cat yawning with its mouth open",
+        "author": "Anna Karapetian",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-white-cat-yawning-with-its-mouth-open-ROU-ziWfUWU"
+      }
     },
     {
       "id": "funny-toy-hunter",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "RadicalAns",
-      "source_url": "https://freesound.org/people/RadicalAns/sounds/523038/"
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523038/",
+      "image": "images/funny/funny-toy-hunter.webp",
+      "image_credit": {
+        "title": "brown tabby cat standing near brown mouse",
+        "author": "Daniel Jericó",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-tabby-cat-standing-near-brown-mouse-0vilxu7J-1E"
+      }
     },
     {
       "id": "funny-hallway-howl",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "RadicalAns",
-      "source_url": "https://freesound.org/people/RadicalAns/sounds/523034/"
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523034/",
+      "image": "images/funny/funny-hallway-howl.webp",
+      "image_credit": {
+        "title": "A Cat Sitting On Money",
+        "author": "freestockimages",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/49305558@N06/52638767388"
+      }
     },
     {
       "id": "funny-attention-please",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "RadicalAns",
-      "source_url": "https://freesound.org/people/RadicalAns/sounds/523042/"
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523042/",
+      "image": "images/funny/funny-attention-please.webp",
+      "image_credit": {
+        "title": "My cat",
+        "author": "AlexJLowry",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/204940815@N05/55587791444"
+      }
     },
     {
       "id": "funny-complaint",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146976/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146976/",
+      "image": "images/funny/funny-complaint.webp",
+      "image_credit": {
+        "title": "Cat on a Car Roof — A Typical Athenian Moment",
+        "author": "pantelispan",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/162706130@N02/55334840997"
+      }
     },
     {
       "id": "funny-grumble",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146975/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146975/",
+      "image": "images/funny/funny-grumble.webp",
+      "image_credit": {
+        "title": "black and white cat with red tongue out",
+        "author": "Kat D Hope",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/black-and-white-cat-with-red-tongue-out-deTwDhowGIQ"
+      }
     },
     {
       "id": "funny-bathtub-concert",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "tcurless",
-      "source_url": "https://freesound.org/people/tcurless/sounds/826683/"
+      "source_url": "https://freesound.org/people/tcurless/sounds/826683/",
+      "image": "images/funny/funny-bathtub-concert.webp",
+      "image_credit": {
+        "title": "What? I am Busy?",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/54886207976"
+      }
     },
     {
       "id": "funny-dramatic-cry",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "robibbi",
-      "source_url": "https://freesound.org/people/robibbi/sounds/760948/"
+      "source_url": "https://freesound.org/people/robibbi/sounds/760948/",
+      "image": "images/funny/funny-dramatic-cry.webp",
+      "image_credit": {
+        "title": "A black and white cat lying on its back on a wooden floor in sunlight",
+        "author": "Shane Monarc",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/black-and-white-cat-on-floor-PTeVeB8qhKw"
+      }
     },
     {
       "id": "funny-scream",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "16FPanskaRollerova_Adriena",
-      "source_url": "https://freesound.org/people/16FPanskaRollerova_Adriena/sounds/498844/"
+      "source_url": "https://freesound.org/people/16FPanskaRollerova_Adriena/sounds/498844/",
+      "image": "images/funny/funny-scream.webp",
+      "image_credit": {
+        "title": "brown tabby cat with mouth open",
+        "author": "Ani Adigyozalyan",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-tabby-cat-with-mouth-open-SFf5iN9cp94"
+      }
     },
     {
       "id": "funny-wacky-cats",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "Mastersoundboy2005",
-      "source_url": "https://freesound.org/people/Mastersoundboy2005/sounds/754973/"
+      "source_url": "https://freesound.org/people/Mastersoundboy2005/sounds/754973/",
+      "image": "images/funny/funny-wacky-cats.webp",
+      "image_credit": {
+        "title": "Crazy Face",
+        "author": "StraightEdgeSmurf",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/134294785@N06/21691454326"
+      }
     },
     {
       "id": "funny-short-yowl",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "HenKonen",
-      "source_url": "https://freesound.org/people/HenKonen/sounds/682082/"
+      "source_url": "https://freesound.org/people/HenKonen/sounds/682082/",
+      "image": "images/funny/funny-short-yowl.webp",
+      "image_credit": {
+        "title": "Cat mouth open",
+        "author": "Clavecin",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cat_mouth_open.jpg"
+      }
     },
     {
       "id": "funny-salem-squawk",
@@ -316,7 +400,14 @@
       },
       "license": "CC0",
       "author": "springtwister",
-      "source_url": "https://freesound.org/people/springtwister/sounds/516516/"
+      "source_url": "https://freesound.org/people/springtwister/sounds/516516/",
+      "image": "images/funny/funny-salem-squawk.webp",
+      "image_credit": {
+        "title": "Brown Tabby Cat Relaxing on Couch",
+        "author": "LegalSmeagolian",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brown_Tabby_Cat_Relaxing_on_Couch.png"
+      }
     },
     {
       "id": "funny-alien-howl",
@@ -341,7 +432,14 @@
       },
       "license": "CC0",
       "author": "RadicalAns",
-      "source_url": "https://freesound.org/people/RadicalAns/sounds/523041/"
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523041/",
+      "image": "images/funny/funny-alien-howl.webp",
+      "image_credit": {
+        "title": "Close-up tabby cat's face its",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3286560/free-photo-image-pet-kitten-adorable"
+      }
     },
     {
       "id": "funny-night-serenade",
@@ -366,7 +464,14 @@
       },
       "license": "CC0",
       "author": "RadicalAns",
-      "source_url": "https://freesound.org/people/RadicalAns/sounds/523040/"
+      "source_url": "https://freesound.org/people/RadicalAns/sounds/523040/",
+      "image": "images/funny/funny-night-serenade.webp",
+      "image_credit": {
+        "title": "Black cat at night",
+        "author": "darko149",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/203346469@N03/54770042520"
+      }
     },
     {
       "id": "funny-russian-blue",
@@ -391,7 +496,14 @@
       },
       "license": "CC0",
       "author": "olivierklein",
-      "source_url": "https://freesound.org/people/olivierklein/sounds/815301/"
+      "source_url": "https://freesound.org/people/olivierklein/sounds/815301/",
+      "image": "images/funny/funny-russian-blue.webp",
+      "image_credit": {
+        "title": "Russian blue cat sleeping bed",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3286638/free-photo-image-cat-sleeping-bed"
+      }
     }
   ]
 }

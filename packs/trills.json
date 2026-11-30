@@ -17,6 +17,13 @@
     "pt-BR": "Trinados e pios",
     "ru-RU": "Трели и чириканье"
   },
+  "image": "images/covers/trills.webp",
+  "image_credit": {
+    "title": "a cat sitting on a window sill looking out the window",
+    "author": "Madalyn Cox",
+    "license": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-cat-sitting-on-a-window-sill-looking-out-the-window-xfoXuDxDp1I"
+  },
   "sounds": [
     {
       "id": "trills-trill-1",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "MBPL",
-      "source_url": "https://freesound.org/people/MBPL/sounds/668822/"
+      "source_url": "https://freesound.org/people/MBPL/sounds/668822/",
+      "image": "images/trills/trills-trill-1.webp",
+      "image_credit": {
+        "title": "Cat greeting its owner (Unsplash)",
+        "author": "Ella Jardim daniellajardim",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cat_greeting_its_owner_(Unsplash).jpg"
+      }
     },
     {
       "id": "trills-trill-2",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "MBPL",
-      "source_url": "https://freesound.org/people/MBPL/sounds/668821/"
+      "source_url": "https://freesound.org/people/MBPL/sounds/668821/",
+      "image": "images/trills/trills-trill-2.webp",
+      "image_credit": {
+        "title": "black and grey tabby cat",
+        "author": "Laura Chouette",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/black-and-grey-tabby-cat-g6Ny4dvHlE0"
+      }
     },
     {
       "id": "trills-trill-3",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "MBPL",
-      "source_url": "https://freesound.org/people/MBPL/sounds/668820/"
+      "source_url": "https://freesound.org/people/MBPL/sounds/668820/",
+      "image": "images/trills/trills-trill-3.webp",
+      "image_credit": {
+        "title": "A cat sits in a window above a pigeon",
+        "author": "Jean Rennard",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-sits-in-a-window-above-a-pigeon-C-Z8eAYNvK0"
+      }
     },
     {
       "id": "trills-trill-5",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "MBPL",
-      "source_url": "https://freesound.org/people/MBPL/sounds/668824/"
+      "source_url": "https://freesound.org/people/MBPL/sounds/668824/",
+      "image": "images/trills/trills-trill-5.webp",
+      "image_credit": {
+        "title": "A cat is looking out of a window",
+        "author": "Thomas Delacrétaz",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-is-looking-out-of-a-window-OzrmMHMdYkU"
+      }
     },
     {
       "id": "trills-trill-6",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "MBPL",
-      "source_url": "https://freesound.org/people/MBPL/sounds/668823/"
+      "source_url": "https://freesound.org/people/MBPL/sounds/668823/",
+      "image": "images/trills/trills-trill-6.webp",
+      "image_credit": {
+        "title": "brown tabby cat on white wooden window",
+        "author": "Bogdan Farca",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-tabby-cat-on-white-wooden-window-CEx86maLUSc"
+      }
     },
     {
       "id": "trills-quiet-trill",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "CatPhony",
-      "source_url": "https://freesound.org/people/CatPhony/sounds/850104/"
+      "source_url": "https://freesound.org/people/CatPhony/sounds/850104/",
+      "image": "images/trills/trills-quiet-trill.webp",
+      "image_credit": {
+        "title": "orange tabby cat on yellow surface",
+        "author": "Kabo",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/orange-tabby-cat-on-yellow-surface-p6yH8VmGqxo"
+      }
     },
     {
       "id": "trills-chatter-trill",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "CatPhony",
-      "source_url": "https://freesound.org/people/CatPhony/sounds/850103/"
+      "source_url": "https://freesound.org/people/CatPhony/sounds/850103/",
+      "image": "images/trills/trills-chatter-trill.webp",
+      "image_credit": {
+        "title": "a close up of a cat's face with a blurry background",
+        "author": "Yang",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-close-up-of-a-cats-face-with-a-blurry-background-G4A14c4leT4"
+      }
     },
     {
       "id": "trills-chirping",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "yahsay",
-      "source_url": "https://freesound.org/people/yahsay/sounds/842520/"
+      "source_url": "https://freesound.org/people/yahsay/sounds/842520/",
+      "image": "images/trills/trills-chirping.webp",
+      "image_credit": {
+        "title": "A cat sits by a birdcage on a windowsill",
+        "author": "Biki Z",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-sits-by-a-birdcage-on-a-windowsill-4Z7hO0DS_oc"
+      }
     },
     {
       "id": "trills-trilling",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "jsbarrett",
-      "source_url": "https://freesound.org/people/jsbarrett/sounds/200336/"
+      "source_url": "https://freesound.org/people/jsbarrett/sounds/200336/",
+      "image": "images/trills/trills-trilling.webp",
+      "image_credit": {
+        "title": "02403jfChurch and Monastery of Guadalupe Makati Cityfvf 05",
+        "author": "Judgefloro",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:02403jfChurch_and_Monastery_of_Guadalupe_Makati_Cityfvf_05.jpg"
+      }
     },
     {
       "id": "trills-chirps",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "Tyler31898",
-      "source_url": "https://freesound.org/people/Tyler31898/sounds/634174/"
+      "source_url": "https://freesound.org/people/Tyler31898/sounds/634174/",
+      "image": "images/trills/trills-chirps.webp",
+      "image_credit": {
+        "title": "a cat sitting on a window sill",
+        "author": "Laura Seidlitz",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-sitting-on-a-window-sill-w58VcKYYBEg"
+      }
     },
     {
       "id": "trills-chirp-meow",
@@ -291,7 +368,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "Jacko_2026",
-      "source_url": "https://freesound.org/people/Jacko_2026/sounds/754473/"
+      "source_url": "https://freesound.org/people/Jacko_2026/sounds/754473/",
+      "image": "images/trills/trills-chirp-meow.webp",
+      "image_credit": {
+        "title": "brown tabby cat",
+        "author": "Jae Park",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-tabby-cat-7GX5aICb5i4"
+      }
     }
   ]
 }

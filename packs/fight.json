@@ -17,6 +17,13 @@
     "pt-BR": "Briga de gatos",
     "ru-RU": "Кошачья драка"
   },
+  "image": "images/covers/fight.webp",
+  "image_credit": {
+    "title": "a cat with its mouth open and another cat with its mouth open",
+    "author": "Lino Jacob",
+    "license": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-cat-with-its-mouth-open-and-another-cat-with-its-mouth-open-UVX5w4fKrSI"
+  },
   "sounds": [
     {
       "id": "fight-two-cats",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/two-cats-fighting-s0817.html"
+      "source_url": "https://bigsoundbank.com/two-cats-fighting-s0817.html",
+      "image": "images/fight/fight-two-cats.webp",
+      "image_credit": {
+        "title": "Two cats playing with each other in the grass",
+        "author": "Debashis",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/two-cats-playing-with-each-other-in-the-grass-Rhj-MGE5UuY"
+      }
     },
     {
       "id": "fight-street-fight",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "Rudmer_Rotteveel",
-      "source_url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/316914/"
+      "source_url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/316914/",
+      "image": "images/fight/fight-street-fight.webp",
+      "image_credit": {
+        "title": "orange and brown tabby cat on pavement near body of water",
+        "author": "Peter Lam CH",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/orange-and-brown-tabby-cat-on-pavement-near-body-of-water-0iNLhORjMGM"
+      }
     },
     {
       "id": "fight-cat-fight",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "jess90",
-      "source_url": "https://freesound.org/people/jess90/sounds/647307/"
+      "source_url": "https://freesound.org/people/jess90/sounds/647307/",
+      "image": "images/fight/fight-cat-fight.webp",
+      "image_credit": {
+        "title": "Cat fight on the roof",
+        "author": "Shaamunensu",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cat_fight_on_the_roof.jpg"
+      }
     },
     {
       "id": "fight-attack",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146972/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146972/",
+      "image": "images/fight/fight-attack.webp",
+      "image_credit": {
+        "title": "a couple of cats playing with each other on a street",
+        "author": "Halogen Condense",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-couple-of-cats-playing-with-each-other-on-a-street-B9NqVRYbx58"
+      }
     },
     {
       "id": "fight-scream",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "Sadiquecat",
-      "source_url": "https://freesound.org/people/Sadiquecat/sounds/766726/"
+      "source_url": "https://freesound.org/people/Sadiquecat/sounds/766726/",
+      "image": "images/fight/fight-scream.webp",
+      "image_credit": {
+        "title": "a cat yawning next to a cat sitting on the ground",
+        "author": "Diogo Cardoso",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-yawning-next-to-a-cat-sitting-on-the-ground-7h2-E6cYsP8"
+      }
     },
     {
       "id": "fight-bossy-scream",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "StormMiguel",
-      "source_url": "https://freesound.org/people/StormMiguel/sounds/191938/"
+      "source_url": "https://freesound.org/people/StormMiguel/sounds/191938/",
+      "image": "images/fight/fight-bossy-scream.webp",
+      "image_credit": {
+        "title": "a cat yawns while sitting next to another cat",
+        "author": "Paola Nunes",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-yawns-while-sitting-next-to-another-cat-OyzyzZ1JVEQ"
+      }
     },
     {
       "id": "fight-swat-fuss",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "BeKind2AllBeings",
-      "source_url": "https://freesound.org/people/BeKind2AllBeings/sounds/717805/"
+      "source_url": "https://freesound.org/people/BeKind2AllBeings/sounds/717805/",
+      "image": "images/fight/fight-swat-fuss.webp",
+      "image_credit": {
+        "title": "two cats playing with each other on a table",
+        "author": "Aishah Rahman",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/two-cats-playing-with-each-other-on-a-table-kDlw3knOdzk"
+      }
     },
     {
       "id": "fight-howl-growl",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146967/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146967/",
+      "image": "images/fight/fight-howl-growl.webp",
+      "image_credit": {
+        "title": "a close up of two cats near one another",
+        "author": "Yurii Khomitskyi",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-close-up-of-two-cats-near-one-another-7DcvEIY_5OI"
+      }
     },
     {
       "id": "fight-howling-growls",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146966/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146966/",
+      "image": "images/fight/fight-howling-growls.webp",
+      "image_credit": {
+        "title": "two brown tabby cats on wood planks",
+        "author": "Nathalie Jolie",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/two-brown-tabby-cats-on-wood-planks-nKzeG3iE_Qg"
+      }
     },
     {
       "id": "fight-howl-two",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146965/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146965/",
+      "image": "images/fight/fight-howl-two.webp",
+      "image_credit": {
+        "title": "a couple of cats playing",
+        "author": "Shawn Rain",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-couple-of-cats-playing-TDMYWhZs6oI"
+      }
     },
     {
       "id": "fight-howl-one",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146964/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146964/",
+      "image": "images/fight/fight-howl-one.webp",
+      "image_credit": {
+        "title": "Two cats playfully wrestling on a tiled floor",
+        "author": "Andy Luo",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/two-cats-playfully-wrestling-on-a-tiled-floor-lSVfhXzTWFw"
+      }
     },
     {
       "id": "fight-growl-1",
@@ -316,7 +400,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/growling-cat-1-s1885.html"
+      "source_url": "https://bigsoundbank.com/growling-cat-1-s1885.html",
+      "image": "images/fight/fight-growl-1.webp",
+      "image_credit": {
+        "title": "shallow focus photo of white and gray cat",
+        "author": "A S",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/shallow-focus-photo-of-white-and-gray-cat-J7rRzjba-kY"
+      }
     },
     {
       "id": "fight-growl-2",
@@ -341,7 +432,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/growling-cat-2-s1886.html"
+      "source_url": "https://bigsoundbank.com/growling-cat-2-s1886.html",
+      "image": "images/fight/fight-growl-2.webp",
+      "image_credit": {
+        "title": "kitten baring its teeth yawn",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3286589/free-photo-image-yawn-tabby-adorable"
+      }
     },
     {
       "id": "fight-growl-3",
@@ -366,7 +464,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/growling-cat-3-s1887.html"
+      "source_url": "https://bigsoundbank.com/growling-cat-3-s1887.html",
+      "image": "images/fight/fight-growl-3.webp",
+      "image_credit": {
+        "title": "A black cat yawns widely, showing sharp teeth",
+        "author": "Matt H",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-black-cat-yawns-widely-showing-sharp-teeth-kTursf0RqFk"
+      }
     },
     {
       "id": "fight-growl-4",
@@ -391,7 +496,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/growling-cat-4-s1888.html"
+      "source_url": "https://bigsoundbank.com/growling-cat-4-s1888.html",
+      "image": "images/fight/fight-growl-4.webp",
+      "image_credit": {
+        "title": "A ginger cat is yawning with eyes closed",
+        "author": "Sorin Basangeac",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-ginger-cat-is-yawning-with-eyes-closed-xEINU3C4AfY"
+      }
     },
     {
       "id": "fight-roar-1",
@@ -416,7 +528,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/cat-roar-1-s1881.html"
+      "source_url": "https://bigsoundbank.com/cat-roar-1-s1881.html",
+      "image": "images/fight/fight-roar-1.webp",
+      "image_credit": {
+        "title": "Silent roar",
+        "author": "darko149",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/203346469@N03/55390748889"
+      }
     },
     {
       "id": "fight-roar-2",
@@ -441,7 +560,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/cat-roar-2-s1882.html"
+      "source_url": "https://bigsoundbank.com/cat-roar-2-s1882.html",
+      "image": "images/fight/fight-roar-2.webp",
+      "image_credit": {
+        "title": "A black and white cat with orange eyes speaks",
+        "author": "norapitch puntutaecha",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-black-and-white-cat-with-orange-eyes-speaks-6qDN30JLwHU"
+      }
     }
   ]
 }
