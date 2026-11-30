@@ -1,0 +1,569 @@
+{
+  "meow": {
+    "terms": [
+      "cat meowing",
+      "cat open mouth",
+      "cat portrait",
+      "tabby cat"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "cat face close up",
+      "cute cat portrait",
+      "cat looking at camera",
+      "orange cat portrait"
+    ],
+    "sounds": {
+      "meow-classic": [
+        "cat meowing"
+      ],
+      "meow-double": [
+        "cat meowing loudly",
+        "cat yelling"
+      ],
+      "meow-hungry": [
+        "hungry cat",
+        "cat waiting for food",
+        "cat food bowl"
+      ],
+      "meow-simple": [
+        "cat portrait",
+        "cat sitting"
+      ],
+      "meow-short": [
+        "cat mouth open",
+        "cat yawning"
+      ],
+      "meow-quick": [
+        "playful cat",
+        "cat jumping"
+      ],
+      "meow-sharp": [
+        "surprised cat",
+        "cat wide eyes"
+      ],
+      "meow-feedme": [
+        "cat begging",
+        "cat looking up"
+      ],
+      "meow-siamese": [
+        "siamese cat"
+      ],
+      "meow-soft": [
+        "sleepy cat",
+        "cat resting"
+      ],
+      "meow-please": [
+        "cat nuzzling",
+        "cat cuddling",
+        "cat rubbing"
+      ],
+      "meow-exasperated": [
+        "grumpy cat face",
+        "cat annoyed look",
+        "cat squinting"
+      ],
+      "meow-resigned": [
+        "sad cat",
+        "cat looking out window"
+      ],
+      "meow-reiterated": [
+        "cat staring",
+        "cat looking at camera"
+      ],
+      "meow-squeaky": [
+        "tiny kitten",
+        "kitten mouth open"
+      ],
+      "meow-general": [
+        "cat on a sofa",
+        "cat lying down"
+      ],
+      "meow-young": [
+        "young tabby cat",
+        "black kitten",
+        "kitten sitting",
+        "juvenile cat"
+      ],
+      "meow-senior": [
+        "old cat",
+        "senior cat",
+        "elderly cat"
+      ],
+      "meow-siamese2": [
+        "siamese cat blue eyes",
+        "oriental shorthair cat"
+      ],
+      "meow-siamese3": [
+        "ragdoll cat",
+        "seal point cat"
+      ]
+    }
+  },
+  "toys": {
+    "terms": [
+      "cat playing with toy",
+      "kitten playing",
+      "cat toy"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat",
+      "toy"
+    ],
+    "cover_terms": [
+      "cat playing with toy",
+      "kitten with toy mouse"
+    ],
+    "sounds": {
+      "toys-paper-bag": [
+        "cat in paper bag",
+        "cat paper bag"
+      ],
+      "toys-cardboard-box": [
+        "cat in cardboard box",
+        "cat in box"
+      ],
+      "toys-spring-boing": [
+        "cat playing with spring toy",
+        "cat pouncing"
+      ],
+      "toys-fridge-door": [
+        "cat in kitchen",
+        "cat looking at fridge"
+      ],
+      "toys-fish-splash": [
+        "cat fishing",
+        "cat looking at fish bowl",
+        "cat near water"
+      ],
+      "toys-wing-flutter": [
+        "cat watching bird",
+        "cat chasing butterfly",
+        "cat feather toy"
+      ],
+      "toys-cricket": [
+        "cat hunting insect",
+        "cat watching grasshopper"
+      ],
+      "toys-dry-leaves": [
+        "cat in autumn leaves",
+        "cat in leaves"
+      ],
+      "toys-tape": [
+        "cat playing with tape",
+        "cat playing with ribbon"
+      ],
+      "toys-pen-cap": [
+        "cat batting toy",
+        "cat playing with ball"
+      ],
+      "toys-spoon-bowl": [
+        "cat eating bowl",
+        "cat food bowl"
+      ],
+      "toys-food-can": [
+        "cat eating wet food",
+        "cat licking"
+      ],
+      "toys-dripping-tap": [
+        "cat drinking water",
+        "cat faucet"
+      ]
+    }
+  },
+  "kitten": {
+    "terms": [
+      "kitten",
+      "tiny kitten",
+      "kitten portrait"
+    ],
+    "expect": [
+      "kitten",
+      "cat"
+    ],
+    "cover_terms": [
+      "kitten portrait",
+      "cute kitten"
+    ],
+    "sounds": {
+      "kitten-cute": [
+        "cute kitten"
+      ],
+      "kitten-young": [
+        "young kitten"
+      ],
+      "kitten-tiny": [
+        "newborn kitten",
+        "tiny kitten"
+      ],
+      "kitten-little": [
+        "little kitten"
+      ],
+      "kitten-small": [
+        "small kitten sitting"
+      ],
+      "kitten-needy": [
+        "kitten looking up",
+        "kitten begging"
+      ],
+      "kitten-two-months": [
+        "kitten playing"
+      ],
+      "kitten-three-weeks": [
+        "three week old kitten",
+        "baby kitten blue eyes"
+      ],
+      "kitten-calling": [
+        "kitten crying",
+        "kitten mouth open"
+      ],
+      "kitten-lost": [
+        "lost kitten",
+        "kitten alone"
+      ],
+      "kitten-where": [
+        "kitten looking around",
+        "kitten searching"
+      ],
+      "kitten-attention": [
+        "kitten staring",
+        "kitten close up"
+      ],
+      "kitten-snowball": [
+        "white kitten",
+        "kitten in snow"
+      ],
+      "kitten-evil": [
+        "black kitten",
+        "kitten pouncing"
+      ]
+    }
+  },
+  "purr": {
+    "terms": [
+      "cat purring",
+      "cat sleeping",
+      "cat relaxing"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "cat purring",
+      "cat sleeping curled up"
+    ],
+    "sounds": {
+      "purr-calm": [
+        "calm cat"
+      ],
+      "purr-warm": [
+        "cat by fireplace",
+        "cat in sunlight"
+      ],
+      "purr-sleepy-loop": [
+        "cat sleeping"
+      ],
+      "purr-throat": [
+        "cat eyes closed",
+        "cat chin up"
+      ],
+      "purr-forest": [
+        "cat in forest",
+        "cat in grass"
+      ],
+      "purr-kitten": [
+        "kitten purring",
+        "kitten eyes closed"
+      ],
+      "purr-sleeping": [
+        "sleeping kitten"
+      ],
+      "purr-long": [
+        "cat lying on blanket"
+      ],
+      "purr-loud": [
+        "cat kneading",
+        "cat happy face"
+      ],
+      "purr-active-loop": [
+        "cat stretching"
+      ],
+      "purr-rain": [
+        "cat looking at rain window",
+        "cat window rain"
+      ]
+    }
+  },
+  "happy": {
+    "terms": [
+      "happy cat",
+      "cat smiling",
+      "cheerful kitten"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "happy cat",
+      "cat smiling"
+    ],
+    "sounds": {}
+  },
+  "angry": {
+    "terms": [
+      "cat hissing",
+      "angry cat",
+      "cat growling"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "cat hissing",
+      "angry cat"
+    ],
+    "sounds": {
+      "angry-growl-low": [
+        "cat growling"
+      ],
+      "angry-growl-hiss": [
+        "cat growling hissing"
+      ],
+      "angry-furious": [
+        "furious cat",
+        "angry cat face"
+      ],
+      "angry-meows": [
+        "angry cat meowing"
+      ],
+      "angry-witch-angry": [
+        "cat arched back",
+        "defensive cat"
+      ]
+    }
+  },
+  "funny": {
+    "terms": [
+      "funny cat",
+      "cat yowling",
+      "cat screaming"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "funny cat",
+      "silly cat face"
+    ],
+    "sounds": {
+      "funny-toy-hunter": [
+        "cat hunting toy"
+      ],
+      "funny-bathtub-concert": [
+        "cat in bathtub",
+        "cat in sink"
+      ],
+      "funny-dramatic-cry": [
+        "dramatic cat",
+        "cat lying on floor"
+      ],
+      "funny-night-serenade": [
+        "cat at night",
+        "cat moon"
+      ],
+      "funny-russian-blue": [
+        "russian blue cat"
+      ],
+      "funny-grumble": [
+        "fat cat",
+        "big cat grumpy"
+      ]
+    }
+  },
+  "fight": {
+    "terms": [
+      "cats fighting",
+      "cat fight",
+      "angry cat"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "cats fighting",
+      "two cats face off"
+    ],
+    "sounds": {
+      "fight-roar-1": [
+        "cat roar",
+        "cat yelling"
+      ],
+      "fight-roar-2": [
+        "cat snarling"
+      ],
+      "fight-attack": [
+        "cat attacking",
+        "cat pouncing"
+      ]
+    }
+  },
+  "trills": {
+    "terms": [
+      "cat chirping",
+      "cat looking at bird",
+      "cat chattering"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "cat chirping",
+      "cat looking at bird window"
+    ],
+    "sounds": {}
+  },
+  "bigcats": {
+    "terms": [
+      "lion",
+      "tiger",
+      "big cat"
+    ],
+    "expect": [
+      "lion",
+      "tiger",
+      "big_cat",
+      "leopard",
+      "cheetah",
+      "feline",
+      "cougar"
+    ],
+    "cover_terms": [
+      "lion portrait",
+      "tiger portrait"
+    ],
+    "sounds": {
+      "bigcats-lion-roar": [
+        "lion roaring"
+      ],
+      "bigcats-tiger-roar": [
+        "tiger roaring"
+      ],
+      "bigcats-lion-call": [
+        "lioness",
+        "lion standing"
+      ],
+      "bigcats-tiger-snarl": [
+        "tiger snarling"
+      ],
+      "bigcats-lion-growl": [
+        "lion growling",
+        "lion face"
+      ],
+      "bigcats-lion-bellow": [
+        "male lion mane"
+      ],
+      "bigcats-tiger-cry": [
+        "tiger cub",
+        "tiger face"
+      ],
+      "bigcats-zoo-tiger": [
+        "tiger zoo"
+      ],
+      "bigcats-tiger-zoo-roar": [
+        "white tiger",
+        "tiger walking"
+      ]
+    }
+  },
+  "mama": {
+    "terms": [
+      "mother cat with kittens",
+      "cat nursing kittens",
+      "cat and kittens"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "mother cat with kittens",
+      "cat family"
+    ],
+    "sounds": {
+      "mama-calling-mom": [
+        "kitten and mother cat"
+      ],
+      "mama-nursing-purr": [
+        "cat nursing kittens"
+      ],
+      "mama-feeding-purr": [
+        "kittens drinking milk"
+      ],
+      "mama-kitten-chorus": [
+        "litter of kittens"
+      ],
+      "mama-kitten-squeaks": [
+        "newborn kittens"
+      ],
+      "mama-mother-purr": [
+        "mother cat licking kitten"
+      ]
+    }
+  },
+  "seasonal": {
+    "terms": [
+      "cat at night",
+      "cat on roof",
+      "cat moonlight"
+    ],
+    "expect": [
+      "cat",
+      "kitten",
+      "adult_cat"
+    ],
+    "cover_terms": [
+      "cat at night",
+      "cat on rooftop moon"
+    ],
+    "sounds": {
+      "seasonal-night-duet": [
+        "two cats at night"
+      ],
+      "seasonal-rooftop-duet": [
+        "cats on roof"
+      ],
+      "seasonal-longing-call": [
+        "cat looking at moon"
+      ],
+      "seasonal-crying-call": [
+        "cat crying"
+      ],
+      "seasonal-eerie-call": [
+        "cat glowing eyes",
+        "black cat night"
+      ],
+      "seasonal-courtship-spat": [
+        "two cats outside"
+      ]
+    }
+  }
+}

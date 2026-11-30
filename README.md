@@ -22,8 +22,33 @@ python3 -I tools/fetch.py add-direct meow tiny --audio-url <mp3 url> --source-ur
 ## Photos
 
 A sound or pack may carry `image` and `image_credit` (`title`, `author`, `license`, `source_url`).
-Sound photos live at `images/<pack>/<sound id>.webp`, pack covers at `images/covers/<pack id>.webp`.
-Allowed licenses: CC0, PDM, CC-BY-2.0/2.5/3.0/4.0, Unsplash, Pexels. Each photo is credited in `LICENSES.md`.
+Sound photos live at `images/<pack>/<sound id>.webp`, pack covers at `images/covers/<pack id>.webp`
+(320 px square WebP, at most 40 KB). Allowed licenses: CC0, PDM, Unsplash, Pexels, CC-BY-2.0/2.5/3.0/4.0.
+Never NC, ND, SA, editorial, people, text, logos or watermarks. Each photo is credited in `LICENSES.md`.
+
+Tools: `tools/fetch_images.py` (stdlib, run as `/opt/homebrew/bin/python3 -I tools/fetch_images.py ...`),
+`tools/vision.swift` (Apple Vision; compiled into a temp dir on first use), `tools/image_terms.json`
+(search terms and expected Vision labels per pack and sound), `tools/rejected_images.txt` (source URLs never to use again).
+
+```sh
+python3 -I tools/fetch_images.py search "cat hissing" [--tier 1|2|3]   # list candidates, ids look like openverse:<id>
+python3 -I tools/fetch_images.py auto <pack> [--only cover,<sound id>] # fill every photo still missing
+python3 -I tools/fetch_images.py sheet <pack> --out sheet.jpg [--cell 256]  # numbered contact sheet to review by eye
+python3 -I tools/fetch_images.py pick <pack> <sound id|cover> <provider>:<id>  # use one searched candidate
+python3 -I tools/fetch_images.py drop <pack> <sound id|cover>          # remove a bad photo and blacklist its source
+python3 -I tools/fetch_images.py reuse <pack> <sound id|cover> <pack>/<sound id|cover>  # last resort
+python3 -I tools/fetch_images.py --selftest
+```
+
+Tiers, tried in order: 1 = Openverse CC0/PDM and Commons CC0/Public domain; 2 = Unsplash (keyless) and Pexels
+(only when the `PEXELS_API_KEY` environment variable is set; it is sent as a header and never stored);
+3 = Openverse and Commons CC-BY (an author is required); 4 = `reuse`, a photo already used by a pack at least 3
+`order` steps away, recorded as `image_reuse_of`. `auto` never reuses. Every candidate must pass Vision (a cat or
+expected label, no human face, no people label, no text, at least 400 px) and must not be a near-duplicate
+(dHash distance 8 or less) of any photo already in `images/`.
+
+Review loop: `auto`, then `sheet`, look at every cell, `drop` the bad ones, `auto --only` again (or `search` + `pick`),
+repeat until the sheet is clean, then `build_catalog.py --check`.
 
 ## Rebuild
 

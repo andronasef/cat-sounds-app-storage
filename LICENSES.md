@@ -194,4 +194,24 @@ Every clip is a real recording published under CC0 or a Creative Commons Attribu
 
 Tile and cover photos, with author, license and source.
 
+- meow (cover) - Macro shot multicolor cat's face - Openverse - CC0 - https://www.rawpixel.com/image/3288938/free-photo-image-abyssinian-adorable-animal
 - meow-classic - MEOW! - cogdogblog - CC0 - https://www.flickr.com/photos/37996646802@N01/54613647507
+- meow-double - I am the APA Citsation Cat - cogdogblog - CC0 - https://www.flickr.com/photos/37996646802@N01/54688550714
+- meow-hungry - Angry domestic cat versus hungry Virginia opossum - Peakaytea - CC0 - https://commons.wikimedia.org/wiki/File:Angry_domestic_cat_versus_hungry_Virginia_opossum.jpg
+- meow-simple - Von Karlowski cat, portrait photograph - libraryofcongress - CC0 - https://www.rawpixel.com/image/6763332/von-karlowski-cat-portrait-photograph-arnold-genthe
+- meow-short - Animals Feline - Martina Misar-Tummeltshammer - CC0 - https://stocksnap.io/photo/animals-feline-JPENQWAP48
+- meow-quick - Are You Looking for Me? - alixlee.com (Ali Speakman) - PDM - https://www.flickr.com/photos/186869255@N02/54692248199
+- meow-sharp - Close-up tabby cat looking wide - Openverse - CC0 - https://www.rawpixel.com/image/3286628/free-photo-image-cat-pet-animals
+- meow-feedme - Cat (Unsplash) - Marko Blažević kerber - CC0 - https://commons.wikimedia.org/wiki/File:Cat_(Unsplash).jpg
+- meow-siamese - Siamese cat blue eyes is - Openverse - CC0 - https://www.rawpixel.com/image/3283706/free-photo-image-window-blue-eyed-cat-animal
+- meow-soft - Sleepy Cat - Inge Wallumrod - CC0 - https://stocksnap.io/photo/sleepy-cat-16MYYB9JNI
+- meow-please - Three cat cuddle - KirkandLynn_photos - PDM - https://www.flickr.com/photos/49529033@N04/53535925003
+- meow-exasperated - A grumpy-looking tabby cat with yellow eyes - Bodega - Unsplash - https://unsplash.com/photos/a-grumpy-looking-tabby-cat-with-yellow-eyes-p1d17qncJI4
+- meow-resigned - Day 251 - Sad Sashi - StephenGA - CC0 - https://www.flickr.com/photos/97839409@N00/51439557030
+- meow-reiterated - Cat staring camera - Openverse - CC0 - https://www.rawpixel.com/image/3370640/free-photo-image-black-cat-animal
+- meow-squeaky - Tiny kitten in a litter box - Nilo Velez - CC0 - https://wordpress.org/photos/photo/21761b9297/
+- meow-general - the cat is lying in a chair - azxa661 - PDM - https://www.flickr.com/photos/197207264@N02/52580825300
+- meow-young - Young tabby cat licking itself - AnnSophieQ - CC0 - https://www.flickr.com/photos/141281588@N05/54393692842
+- meow-senior - My Step. Back Off! - Stephen Reed - PDM - https://www.flickr.com/photos/28025634@N00/37074840872
+- meow-siamese2 - King of the cat tree - L's pets & stuff - CC0 - https://www.flickr.com/photos/36943025@N07/16951470676
+- meow-siamese3 - Cute Ragdoll cat, pet image - Openverse - CC0 - https://www.rawpixel.com/image/6039456/photo-image-public-domain-cat-cute

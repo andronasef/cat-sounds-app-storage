@@ -17,6 +17,13 @@
     "pt-BR": "Miau",
     "ru-RU": "Мяу"
   },
+  "image": "images/covers/meow.webp",
+  "image_credit": {
+    "title": "Macro shot multicolor cat's face",
+    "author": "Openverse",
+    "license": "CC0",
+    "source_url": "https://www.rawpixel.com/image/3288938/free-photo-image-abyssinian-adorable-animal"
+  },
   "sounds": [
     {
       "id": "meow-classic",
@@ -73,7 +80,14 @@
       },
       "license": "CC0",
       "author": "megrez7274",
-      "source_url": "https://freesound.org/people/megrez7274/sounds/508686/"
+      "source_url": "https://freesound.org/people/megrez7274/sounds/508686/",
+      "image": "images/meow/meow-double.webp",
+      "image_credit": {
+        "title": "I am the APA Citsation Cat",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/54688550714"
+      }
     },
     {
       "id": "meow-hungry",
@@ -98,7 +112,14 @@
       },
       "license": "CC0",
       "author": "Lukey1028",
-      "source_url": "https://freesound.org/people/Lukey1028/sounds/732521/"
+      "source_url": "https://freesound.org/people/Lukey1028/sounds/732521/",
+      "image": "images/meow/meow-hungry.webp",
+      "image_credit": {
+        "title": "Angry domestic cat versus hungry Virginia opossum",
+        "author": "Peakaytea",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Angry_domestic_cat_versus_hungry_Virginia_opossum.jpg"
+      }
     },
     {
       "id": "meow-simple",
@@ -123,7 +144,14 @@
       },
       "license": "CC0",
       "author": "Countrygirls13",
-      "source_url": "https://freesound.org/people/Countrygirls13/sounds/763906/"
+      "source_url": "https://freesound.org/people/Countrygirls13/sounds/763906/",
+      "image": "images/meow/meow-simple.webp",
+      "image_credit": {
+        "title": "Von Karlowski cat, portrait photograph",
+        "author": "libraryofcongress",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6763332/von-karlowski-cat-portrait-photograph-arnold-genthe"
+      }
     },
     {
       "id": "meow-short",
@@ -148,7 +176,14 @@
       },
       "license": "CC0",
       "author": "skymary",
-      "source_url": "https://freesound.org/people/skymary/sounds/412017/"
+      "source_url": "https://freesound.org/people/skymary/sounds/412017/",
+      "image": "images/meow/meow-short.webp",
+      "image_credit": {
+        "title": "Animals Feline",
+        "author": "Martina Misar-Tummeltshammer",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/animals-feline-JPENQWAP48"
+      }
     },
     {
       "id": "meow-quick",
@@ -173,7 +208,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/813113/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/813113/",
+      "image": "images/meow/meow-quick.webp",
+      "image_credit": {
+        "title": "Are You Looking for Me?",
+        "author": "alixlee.com (Ali Speakman)",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/186869255@N02/54692248199"
+      }
     },
     {
       "id": "meow-sharp",
@@ -198,7 +240,14 @@
       },
       "license": "CC0",
       "author": "Sadiquecat",
-      "source_url": "https://freesound.org/people/Sadiquecat/sounds/689324/"
+      "source_url": "https://freesound.org/people/Sadiquecat/sounds/689324/",
+      "image": "images/meow/meow-sharp.webp",
+      "image_credit": {
+        "title": "Close-up tabby cat looking wide",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3286628/free-photo-image-cat-pet-animals"
+      }
     },
     {
       "id": "meow-feedme",
@@ -223,7 +272,14 @@
       },
       "license": "CC0",
       "author": "tuberatanka",
-      "source_url": "https://freesound.org/people/tuberatanka/sounds/110011/"
+      "source_url": "https://freesound.org/people/tuberatanka/sounds/110011/",
+      "image": "images/meow/meow-feedme.webp",
+      "image_credit": {
+        "title": "Cat (Unsplash)",
+        "author": "Marko Blažević kerber",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cat_(Unsplash).jpg"
+      }
     },
     {
       "id": "meow-siamese",
@@ -248,7 +304,14 @@
       },
       "license": "CC0",
       "author": "freemaster2",
-      "source_url": "https://freesound.org/people/freemaster2/sounds/66518/"
+      "source_url": "https://freesound.org/people/freemaster2/sounds/66518/",
+      "image": "images/meow/meow-siamese.webp",
+      "image_credit": {
+        "title": "Siamese cat blue eyes is",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3283706/free-photo-image-window-blue-eyed-cat-animal"
+      }
     },
     {
       "id": "meow-soft",
@@ -273,7 +336,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866536/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866536/",
+      "image": "images/meow/meow-soft.webp",
+      "image_credit": {
+        "title": "Sleepy Cat",
+        "author": "Inge Wallumrod",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/sleepy-cat-16MYYB9JNI"
+      }
     },
     {
       "id": "meow-please",
@@ -298,7 +368,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866535/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866535/",
+      "image": "images/meow/meow-please.webp",
+      "image_credit": {
+        "title": "Three cat cuddle",
+        "author": "KirkandLynn_photos",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/49529033@N04/53535925003"
+      }
     },
     {
       "id": "meow-exasperated",
@@ -323,7 +400,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866533/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866533/",
+      "image": "images/meow/meow-exasperated.webp",
+      "image_credit": {
+        "title": "A grumpy-looking tabby cat with yellow eyes",
+        "author": "Bodega",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-grumpy-looking-tabby-cat-with-yellow-eyes-p1d17qncJI4"
+      }
     },
     {
       "id": "meow-resigned",
@@ -348,7 +432,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866531/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866531/",
+      "image": "images/meow/meow-resigned.webp",
+      "image_credit": {
+        "title": "Day 251 - Sad Sashi",
+        "author": "StephenGA",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/97839409@N00/51439557030"
+      }
     },
     {
       "id": "meow-reiterated",
@@ -373,7 +464,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866530/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866530/",
+      "image": "images/meow/meow-reiterated.webp",
+      "image_credit": {
+        "title": "Cat staring camera",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3370640/free-photo-image-black-cat-animal"
+      }
     },
     {
       "id": "meow-squeaky",
@@ -398,7 +496,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866529/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866529/",
+      "image": "images/meow/meow-squeaky.webp",
+      "image_credit": {
+        "title": "Tiny kitten in a litter box",
+        "author": "Nilo Velez",
+        "license": "CC0",
+        "source_url": "https://wordpress.org/photos/photo/21761b9297/"
+      }
     },
     {
       "id": "meow-general",
@@ -423,7 +528,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866532/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866532/",
+      "image": "images/meow/meow-general.webp",
+      "image_credit": {
+        "title": "the cat is lying in a chair",
+        "author": "azxa661",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/197207264@N02/52580825300"
+      }
     },
     {
       "id": "meow-young",
@@ -448,7 +560,14 @@
       },
       "license": "CC0",
       "author": "Lukey1028",
-      "source_url": "https://freesound.org/people/Lukey1028/sounds/732520/"
+      "source_url": "https://freesound.org/people/Lukey1028/sounds/732520/",
+      "image": "images/meow/meow-young.webp",
+      "image_credit": {
+        "title": "Young tabby cat licking itself",
+        "author": "AnnSophieQ",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/141281588@N05/54393692842"
+      }
     },
     {
       "id": "meow-senior",
@@ -473,7 +592,14 @@
       },
       "license": "CC0",
       "author": "Lukey1028",
-      "source_url": "https://freesound.org/people/Lukey1028/sounds/732519/"
+      "source_url": "https://freesound.org/people/Lukey1028/sounds/732519/",
+      "image": "images/meow/meow-senior.webp",
+      "image_credit": {
+        "title": "My Step. Back Off!",
+        "author": "Stephen Reed",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/28025634@N00/37074840872"
+      }
     },
     {
       "id": "meow-siamese2",
@@ -498,7 +624,14 @@
       },
       "license": "CC0",
       "author": "freemaster2",
-      "source_url": "https://freesound.org/people/freemaster2/sounds/66510/"
+      "source_url": "https://freesound.org/people/freemaster2/sounds/66510/",
+      "image": "images/meow/meow-siamese2.webp",
+      "image_credit": {
+        "title": "King of the cat tree",
+        "author": "L's pets & stuff",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/36943025@N07/16951470676"
+      }
     },
     {
       "id": "meow-siamese3",
@@ -523,7 +656,14 @@
       },
       "license": "CC0",
       "author": "freemaster2",
-      "source_url": "https://freesound.org/people/freemaster2/sounds/66512/"
+      "source_url": "https://freesound.org/people/freemaster2/sounds/66512/",
+      "image": "images/meow/meow-siamese3.webp",
+      "image_credit": {
+        "title": "Cute Ragdoll cat, pet image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6039456/photo-image-public-domain-cat-cute"
+      }
     }
   ]
 }
