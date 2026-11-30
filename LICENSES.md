@@ -215,3 +215,56 @@ Tile and cover photos, with author, license and source.
 - meow-senior - My Step. Back Off! - Stephen Reed - PDM - https://www.flickr.com/photos/28025634@N00/37074840872
 - meow-siamese2 - King of the cat tree - L's pets & stuff - CC0 - https://www.flickr.com/photos/36943025@N07/16951470676
 - meow-siamese3 - Cute Ragdoll cat, pet image - Openverse - CC0 - https://www.rawpixel.com/image/6039456/photo-image-public-domain-cat-cute
+- kitten (cover) - Small Kitten Portrait - Openverse - CC0 - https://www.rawpixel.com/image/5966265/small-kitten-portrait
+- kitten-cute - Animal Face - Travel Photographer - CC0 - https://stocksnap.io/photo/animal-face-ZUILYYNGW3
+- kitten-young - Young kitten - tomkozak61 - PDM - https://www.flickr.com/photos/203970671@N02/54994662921
+- kitten-tiny - A mother cat of Meitei domestic cat breed (Meitei house cat variety) suckling her only little newborn baby kitten 01 - Haoreima - CC0 - https://commons.wikimedia.org/wiki/File:A_mother_cat_of_Meitei_domestic_cat_breed_(Meitei_house_cat_variety)_suckling_her_only_little_newborn_baby_kitten_01.jpg
+- kitten-little - Free little kitten taking walk - Openverse - CC0 - https://www.rawpixel.com/image/5907761/photo-image-background-public-domain-cat
+- kitten-small - Young orange tabby kitten sitting on a street with blurred urban traffic in the background. - joachim353 - PDM - https://www.flickr.com/photos/200871156@N06/55501216599
+- kitten-needy - a small kitten sitting on top of a wooden table - After Exposure Studio - Unsplash - https://unsplash.com/photos/a-small-kitten-sitting-on-top-of-a-wooden-table-8iIHNj8ER2w
+- kitten-two-months - a small kitten playing with a toy on a bed - Lars Van Poucke - Unsplash - https://unsplash.com/photos/a-small-kitten-playing-with-a-toy-on-a-bed-DXcB_WUBfYY
+- kitten-three-weeks - 'Doll Faced pure white persian kitten(24 days old) - Rudolph.A.furtado - PDM - https://commons.wikimedia.org/wiki/File:%27Doll_Faced_pure_white_persian_kitten(24_days_old).JPG
+- kitten-calling - Kitten (06) by Ron - Ron whisky - PDM - https://commons.wikimedia.org/wiki/File:Kitten_(06)_by_Ron.jpg
+- kitten-lost - Kitten alone - SRJ FRAMES - CC0 - https://www.flickr.com/photos/193822444@N08/51396928040
+- kitten-where - A small black kitten peeks from behind a pot - KAXAL - Unsplash - https://unsplash.com/photos/a-small-black-kitten-peeks-from-behind-a-pot-Q1KCMeY6gVY
+- kitten-attention - Kitten-stare - Mrmiscellanious - PDM - https://commons.wikimedia.org/wiki/File:Kitten-stare.jpg
+- kitten-snowball - white kitten - hang niu - Unsplash - https://unsplash.com/photos/white-kitten-Tn8DLxwuDMA
+- kitten-evil - A fluffy black kitten sits on a beige blanket - Khadiijo Hassan - Unsplash - https://unsplash.com/photos/a-fluffy-black-kitten-sits-on-a-beige-blanket-J2k8IFPq3Ks
+- purr (cover) - Fes, Morocco (Unsplash x mBlcRWfhA) - Azer Koçulu azer - CC0 - https://commons.wikimedia.org/wiki/File:Fes,_Morocco_(Unsplash_x_mBlcRWfhA).jpg
+- purr-calm - A Kitten Relaxing While Being Petted - Xoqoni Said - CC0 - https://commons.wikimedia.org/wiki/File:A_Kitten_Relaxing_While_Being_Petted.jpg
+- purr-warm - House Cat - Ian Livesey - CC0 - https://stocksnap.io/photo/house-cat-MIZQ6V1ZJU
+- purr-sleepy-loop - A black and white photo of a sleeping cat - Lukáš Parničan - Unsplash - https://unsplash.com/photos/a-black-and-white-photo-of-a-sleeping-cat-4BDp3ri0cr8
+- purr-throat - brown and white tabby cat - Jack Brind - Unsplash - https://unsplash.com/photos/brown-and-white-tabby-cat-EOIL6hBE8tg
+- purr-forest - Cat in Grass - Zengyk - CC0 - https://www.flickr.com/photos/194117358@N08/51536449469
+- purr-kitten - brown tabby cat in close up photography - little plant - Unsplash - https://unsplash.com/photos/brown-tabby-cat-in-close-up-photography-j9laGeFxPwo
+- purr-sleeping - Cat Kitten - Ghost Presenter - CC0 - https://stocksnap.io/photo/cat-kitten-BY1YIGNS0Y
+- purr-long - shallow focus photography of brown tabby kitten on couch - Sabri Tuzcu - Unsplash - https://unsplash.com/photos/shallow-focus-photography-of-brown-tabby-kitten-on-couch-KHBvwAnWFmc
+- purr-loud - 20260803 181546 Katze in Kroatien - ElisabethRied - CC0 - https://commons.wikimedia.org/wiki/File:20260803_181546_Katze_in_Kroatien.jpg
+- purr-active-loop - Young tabby cat showing claws - AnnSophieQ - CC0 - https://www.flickr.com/photos/141281588@N05/54362347159
+- purr-rain - Patterned Tabby Cat Standing - Panini! - CC0 - https://commons.wikimedia.org/wiki/File:Patterned_Tabby_Cat_Standing.jpg
+- happy (cover) - white and brown long fur cat - Alvan Nee - Unsplash - https://unsplash.com/photos/white-and-brown-long-fur-cat-ZCHj_2lJP00
+- happy-whirr - selective focus photography of orange and white cat on brown table - Amber Kipp - Unsplash - https://unsplash.com/photos/selective-focus-photography-of-orange-and-white-cat-on-brown-table-75715CVEJhI
+- happy-pearl - A tabby cat rests in dappled sunlight near flowers - Katarína Domagalská - Unsplash - https://unsplash.com/photos/a-tabby-cat-rests-in-dappled-sunlight-near-flowers-7K677CI1EHk
+- happy-twit-hello - An orange tabby cat jumps over a stone wall - osamu nakazawa - Unsplash - https://unsplash.com/photos/an-orange-tabby-cat-jumps-over-a-stone-wall-PlLkL9iTQyg
+- happy-twit-happy - Curiosity on Velvet Paws – A cat cautiously peeks through a door gap, curiously observing its surroundings. Close-up foc - joachim353 - PDM - https://www.flickr.com/photos/200871156@N06/55501226169
+- happy-mew-purr - 2025/365/23 Cat We Play? - cogdogblog - CC0 - https://www.flickr.com/photos/37996646802@N01/54284402384
+- happy-soft-mew - gray cat leaning on scratch post and looking on hanged fur fish - Willian Justen de Vasconcellos - Unsplash - https://unsplash.com/photos/gray-cat-leaning-on-scratch-post-and-looking-on-hanged-fur-fish-1hBWrLIDSCc
+- happy-purr-meow - orange cat stretching on white surface - Timo Volz - Unsplash - https://unsplash.com/photos/orange-cat-stretching-on-white-surface-ZlFKIG6dApg
+- happy-twit-purr - Tuxedo Cat Standing on a Wooden Dining Table - Wiki.cullin - CC0 - https://commons.wikimedia.org/wiki/File:Tuxedo_Cat_Standing_on_a_Wooden_Dining_Table.jpg
+- happy-twitter - a gray and white cat standing on its hind legs - nader saremi - Unsplash - https://unsplash.com/photos/a-gray-and-white-cat-standing-on-its-hind-legs-2XokO_Xs0Gw
+- happy-twit-quick - Intense gaze of curious cat - Openverse - CC0 - https://www.rawpixel.com/image/6080099/cleo
+- happy-mew-purr-two - Cat Kitten - Maria Shanina - CC0 - https://stocksnap.io/photo/cat-kitten-2WP1D0T0L4
+- happy-purr-then - Cat paw its closed eyes - Openverse - CC0 - https://www.rawpixel.com/image/9405810/photo-image-cat-art-vintage-illustration
+- angry (cover) - Missouri Pets - Hissing Cat - MissouriStateArchives - PDM - https://www.flickr.com/photos/62812729@N06/53148861768
+- angry-hiss-angry - Angry cat by Juliet van Ree - Jvanree - CC0 - https://commons.wikimedia.org/wiki/File:Angry_cat_by_Juliet_van_Ree.jpg
+- angry-hiss-sharp - Angry silly kitty - 0959kedi - CC0 - https://www.flickr.com/photos/200064604@N08/54944015672
+- angry-hiss-short - white and brown cat with mouth open - Marlon Soares - Unsplash - https://unsplash.com/photos/white-and-brown-cat-with-mouth-open-NDe1cA_jb_4
+- angry-hiss-long - A cat with its mouth open and it's mouth wide open - Sergio Kian - Unsplash - https://unsplash.com/photos/a-cat-with-its-mouth-open-and-its-mouth-wide-open--GFhqOLbMHk
+- angry-growl-low - long-fur white and black cat - Steffi Pereira - Unsplash - https://unsplash.com/photos/long-fur-white-and-black-cat-HlI03bNHhBI
+- angry-hiss-male - grey tabby cat - Vadim Sadovski - Unsplash - https://unsplash.com/photos/grey-tabby-cat-Ri8c2qFg32A
+- angry-snowball-hiss - Mickey angry - PEASHOOTERCAT - CC0 - https://commons.wikimedia.org/wiki/File:Mickey_angry.jpg
+- angry-growl-hiss - Two cats wrestling on a tiled floor - Andy Luo - Unsplash - https://unsplash.com/photos/two-cats-wrestling-on-a-tiled-floor-vqXRT7Lt6J0
+- angry-furious - grey and white cat with mouth open - Girl with red hat - Unsplash - https://unsplash.com/photos/grey-and-white-cat-with-mouth-open-x170FVylLLg
+- angry-meows - silver tabby kitten on floor - Loan - Unsplash - https://unsplash.com/photos/silver-tabby-kitten-on-floor-7AIDE8PrvA0
+- angry-witch-angry - a cat with its mouth open and it's mouth wide open - Cameron Raynes - Unsplash - https://unsplash.com/photos/a-cat-with-its-mouth-open-and-its-mouth-wide-open-UWp7MTimPbs
+- angry-snowball-angry - A fluffy calico cat meowing with an open mouth - C - Unsplash - https://unsplash.com/photos/a-fluffy-calico-cat-meowing-with-an-open-mouth-zzn2Xht-tdM

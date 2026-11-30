@@ -17,6 +17,13 @@
     "pt-BR": "Ronronar",
     "ru-RU": "Мурлыканье"
   },
+  "image": "images/covers/purr.webp",
+  "image_credit": {
+    "title": "Fes, Morocco (Unsplash x mBlcRWfhA)",
+    "author": "Azer Koçulu azer",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fes,_Morocco_(Unsplash_x_mBlcRWfhA).jpg"
+  },
   "sounds": [
     {
       "id": "purr-calm",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/cat-purring-3-s1010.html"
+      "source_url": "https://bigsoundbank.com/cat-purring-3-s1010.html",
+      "image": "images/purr/purr-calm.webp",
+      "image_credit": {
+        "title": "A Kitten Relaxing While Being Petted",
+        "author": "Xoqoni Said",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Kitten_Relaxing_While_Being_Petted.jpg"
+      }
     },
     {
       "id": "purr-warm",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat_Cat%20Purring%2C%20Looped_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat_Cat%20Purring%2C%20Looped_Nicholas%20Judy_TDC.mp3",
+      "image": "images/purr/purr-warm.webp",
+      "image_credit": {
+        "title": "House Cat",
+        "author": "Ian Livesey",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/house-cat-MIZQ6V1ZJU"
+      }
     },
     {
       "id": "purr-sleepy-loop",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "Kerzoven",
-      "source_url": "https://opengameart.org/sites/default/files/cat_purrsleepy_loop.wav"
+      "source_url": "https://opengameart.org/sites/default/files/cat_purrsleepy_loop.wav",
+      "image": "images/purr/purr-sleepy-loop.webp",
+      "image_credit": {
+        "title": "A black and white photo of a sleeping cat",
+        "author": "Lukáš Parničan",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-black-and-white-photo-of-a-sleeping-cat-4BDp3ri0cr8"
+      }
     },
     {
       "id": "purr-throat",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "nicola_ariutti",
-      "source_url": "https://freesound.org/people/nicola_ariutti/sounds/331690/"
+      "source_url": "https://freesound.org/people/nicola_ariutti/sounds/331690/",
+      "image": "images/purr/purr-throat.webp",
+      "image_credit": {
+        "title": "brown and white tabby cat",
+        "author": "Jack Brind",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-and-white-tabby-cat-EOIL6hBE8tg"
+      }
     },
     {
       "id": "purr-forest",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "TSP-Talk",
-      "source_url": "https://freesound.org/people/TSP-Talk/sounds/846064/"
+      "source_url": "https://freesound.org/people/TSP-Talk/sounds/846064/",
+      "image": "images/purr/purr-forest.webp",
+      "image_credit": {
+        "title": "Cat in Grass",
+        "author": "Zengyk",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/194117358@N08/51536449469"
+      }
     },
     {
       "id": "purr-kitten",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "thegreatbelow",
-      "source_url": "https://freesound.org/people/thegreatbelow/sounds/584319/"
+      "source_url": "https://freesound.org/people/thegreatbelow/sounds/584319/",
+      "image": "images/purr/purr-kitten.webp",
+      "image_credit": {
+        "title": "brown tabby cat in close up photography",
+        "author": "little plant",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-tabby-cat-in-close-up-photography-j9laGeFxPwo"
+      }
     },
     {
       "id": "purr-sleeping",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "skoul",
-      "source_url": "https://freesound.org/people/skoul/sounds/546842/"
+      "source_url": "https://freesound.org/people/skoul/sounds/546842/",
+      "image": "images/purr/purr-sleeping.webp",
+      "image_credit": {
+        "title": "Cat Kitten",
+        "author": "Ghost Presenter",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/cat-kitten-BY1YIGNS0Y"
+      }
     },
     {
       "id": "purr-long",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/cat-purring-2-s0981.html"
+      "source_url": "https://bigsoundbank.com/cat-purring-2-s0981.html",
+      "image": "images/purr/purr-long.webp",
+      "image_credit": {
+        "title": "shallow focus photography of brown tabby kitten on couch",
+        "author": "Sabri Tuzcu",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/shallow-focus-photography-of-brown-tabby-kitten-on-couch-KHBvwAnWFmc"
+      }
     },
     {
       "id": "purr-loud",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/cat-purr-s0436.html"
+      "source_url": "https://bigsoundbank.com/cat-purr-s0436.html",
+      "image": "images/purr/purr-loud.webp",
+      "image_credit": {
+        "title": "20260803 181546 Katze in Kroatien",
+        "author": "ElisabethRied",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20260803_181546_Katze_in_Kroatien.jpg"
+      }
     },
     {
       "id": "purr-active-loop",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "Kerzoven",
-      "source_url": "https://opengameart.org/sites/default/files/cat_purractive_loop.wav"
+      "source_url": "https://opengameart.org/sites/default/files/cat_purractive_loop.wav",
+      "image": "images/purr/purr-active-loop.webp",
+      "image_credit": {
+        "title": "Young tabby cat showing claws",
+        "author": "AnnSophieQ",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/141281588@N05/54362347159"
+      }
     },
     {
       "id": "purr-rain",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "TSP-Talk",
-      "source_url": "https://freesound.org/people/TSP-Talk/sounds/801280/"
+      "source_url": "https://freesound.org/people/TSP-Talk/sounds/801280/",
+      "image": "images/purr/purr-rain.webp",
+      "image_credit": {
+        "title": "Patterned Tabby Cat Standing",
+        "author": "Panini!",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Patterned_Tabby_Cat_Standing.jpg"
+      }
     }
   ]
 }

@@ -17,6 +17,13 @@
     "pt-BR": "Gatinho",
     "ru-RU": "Котёнок"
   },
+  "image": "images/covers/kitten.webp",
+  "image_credit": {
+    "title": "Small Kitten Portrait",
+    "author": "Openverse",
+    "license": "CC0",
+    "source_url": "https://www.rawpixel.com/image/5966265/small-kitten-portrait"
+  },
   "sounds": [
     {
       "id": "kitten-cute",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "Breviceps",
-      "source_url": "https://freesound.org/people/Breviceps/sounds/448084/"
+      "source_url": "https://freesound.org/people/Breviceps/sounds/448084/",
+      "image": "images/kitten/kitten-cute.webp",
+      "image_credit": {
+        "title": "Animal Face",
+        "author": "Travel Photographer",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/animal-face-ZUILYYNGW3"
+      }
     },
     {
       "id": "kitten-young",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "XxTamisxx",
-      "source_url": "https://freesound.org/people/XxTamisxx/sounds/735643/"
+      "source_url": "https://freesound.org/people/XxTamisxx/sounds/735643/",
+      "image": "images/kitten/kitten-young.webp",
+      "image_credit": {
+        "title": "Young kitten",
+        "author": "tomkozak61",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/203970671@N02/54994662921"
+      }
     },
     {
       "id": "kitten-tiny",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "barkenov",
-      "source_url": "https://freesound.org/people/barkenov/sounds/440697/"
+      "source_url": "https://freesound.org/people/barkenov/sounds/440697/",
+      "image": "images/kitten/kitten-tiny.webp",
+      "image_credit": {
+        "title": "A mother cat of Meitei domestic cat breed (Meitei house cat variety) suckling her only little newborn baby kitten 01",
+        "author": "Haoreima",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_mother_cat_of_Meitei_domestic_cat_breed_(Meitei_house_cat_variety)_suckling_her_only_little_newborn_baby_kitten_01.jpg"
+      }
     },
     {
       "id": "kitten-little",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "lolamadeus",
-      "source_url": "https://freesound.org/people/lolamadeus/sounds/196251/"
+      "source_url": "https://freesound.org/people/lolamadeus/sounds/196251/",
+      "image": "images/kitten/kitten-little.webp",
+      "image_credit": {
+        "title": "Free little kitten taking walk",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5907761/photo-image-background-public-domain-cat"
+      }
     },
     {
       "id": "kitten-small",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "nathan-osman",
-      "source_url": "https://freesound.org/people/nathan-osman/sounds/686775/"
+      "source_url": "https://freesound.org/people/nathan-osman/sounds/686775/",
+      "image": "images/kitten/kitten-small.webp",
+      "image_credit": {
+        "title": "Young orange tabby kitten sitting on a street with blurred urban traffic in the background.",
+        "author": "joachim353",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/200871156@N06/55501216599"
+      }
     },
     {
       "id": "kitten-needy",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "Countrygirls13",
-      "source_url": "https://freesound.org/people/Countrygirls13/sounds/725043/"
+      "source_url": "https://freesound.org/people/Countrygirls13/sounds/725043/",
+      "image": "images/kitten/kitten-needy.webp",
+      "image_credit": {
+        "title": "a small kitten sitting on top of a wooden table",
+        "author": "After Exposure Studio",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-small-kitten-sitting-on-top-of-a-wooden-table-8iIHNj8ER2w"
+      }
     },
     {
       "id": "kitten-two-months",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/mewing-kitten-2-months-s0372.html"
+      "source_url": "https://bigsoundbank.com/mewing-kitten-2-months-s0372.html",
+      "image": "images/kitten/kitten-two-months.webp",
+      "image_credit": {
+        "title": "a small kitten playing with a toy on a bed",
+        "author": "Lars Van Poucke",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-small-kitten-playing-with-a-toy-on-a-bed-DXcB_WUBfYY"
+      }
     },
     {
       "id": "kitten-three-weeks",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "Joseph Sardin",
-      "source_url": "https://bigsoundbank.com/mewing-kitten-3-weeks-s0390.html"
+      "source_url": "https://bigsoundbank.com/mewing-kitten-3-weeks-s0390.html",
+      "image": "images/kitten/kitten-three-weeks.webp",
+      "image_credit": {
+        "title": "'Doll Faced pure white persian kitten(24 days old)",
+        "author": "Rudolph.A.furtado",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%27Doll_Faced_pure_white_persian_kitten(24_days_old).JPG"
+      }
     },
     {
       "id": "kitten-calling",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "luisdigital",
-      "source_url": "https://freesound.org/people/luisdigital/sounds/691892/"
+      "source_url": "https://freesound.org/people/luisdigital/sounds/691892/",
+      "image": "images/kitten/kitten-calling.webp",
+      "image_credit": {
+        "title": "Kitten (06) by Ron",
+        "author": "Ron whisky",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kitten_(06)_by_Ron.jpg"
+      }
     },
     {
       "id": "kitten-lost",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "luisdigital",
-      "source_url": "https://freesound.org/people/luisdigital/sounds/691891/"
+      "source_url": "https://freesound.org/people/luisdigital/sounds/691891/",
+      "image": "images/kitten/kitten-lost.webp",
+      "image_credit": {
+        "title": "Kitten alone",
+        "author": "SRJ FRAMES",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/193822444@N08/51396928040"
+      }
     },
     {
       "id": "kitten-where",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "luisdigital",
-      "source_url": "https://freesound.org/people/luisdigital/sounds/691890/"
+      "source_url": "https://freesound.org/people/luisdigital/sounds/691890/",
+      "image": "images/kitten/kitten-where.webp",
+      "image_credit": {
+        "title": "A small black kitten peeks from behind a pot",
+        "author": "KAXAL",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-small-black-kitten-peeks-from-behind-a-pot-Q1KCMeY6gVY"
+      }
     },
     {
       "id": "kitten-attention",
@@ -316,7 +400,14 @@
       },
       "license": "CC0",
       "author": "Luke100000",
-      "source_url": "https://freesound.org/people/Luke100000/sounds/476918/"
+      "source_url": "https://freesound.org/people/Luke100000/sounds/476918/",
+      "image": "images/kitten/kitten-attention.webp",
+      "image_credit": {
+        "title": "Kitten-stare",
+        "author": "Mrmiscellanious",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kitten-stare.jpg"
+      }
     },
     {
       "id": "kitten-snowball",
@@ -341,7 +432,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Kitten%2C%20Meow_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Kitten%2C%20Meow_Nicholas%20Judy_TDC.mp3",
+      "image": "images/kitten/kitten-snowball.webp",
+      "image_credit": {
+        "title": "white kitten",
+        "author": "hang niu",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/white-kitten-Tn8DLxwuDMA"
+      }
     },
     {
       "id": "kitten-evil",
@@ -366,7 +464,14 @@
       },
       "license": "CC0",
       "author": "kyles",
-      "source_url": "https://freesound.org/people/kyles/sounds/51809/"
+      "source_url": "https://freesound.org/people/kyles/sounds/51809/",
+      "image": "images/kitten/kitten-evil.webp",
+      "image_credit": {
+        "title": "A fluffy black kitten sits on a beige blanket",
+        "author": "Khadiijo Hassan",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-fluffy-black-kitten-sits-on-a-beige-blanket-J2k8IFPq3Ks"
+      }
     }
   ]
 }

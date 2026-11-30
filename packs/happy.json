@@ -17,6 +17,13 @@
     "pt-BR": "Feliz e fofo",
     "ru-RU": "Радость и милота"
   },
+  "image": "images/covers/happy.webp",
+  "image_credit": {
+    "title": "white and brown long fur cat",
+    "author": "Alvan Nee",
+    "license": "Unsplash",
+    "source_url": "https://unsplash.com/photos/white-and-brown-long-fur-cat-ZCHj_2lJP00"
+  },
   "sounds": [
     {
       "id": "happy-whirr",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "steffcaffrey",
-      "source_url": "https://freesound.org/people/steffcaffrey/sounds/415107/"
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/415107/",
+      "image": "images/happy/happy-whirr.webp",
+      "image_credit": {
+        "title": "selective focus photography of orange and white cat on brown table",
+        "author": "Amber Kipp",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/selective-focus-photography-of-orange-and-white-cat-on-brown-table-75715CVEJhI"
+      }
     },
     {
       "id": "happy-pearl",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "Sadiquecat",
-      "source_url": "https://freesound.org/people/Sadiquecat/sounds/844502/"
+      "source_url": "https://freesound.org/people/Sadiquecat/sounds/844502/",
+      "image": "images/happy/happy-pearl.webp",
+      "image_credit": {
+        "title": "A tabby cat rests in dappled sunlight near flowers",
+        "author": "Katarína Domagalská",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-tabby-cat-rests-in-dappled-sunlight-near-flowers-7K677CI1EHk"
+      }
     },
     {
       "id": "happy-twit-hello",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "steffcaffrey",
-      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262311/"
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262311/",
+      "image": "images/happy/happy-twit-hello.webp",
+      "image_credit": {
+        "title": "An orange tabby cat jumps over a stone wall",
+        "author": "osamu nakazawa",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/an-orange-tabby-cat-jumps-over-a-stone-wall-PlLkL9iTQyg"
+      }
     },
     {
       "id": "happy-twit-happy",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "steffcaffrey",
-      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262310/"
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262310/",
+      "image": "images/happy/happy-twit-happy.webp",
+      "image_credit": {
+        "title": "Curiosity on Velvet Paws – A cat cautiously peeks through a door gap, curiously observing its surroundings. Close-up foc",
+        "author": "joachim353",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/200871156@N06/55501226169"
+      }
     },
     {
       "id": "happy-mew-purr",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "Kerzoven",
-      "source_url": "https://opengameart.org/sites/default/files/cat_mewpurr.wav"
+      "source_url": "https://opengameart.org/sites/default/files/cat_mewpurr.wav",
+      "image": "images/happy/happy-mew-purr.webp",
+      "image_credit": {
+        "title": "2025/365/23 Cat We Play?",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/54284402384"
+      }
     },
     {
       "id": "happy-soft-mew",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "Kerzoven",
-      "source_url": "https://opengameart.org/sites/default/files/cat_softmew.wav"
+      "source_url": "https://opengameart.org/sites/default/files/cat_softmew.wav",
+      "image": "images/happy/happy-soft-mew.webp",
+      "image_credit": {
+        "title": "gray cat leaning on scratch post and looking on hanged fur fish",
+        "author": "Willian Justen de Vasconcellos",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/gray-cat-leaning-on-scratch-post-and-looking-on-hanged-fur-fish-1hBWrLIDSCc"
+      }
     },
     {
       "id": "happy-purr-meow",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "sokworks",
-      "source_url": "https://freesound.org/people/sokworks/sounds/866534/"
+      "source_url": "https://freesound.org/people/sokworks/sounds/866534/",
+      "image": "images/happy/happy-purr-meow.webp",
+      "image_credit": {
+        "title": "orange cat stretching on white surface",
+        "author": "Timo Volz",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/orange-cat-stretching-on-white-surface-ZlFKIG6dApg"
+      }
     },
     {
       "id": "happy-twit-purr",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "steffcaffrey",
-      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262308/"
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262308/",
+      "image": "images/happy/happy-twit-purr.webp",
+      "image_credit": {
+        "title": "Tuxedo Cat Standing on a Wooden Dining Table",
+        "author": "Wiki.cullin",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tuxedo_Cat_Standing_on_a_Wooden_Dining_Table.jpg"
+      }
     },
     {
       "id": "happy-twitter",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "steffcaffrey",
-      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262307/"
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262307/",
+      "image": "images/happy/happy-twitter.webp",
+      "image_credit": {
+        "title": "a gray and white cat standing on its hind legs",
+        "author": "nader saremi",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-gray-and-white-cat-standing-on-its-hind-legs-2XokO_Xs0Gw"
+      }
     },
     {
       "id": "happy-twit-quick",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "steffcaffrey",
-      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262309/"
+      "source_url": "https://freesound.org/people/steffcaffrey/sounds/262309/",
+      "image": "images/happy/happy-twit-quick.webp",
+      "image_credit": {
+        "title": "Intense gaze of curious cat",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6080099/cleo"
+      }
     },
     {
       "id": "happy-mew-purr-two",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "Kerzoven",
-      "source_url": "https://opengameart.org/sites/default/files/cat_mewpurr2.wav"
+      "source_url": "https://opengameart.org/sites/default/files/cat_mewpurr2.wav",
+      "image": "images/happy/happy-mew-purr-two.webp",
+      "image_credit": {
+        "title": "Cat Kitten",
+        "author": "Maria Shanina",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/cat-kitten-2WP1D0T0L4"
+      }
     },
     {
       "id": "happy-purr-then",
@@ -316,7 +400,14 @@
       },
       "license": "CC0",
       "author": "patchytherat",
-      "source_url": "https://freesound.org/people/patchytherat/sounds/532220/"
+      "source_url": "https://freesound.org/people/patchytherat/sounds/532220/",
+      "image": "images/happy/happy-purr-then.webp",
+      "image_credit": {
+        "title": "Cat paw its closed eyes",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/9405810/photo-image-cat-art-vintage-illustration"
+      }
     }
   ]
 }

@@ -17,6 +17,13 @@
     "pt-BR": "Bravo e chiado",
     "ru-RU": "Злость и шипение"
   },
+  "image": "images/covers/angry.webp",
+  "image_credit": {
+    "title": "Missouri Pets - Hissing Cat",
+    "author": "MissouriStateArchives",
+    "license": "PDM",
+    "source_url": "https://www.flickr.com/photos/62812729@N06/53148861768"
+  },
   "sounds": [
     {
       "id": "angry-hiss-angry",
@@ -41,7 +48,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146961/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146961/",
+      "image": "images/angry/angry-hiss-angry.webp",
+      "image_credit": {
+        "title": "Angry cat by Juliet van Ree",
+        "author": "Jvanree",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Angry_cat_by_Juliet_van_Ree.jpg"
+      }
     },
     {
       "id": "angry-hiss-sharp",
@@ -66,7 +80,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146962/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146962/",
+      "image": "images/angry/angry-hiss-sharp.webp",
+      "image_credit": {
+        "title": "Angry silly kitty",
+        "author": "0959kedi",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/200064604@N08/54944015672"
+      }
     },
     {
       "id": "angry-hiss-short",
@@ -91,7 +112,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146963/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146963/",
+      "image": "images/angry/angry-hiss-short.webp",
+      "image_credit": {
+        "title": "white and brown cat with mouth open",
+        "author": "Marlon Soares",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/white-and-brown-cat-with-mouth-open-NDe1cA_jb_4"
+      }
     },
     {
       "id": "angry-hiss-long",
@@ -116,7 +144,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146960/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146960/",
+      "image": "images/angry/angry-hiss-long.webp",
+      "image_credit": {
+        "title": "A cat with its mouth open and it's mouth wide open",
+        "author": "Sergio Kian",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-with-its-mouth-open-and-its-mouth-wide-open--GFhqOLbMHk"
+      }
     },
     {
       "id": "angry-growl-low",
@@ -141,7 +176,14 @@
       },
       "license": "CC0",
       "author": "Zabuhailo",
-      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146968/"
+      "source_url": "https://freesound.org/people/Zabuhailo/sounds/146968/",
+      "image": "images/angry/angry-growl-low.webp",
+      "image_credit": {
+        "title": "long-fur white and black cat",
+        "author": "Steffi Pereira",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/long-fur-white-and-black-cat-HlI03bNHhBI"
+      }
     },
     {
       "id": "angry-hiss-male",
@@ -166,7 +208,14 @@
       },
       "license": "CC0",
       "author": "aunrea",
-      "source_url": "https://freesound.org/people/aunrea/sounds/485952/"
+      "source_url": "https://freesound.org/people/aunrea/sounds/485952/",
+      "image": "images/angry/angry-hiss-male.webp",
+      "image_credit": {
+        "title": "grey tabby cat",
+        "author": "Vadim Sadovski",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/grey-tabby-cat-Ri8c2qFg32A"
+      }
     },
     {
       "id": "angry-snowball-hiss",
@@ -191,7 +240,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Hiss_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Hiss_Nicholas%20Judy_TDC.mp3",
+      "image": "images/angry/angry-snowball-hiss.webp",
+      "image_credit": {
+        "title": "Mickey angry",
+        "author": "PEASHOOTERCAT",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mickey_angry.jpg"
+      }
     },
     {
       "id": "angry-growl-hiss",
@@ -216,7 +272,14 @@
       },
       "license": "CC0",
       "author": "dinoroki",
-      "source_url": "https://freesound.org/people/dinoroki/sounds/679954/"
+      "source_url": "https://freesound.org/people/dinoroki/sounds/679954/",
+      "image": "images/angry/angry-growl-hiss.webp",
+      "image_credit": {
+        "title": "Two cats wrestling on a tiled floor",
+        "author": "Andy Luo",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/two-cats-wrestling-on-a-tiled-floor-vqXRT7Lt6J0"
+      }
     },
     {
       "id": "angry-furious",
@@ -241,7 +304,14 @@
       },
       "license": "CC0",
       "author": "Islabonita",
-      "source_url": "https://freesound.org/people/Islabonita/sounds/471059/"
+      "source_url": "https://freesound.org/people/Islabonita/sounds/471059/",
+      "image": "images/angry/angry-furious.webp",
+      "image_credit": {
+        "title": "grey and white cat with mouth open",
+        "author": "Girl with red hat",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/grey-and-white-cat-with-mouth-open-x170FVylLLg"
+      }
     },
     {
       "id": "angry-meows",
@@ -266,7 +336,14 @@
       },
       "license": "CC0",
       "author": "Kinoton",
-      "source_url": "https://freesound.org/people/Kinoton/sounds/656619/"
+      "source_url": "https://freesound.org/people/Kinoton/sounds/656619/",
+      "image": "images/angry/angry-meows.webp",
+      "image_credit": {
+        "title": "silver tabby kitten on floor",
+        "author": "Loan",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/silver-tabby-kitten-on-floor-7AIDE8PrvA0"
+      }
     },
     {
       "id": "angry-witch-angry",
@@ -291,7 +368,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-CU_Witch%27s%2C%20Angry_The%20Designer%27s%20Choice_GNRL1.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-CU_Witch%27s%2C%20Angry_The%20Designer%27s%20Choice_GNRL1.mp3",
+      "image": "images/angry/angry-witch-angry.webp",
+      "image_credit": {
+        "title": "a cat with its mouth open and it's mouth wide open",
+        "author": "Cameron Raynes",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-cat-with-its-mouth-open-and-its-mouth-wide-open-UWp7MTimPbs"
+      }
     },
     {
       "id": "angry-snowball-angry",
@@ -316,7 +400,14 @@
       },
       "license": "CC0",
       "author": "Nicholas A. Judy",
-      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Cat%2C%20Witch%27s%2C%20Angry%2C%20Horror_Nicholas%20Judy_TDC.mp3"
+      "source_url": "https://archive.org/download/Designers-Choice-Collection-Animals/ANIMALS/CAT%20DOMESTIC/ANMLCat-Blue%20Snowball%20Microphone%2C%20CU_Cat%2C%20Witch%27s%2C%20Angry%2C%20Horror_Nicholas%20Judy_TDC.mp3",
+      "image": "images/angry/angry-snowball-angry.webp",
+      "image_credit": {
+        "title": "A fluffy calico cat meowing with an open mouth",
+        "author": "C",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-fluffy-calico-cat-meowing-with-an-open-mouth-zzn2Xht-tdM"
+      }
     }
   ]
 }

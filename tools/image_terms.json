@@ -189,51 +189,59 @@
     ],
     "cover_terms": [
       "kitten portrait",
-      "cute kitten"
+      "kitten looking at camera",
+      "cute kitten close up"
     ],
     "sounds": {
       "kitten-cute": [
-        "cute kitten"
+        "cute kitten face",
+        "fluffy kitten"
       ],
       "kitten-young": [
-        "young kitten"
+        "young kitten",
+        "ginger kitten"
       ],
       "kitten-tiny": [
         "newborn kitten",
         "tiny kitten"
       ],
       "kitten-little": [
-        "little kitten"
+        "little kitten",
+        "kitten grey"
       ],
       "kitten-small": [
-        "small kitten sitting"
+        "small kitten sitting",
+        "tabby kitten"
       ],
       "kitten-needy": [
         "kitten looking up",
-        "kitten begging"
+        "kitten paws up"
       ],
       "kitten-two-months": [
-        "kitten playing"
+        "kitten playing grass",
+        "kitten photo playing"
       ],
       "kitten-three-weeks": [
-        "three week old kitten",
-        "baby kitten blue eyes"
+        "baby kitten blue eyes",
+        "three week old kitten"
       ],
       "kitten-calling": [
-        "kitten crying",
-        "kitten mouth open"
+        "kitten meowing",
+        "kitten mouth open",
+        "kitten crying"
       ],
       "kitten-lost": [
         "lost kitten",
-        "kitten alone"
+        "kitten alone",
+        "sad kitten"
       ],
       "kitten-where": [
-        "kitten looking around",
-        "kitten searching"
+        "kitten curious",
+        "kitten peeking"
       ],
       "kitten-attention": [
         "kitten staring",
-        "kitten close up"
+        "kitten sitting looking"
       ],
       "kitten-snowball": [
         "white kitten",
@@ -241,15 +249,16 @@
       ],
       "kitten-evil": [
         "black kitten",
-        "kitten pouncing"
+        "kitten pouncing",
+        "kitten ears back"
       ]
     }
   },
   "purr": {
     "terms": [
       "cat purring",
-      "cat sleeping",
-      "cat relaxing"
+      "cat being petted",
+      "cat eyes closed"
     ],
     "expect": [
       "cat",
@@ -257,44 +266,49 @@
       "adult_cat"
     ],
     "cover_terms": [
+      "cat eyes closed content",
       "cat purring",
-      "cat sleeping curled up"
+      "cat being petted"
     ],
     "sounds": {
       "purr-calm": [
-        "calm cat"
+        "calm cat eyes closed",
+        "relaxed cat"
       ],
       "purr-warm": [
-        "cat by fireplace",
-        "cat in sunlight"
+        "cat in sunlight",
+        "cat sunbathing"
       ],
       "purr-sleepy-loop": [
-        "cat sleeping"
+        "cat sleeping peacefully",
+        "cat curled up sleeping"
       ],
       "purr-throat": [
-        "cat eyes closed",
-        "cat chin up"
+        "cat chin up eyes closed",
+        "cat head tilted back"
       ],
       "purr-forest": [
-        "cat in forest",
-        "cat in grass"
+        "cat in grass",
+        "cat in forest"
       ],
       "purr-kitten": [
-        "kitten purring",
-        "kitten eyes closed"
+        "kitten eyes closed",
+        "kitten sleepy"
       ],
       "purr-sleeping": [
         "sleeping kitten"
       ],
       "purr-long": [
-        "cat lying on blanket"
+        "cat lying on blanket",
+        "cat cuddled"
       ],
       "purr-loud": [
         "cat kneading",
-        "cat happy face"
+        "cat happy eyes closed"
       ],
       "purr-active-loop": [
-        "cat stretching"
+        "cat stretching",
+        "cat rubbing"
       ],
       "purr-rain": [
         "cat looking at rain window",
@@ -304,8 +318,8 @@
   },
   "happy": {
     "terms": [
+      "playful cat",
       "happy cat",
-      "cat smiling",
       "cheerful kitten"
     ],
     "expect": [
@@ -315,9 +329,59 @@
     ],
     "cover_terms": [
       "happy cat",
+      "playful cat",
       "cat smiling"
     ],
-    "sounds": {}
+    "sounds": {
+      "happy-whirr": [
+        "playful cat",
+        "cat rolling"
+      ],
+      "happy-pearl": [
+        "happy cat",
+        "cheerful kitten"
+      ],
+      "happy-twit-hello": [
+        "cat jumping",
+        "cat greeting"
+      ],
+      "happy-twit-happy": [
+        "cat paws up",
+        "cat tail up"
+      ],
+      "happy-mew-purr": [
+        "cat rolling",
+        "cat stretching happy"
+      ],
+      "happy-soft-mew": [
+        "cheerful kitten",
+        "curious cat"
+      ],
+      "happy-purr-meow": [
+        "cat greeting",
+        "kitten playing"
+      ],
+      "happy-twit-purr": [
+        "cat tail up",
+        "cat relaxed content"
+      ],
+      "happy-twitter": [
+        "cat stretching happy",
+        "playful cat"
+      ],
+      "happy-twit-quick": [
+        "curious cat",
+        "happy cat"
+      ],
+      "happy-mew-purr-two": [
+        "kitten playing",
+        "cat jumping"
+      ],
+      "happy-purr-then": [
+        "cat relaxed content",
+        "cat paws up"
+      ]
+    }
   },
   "angry": {
     "terms": [
@@ -332,25 +396,57 @@
     ],
     "cover_terms": [
       "cat hissing",
-      "angry cat"
+      "angry cat teeth",
+      "cat ears back"
     ],
     "sounds": {
+      "angry-hiss-angry": [
+        "cat hissing",
+        "angry cat hissing teeth"
+      ],
+      "angry-hiss-sharp": [
+        "cat hiss fangs",
+        "hissing cat ears back"
+      ],
+      "angry-hiss-short": [
+        "cat hissing",
+        "cat snarling"
+      ],
+      "angry-hiss-long": [
+        "cat hissing mouth open",
+        "cat teeth"
+      ],
       "angry-growl-low": [
-        "cat growling"
+        "cat growling",
+        "cat ears flat"
+      ],
+      "angry-hiss-male": [
+        "tomcat hissing",
+        "male cat angry"
+      ],
+      "angry-snowball-hiss": [
+        "white cat hissing",
+        "cat hissing close up"
       ],
       "angry-growl-hiss": [
-        "cat growling hissing"
+        "cat growling hissing",
+        "cat fighting"
       ],
       "angry-furious": [
         "furious cat",
         "angry cat face"
       ],
       "angry-meows": [
-        "angry cat meowing"
+        "angry cat meowing",
+        "cat yowling"
       ],
       "angry-witch-angry": [
         "cat arched back",
-        "defensive cat"
+        "black cat hissing"
+      ],
+      "angry-snowball-angry": [
+        "angry kitten",
+        "kitten hissing"
       ]
     }
   },
