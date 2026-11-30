@@ -17,5 +17,306 @@
     "pt-BR": "Sazonal",
     "ru-RU": "Сезонные"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "seasonal-night-duet",
+      "file": "sounds/seasonal/night-duet.mp3",
+      "duration_ms": 7000,
+      "titles": {
+        "en": "Night Duet",
+        "en-US": "Night Duet",
+        "ar-EG": "ثنائي الليل",
+        "de-DE": "Nachtduett",
+        "es-ES": "Dúo nocturno",
+        "fil-PH": "Duet sa Gabi",
+        "fr-FR": "Duo de nuit",
+        "hi-IN": "रात की जुगलबंदी",
+        "id-ID": "Duet Malam",
+        "pt-BR": "Dueto noturno",
+        "ru-RU": "Ночной дуэт"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "SamuelGremaud",
+      "source_url": "https://freesound.org/people/SamuelGremaud/sounds/429191/"
+    },
+    {
+      "id": "seasonal-rooftop-duet",
+      "file": "sounds/seasonal/rooftop-duet.mp3",
+      "duration_ms": 7864,
+      "titles": {
+        "en": "Rooftop Duet",
+        "en-US": "Rooftop Duet",
+        "ar-EG": "ثنائي السطح",
+        "de-DE": "Dachduett",
+        "es-ES": "Dúo en el tejado",
+        "fil-PH": "Duet sa Bubong",
+        "fr-FR": "Duo sur le toit",
+        "hi-IN": "छत की जुगलबंदी",
+        "id-ID": "Duet Atap",
+        "pt-BR": "Dueto no telhado",
+        "ru-RU": "Дуэт на крыше"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "reishugo",
+      "source_url": "https://freesound.org/people/reishugo/sounds/346907/"
+    },
+    {
+      "id": "seasonal-longing-call",
+      "file": "sounds/seasonal/longing-call.mp3",
+      "duration_ms": 1602,
+      "titles": {
+        "en": "Longing Call",
+        "en-US": "Longing Call",
+        "ar-EG": "نداء الشوق",
+        "de-DE": "Sehnsuchtsruf",
+        "es-ES": "Llamada anhelante",
+        "fil-PH": "Tawag ng Pananabik",
+        "fr-FR": "Appel languissant",
+        "hi-IN": "तड़प भरी पुकार",
+        "id-ID": "Panggilan Rindu",
+        "pt-BR": "Chamado saudoso",
+        "ru-RU": "Тоскливый зов"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "itiman",
+      "source_url": "https://freesound.org/people/itiman/sounds/696289/"
+    },
+    {
+      "id": "seasonal-crying-call",
+      "file": "sounds/seasonal/crying-call.mp3",
+      "duration_ms": 7993,
+      "titles": {
+        "en": "Crying Call",
+        "en-US": "Crying Call",
+        "ar-EG": "نداء باكٍ",
+        "de-DE": "Weinender Ruf",
+        "es-ES": "Llamada llorosa",
+        "fil-PH": "Umiiyak na Tawag",
+        "fr-FR": "Appel plaintif",
+        "hi-IN": "रोती पुकार",
+        "id-ID": "Panggilan Menangis",
+        "pt-BR": "Chamado chorão",
+        "ru-RU": "Плачущий зов"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "mijilpamungkas",
+      "source_url": "https://freesound.org/people/mijilpamungkas/sounds/827534/"
+    },
+    {
+      "id": "seasonal-eerie-call",
+      "file": "sounds/seasonal/eerie-call.mp3",
+      "duration_ms": 6000,
+      "titles": {
+        "en": "Eerie Call",
+        "en-US": "Eerie Call",
+        "ar-EG": "نداء مخيف",
+        "de-DE": "Gruseliger Ruf",
+        "es-ES": "Llamada siniestra",
+        "fil-PH": "Nakakatakot na Tawag",
+        "fr-FR": "Appel sinistre",
+        "hi-IN": "डरावनी पुकार",
+        "id-ID": "Panggilan Seram",
+        "pt-BR": "Chamado sinistro",
+        "ru-RU": "Жуткий зов"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "simo170075",
+      "source_url": "https://freesound.org/people/simo170075/sounds/410744/"
+    },
+    {
+      "id": "seasonal-tweet-call",
+      "file": "sounds/seasonal/tweet-call.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Tweet Call",
+        "en-US": "Tweet Call",
+        "ar-EG": "نداء زقزقة",
+        "de-DE": "Zwitscherruf",
+        "es-ES": "Llamada gorjeante",
+        "fil-PH": "Tawag na Parang Huni",
+        "fr-FR": "Appel gazouillant",
+        "hi-IN": "चहकती पुकार",
+        "id-ID": "Panggilan Berkicau",
+        "pt-BR": "Chamado gorjeado",
+        "ru-RU": "Щебечущий зов"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "missozzy",
+      "source_url": "https://freesound.org/people/missozzy/sounds/172006/"
+    },
+    {
+      "id": "seasonal-desperate-meow",
+      "file": "sounds/seasonal/desperate-meow.mp3",
+      "duration_ms": 1308,
+      "titles": {
+        "en": "Desperate Meow",
+        "en-US": "Desperate Meow",
+        "ar-EG": "مواء يائس",
+        "de-DE": "Verzweifeltes Miauen",
+        "es-ES": "Maullido desesperado",
+        "fil-PH": "Desperadong Ngiyaw",
+        "fr-FR": "Miaou désespéré",
+        "hi-IN": "बेचैन म्याऊं",
+        "id-ID": "Meong Putus Asa",
+        "pt-BR": "Miado desesperado",
+        "ru-RU": "Отчаянное мяу"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "itiman",
+      "source_url": "https://freesound.org/people/itiman/sounds/696287/"
+    },
+    {
+      "id": "seasonal-smooth-call",
+      "file": "sounds/seasonal/smooth-call.mp3",
+      "duration_ms": 1503,
+      "titles": {
+        "en": "Smooth Call",
+        "en-US": "Smooth Call",
+        "ar-EG": "نداء ناعم",
+        "de-DE": "Sanfter Ruf",
+        "es-ES": "Llamada suave",
+        "fil-PH": "Malumanay na Tawag",
+        "fr-FR": "Appel doux",
+        "hi-IN": "मुलायम पुकार",
+        "id-ID": "Panggilan Lembut",
+        "pt-BR": "Chamado suave",
+        "ru-RU": "Мягкий зов"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "itiman",
+      "source_url": "https://freesound.org/people/itiman/sounds/696284/"
+    },
+    {
+      "id": "seasonal-sweet-call",
+      "file": "sounds/seasonal/sweet-call.mp3",
+      "duration_ms": 1124,
+      "titles": {
+        "en": "Sweet Call",
+        "en-US": "Sweet Call",
+        "ar-EG": "نداء حلو",
+        "de-DE": "Süßer Ruf",
+        "es-ES": "Llamada dulce",
+        "fil-PH": "Matamis na Tawag",
+        "fr-FR": "Appel tendre",
+        "hi-IN": "मीठी पुकार",
+        "id-ID": "Panggilan Manis",
+        "pt-BR": "Chamado doce",
+        "ru-RU": "Сладкий зов"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "itiman",
+      "source_url": "https://freesound.org/people/itiman/sounds/696286/"
+    },
+    {
+      "id": "seasonal-soft-whine",
+      "file": "sounds/seasonal/soft-whine.mp3",
+      "duration_ms": 1024,
+      "titles": {
+        "en": "Soft Whine",
+        "en-US": "Soft Whine",
+        "ar-EG": "أنين خافت",
+        "de-DE": "Leises Jammern",
+        "es-ES": "Quejido suave",
+        "fil-PH": "Mahinang Angal",
+        "fr-FR": "Gémissement doux",
+        "hi-IN": "धीमी कराह",
+        "id-ID": "Rengekan Lembut",
+        "pt-BR": "Gemido suave",
+        "ru-RU": "Тихий скулёж"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "itiman",
+      "source_url": "https://freesound.org/people/itiman/sounds/696285/"
+    },
+    {
+      "id": "seasonal-beep-meow",
+      "file": "sounds/seasonal/beep-meow.mp3",
+      "duration_ms": 880,
+      "titles": {
+        "en": "Beep Meow",
+        "en-US": "Beep Meow",
+        "ar-EG": "مواء متقطع",
+        "de-DE": "Piep-Miauen",
+        "es-ES": "Maullido pitido",
+        "fil-PH": "Ngiyaw na Beep",
+        "fr-FR": "Miaou bip",
+        "hi-IN": "बीप म्याऊं",
+        "id-ID": "Meong Bip",
+        "pt-BR": "Miado bipado",
+        "ru-RU": "Мяу-писк"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "itiman",
+      "source_url": "https://freesound.org/people/itiman/sounds/696288/"
+    },
+    {
+      "id": "seasonal-courtship-spat",
+      "file": "sounds/seasonal/courtship-spat.mp3",
+      "duration_ms": 7000,
+      "titles": {
+        "en": "Courtship Spat",
+        "en-US": "Courtship Spat",
+        "ar-EG": "شجار الغزل",
+        "de-DE": "Balzstreit",
+        "es-ES": "Riña de cortejo",
+        "fil-PH": "Away sa Ligawan",
+        "fr-FR": "Dispute de séduction",
+        "hi-IN": "प्रणय की झड़प",
+        "id-ID": "Cekcok Pacaran",
+        "pt-BR": "Briga de namoro",
+        "ru-RU": "Брачная ссора"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "drummy",
+      "source_url": "https://freesound.org/people/drummy/sounds/518171/"
+    }
+  ]
 }

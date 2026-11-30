@@ -17,5 +17,456 @@
     "pt-BR": "Grandes felinos",
     "ru-RU": "Большие кошки"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "bigcats-lion-roar",
+      "file": "sounds/bigcats/lion-roar.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Lion Roar",
+        "en-US": "Lion Roar",
+        "ar-EG": "زئير الأسد",
+        "de-DE": "Löwengebrüll",
+        "es-ES": "Rugido de león",
+        "fil-PH": "Atungal ng Leon",
+        "fr-FR": "Rugissement de lion",
+        "hi-IN": "शेर की दहाड़",
+        "id-ID": "Raungan Singa",
+        "pt-BR": "Rugido de leão",
+        "ru-RU": "Рёв льва"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Bidone",
+      "source_url": "https://freesound.org/people/Bidone/sounds/69570/"
+    },
+    {
+      "id": "bigcats-tiger-roar",
+      "file": "sounds/bigcats/tiger-roar.mp3",
+      "duration_ms": 899,
+      "titles": {
+        "en": "Tiger Roar",
+        "en-US": "Tiger Roar",
+        "ar-EG": "زئير النمر",
+        "de-DE": "Tigergebrüll",
+        "es-ES": "Rugido de tigre",
+        "fil-PH": "Atungal ng Tigre",
+        "fr-FR": "Rugissement de tigre",
+        "hi-IN": "बाघ की दहाड़",
+        "id-ID": "Raungan Harimau",
+        "pt-BR": "Rugido de tigre",
+        "ru-RU": "Рёв тигра"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "eZZin",
+      "source_url": "https://freesound.org/people/eZZin/sounds/811790/"
+    },
+    {
+      "id": "bigcats-lion-call",
+      "file": "sounds/bigcats/lion-call.mp3",
+      "duration_ms": 6000,
+      "titles": {
+        "en": "Lion Call",
+        "en-US": "Lion Call",
+        "ar-EG": "نداء الأسد",
+        "de-DE": "Löwenruf",
+        "es-ES": "Llamada de león",
+        "fil-PH": "Tawag ng Leon",
+        "fr-FR": "Appel de lion",
+        "hi-IN": "शेर की पुकार",
+        "id-ID": "Panggilan Singa",
+        "pt-BR": "Chamado de leão",
+        "ru-RU": "Зов льва"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "geoffvt",
+      "source_url": "https://freesound.org/people/geoffvt/sounds/838526/"
+    },
+    {
+      "id": "bigcats-tiger-snarl",
+      "file": "sounds/bigcats/tiger-snarl.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Tiger Snarl",
+        "en-US": "Tiger Snarl",
+        "ar-EG": "تكشيرة النمر",
+        "de-DE": "Tigerknurren",
+        "es-ES": "Gruñido de tigre",
+        "fil-PH": "Angil ng Tigre",
+        "fr-FR": "Grondement de tigre",
+        "hi-IN": "बाघ की गुर्राहट",
+        "id-ID": "Geraman Harimau",
+        "pt-BR": "Rosnado de tigre",
+        "ru-RU": "Рычание тигра"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "schots",
+      "source_url": "https://freesound.org/people/schots/sounds/439280/"
+    },
+    {
+      "id": "bigcats-lion-growl",
+      "file": "sounds/bigcats/lion-growl.mp3",
+      "duration_ms": 7000,
+      "titles": {
+        "en": "Lion Growl",
+        "en-US": "Lion Growl",
+        "ar-EG": "زمجرة الأسد",
+        "de-DE": "Löwenknurren",
+        "es-ES": "Gruñido de león",
+        "fil-PH": "Angil ng Leon",
+        "fr-FR": "Grognement de lion",
+        "hi-IN": "शेर की गुर्राहट",
+        "id-ID": "Geraman Singa",
+        "pt-BR": "Rosnado de leão",
+        "ru-RU": "Рычание льва"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "GJ55GB",
+      "source_url": "https://freesound.org/people/GJ55GB/sounds/488348/"
+    },
+    {
+      "id": "bigcats-cougar-growl",
+      "file": "sounds/bigcats/cougar-growl.mp3",
+      "duration_ms": 1783,
+      "titles": {
+        "en": "Cougar Growl",
+        "en-US": "Cougar Growl",
+        "ar-EG": "زمجرة الكوغر",
+        "de-DE": "Pumaknurren",
+        "es-ES": "Gruñido de puma",
+        "fil-PH": "Angil ng Kugar",
+        "fr-FR": "Grognement de couguar",
+        "hi-IN": "कूगर की गुर्राहट",
+        "id-ID": "Geraman Kuguar",
+        "pt-BR": "Rosnado de puma",
+        "ru-RU": "Рычание пумы"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "redaxoid",
+      "source_url": "https://freesound.org/people/redaxoid/sounds/881060/"
+    },
+    {
+      "id": "bigcats-lion-bellow",
+      "file": "sounds/bigcats/lion-bellow.mp3",
+      "duration_ms": 7844,
+      "titles": {
+        "en": "Lion Bellow",
+        "en-US": "Lion Bellow",
+        "ar-EG": "هدير الأسد",
+        "de-DE": "Löwengrollen",
+        "es-ES": "Bramido de león",
+        "fil-PH": "Hiyaw ng Leon",
+        "fr-FR": "Grondement de lion",
+        "hi-IN": "शेर की गरज",
+        "id-ID": "Gemuruh Singa",
+        "pt-BR": "Bramido de leão",
+        "ru-RU": "Рык льва"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Bidone",
+      "source_url": "https://freesound.org/people/Bidone/sounds/69572/"
+    },
+    {
+      "id": "bigcats-tiger-cry",
+      "file": "sounds/bigcats/tiger-cry.mp3",
+      "duration_ms": 1215,
+      "titles": {
+        "en": "Tiger Cry",
+        "en-US": "Tiger Cry",
+        "ar-EG": "صرخة النمر",
+        "de-DE": "Tigerschrei",
+        "es-ES": "Grito de tigre",
+        "fil-PH": "Sigaw ng Tigre",
+        "fr-FR": "Cri de tigre",
+        "hi-IN": "बाघ की चीख",
+        "id-ID": "Teriakan Harimau",
+        "pt-BR": "Grito de tigre",
+        "ru-RU": "Крик тигра"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Bidone",
+      "source_url": "https://freesound.org/people/Bidone/sounds/67357/"
+    },
+    {
+      "id": "bigcats-zoo-tiger",
+      "file": "sounds/bigcats/zoo-tiger.mp3",
+      "duration_ms": 2500,
+      "titles": {
+        "en": "Zoo Tiger",
+        "en-US": "Zoo Tiger",
+        "ar-EG": "نمر حديقة الحيوان",
+        "de-DE": "Zoo-Tiger",
+        "es-ES": "Tigre del zoo",
+        "fil-PH": "Tigre sa Zoo",
+        "fr-FR": "Tigre du zoo",
+        "hi-IN": "चिड़ियाघर का बाघ",
+        "id-ID": "Harimau Kebun Binatang",
+        "pt-BR": "Tigre do zoológico",
+        "ru-RU": "Тигр в зоопарке"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "lauramellis",
+      "source_url": "https://freesound.org/people/lauramellis/sounds/263115/"
+    },
+    {
+      "id": "bigcats-tiger-zoo-roar",
+      "file": "sounds/bigcats/tiger-zoo-roar.mp3",
+      "duration_ms": 10000,
+      "titles": {
+        "en": "Tiger Roars",
+        "en-US": "Tiger Roars",
+        "ar-EG": "زئيرات النمر",
+        "de-DE": "Tigerbrüllen",
+        "es-ES": "Rugidos de tigre",
+        "fil-PH": "Mga Atungal ng Tigre",
+        "fr-FR": "Rugissements de tigre",
+        "hi-IN": "बाघ की दहाड़ें",
+        "id-ID": "Raungan Berulang",
+        "pt-BR": "Rugidos de tigre",
+        "ru-RU": "Рёвы тигра"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC-BY-4.0",
+      "author": "jeremywen",
+      "source_url": "https://freesound.org/people/jeremywen/sounds/347258/"
+    },
+    {
+      "id": "bigcats-leopard-cough",
+      "file": "sounds/bigcats/leopard-cough.mp3",
+      "duration_ms": 405,
+      "titles": {
+        "en": "Leopard Cough",
+        "en-US": "Leopard Cough",
+        "ar-EG": "سعلة الفهد",
+        "de-DE": "Leopardenhusten",
+        "es-ES": "Tos de leopardo",
+        "fil-PH": "Ubo ng Leopardo",
+        "fr-FR": "Toux de léopard",
+        "hi-IN": "तेंदुए की खाँसी",
+        "id-ID": "Batuk Macan Tutul",
+        "pt-BR": "Tosse de leopardo",
+        "ru-RU": "Кашель леопарда"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC-BY-3.0",
+      "author": "drobiumdesign",
+      "source_url": "https://freesound.org/people/drobiumdesign/sounds/346402/"
+    },
+    {
+      "id": "bigcats-lynx-huff",
+      "file": "sounds/bigcats/lynx-huff.mp3",
+      "duration_ms": 1750,
+      "titles": {
+        "en": "Lynx Huff",
+        "en-US": "Lynx Huff",
+        "ar-EG": "نفخة الوشق",
+        "de-DE": "Luchs-Schnauben",
+        "es-ES": "Resoplido de lince",
+        "fil-PH": "Singhal ng Lynx",
+        "fr-FR": "Souffle de lynx",
+        "hi-IN": "लिंक्स की फुफकार",
+        "id-ID": "Dengusan Lynx",
+        "pt-BR": "Bufo de lince",
+        "ru-RU": "Фырканье рыси"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "TheKingOfGeeks360",
+      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/844316/"
+    },
+    {
+      "id": "bigcats-serval-hiss",
+      "file": "sounds/bigcats/serval-hiss.mp3",
+      "duration_ms": 1132,
+      "titles": {
+        "en": "Serval Hiss",
+        "en-US": "Serval Hiss",
+        "ar-EG": "فحيح السرفال",
+        "de-DE": "Serval-Zischen",
+        "es-ES": "Siseo de serval",
+        "fil-PH": "Sitsit ng Serval",
+        "fr-FR": "Sifflement de serval",
+        "hi-IN": "सर्वल की फुफकार",
+        "id-ID": "Desisan Serval",
+        "pt-BR": "Chiado de serval",
+        "ru-RU": "Шипение сервала"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "TheKingOfGeeks360",
+      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/867552/"
+    },
+    {
+      "id": "bigcats-caracal-kitten-1",
+      "file": "sounds/bigcats/caracal-kitten-1.mp3",
+      "duration_ms": 649,
+      "titles": {
+        "en": "Caracal Kitten 1",
+        "en-US": "Caracal Kitten 1",
+        "ar-EG": "قطة كراكال صغيرة 1",
+        "de-DE": "Karakal-Junges 1",
+        "es-ES": "Cachorro de caracal 1",
+        "fil-PH": "Kuting na Caracal 1",
+        "fr-FR": "Chaton caracal 1",
+        "hi-IN": "कैराकल बच्चा 1",
+        "id-ID": "Anak Karakal 1",
+        "pt-BR": "Filhote de caracal 1",
+        "ru-RU": "Детёныш каракала 1"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "druulian",
+      "source_url": "https://freesound.org/people/druulian/sounds/647635/"
+    },
+    {
+      "id": "bigcats-caracal-kitten-2",
+      "file": "sounds/bigcats/caracal-kitten-2.mp3",
+      "duration_ms": 765,
+      "titles": {
+        "en": "Caracal Kitten 2",
+        "en-US": "Caracal Kitten 2",
+        "ar-EG": "قطة كراكال صغيرة 2",
+        "de-DE": "Karakal-Junges 2",
+        "es-ES": "Cachorro de caracal 2",
+        "fil-PH": "Kuting na Caracal 2",
+        "fr-FR": "Chaton caracal 2",
+        "hi-IN": "कैराकल बच्चा 2",
+        "id-ID": "Anak Karakal 2",
+        "pt-BR": "Filhote de caracal 2",
+        "ru-RU": "Детёныш каракала 2"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "druulian",
+      "source_url": "https://freesound.org/people/druulian/sounds/647634/"
+    },
+    {
+      "id": "bigcats-caracal-kitten-3",
+      "file": "sounds/bigcats/caracal-kitten-3.mp3",
+      "duration_ms": 580,
+      "titles": {
+        "en": "Caracal Kitten 3",
+        "en-US": "Caracal Kitten 3",
+        "ar-EG": "قطة كراكال صغيرة 3",
+        "de-DE": "Karakal-Junges 3",
+        "es-ES": "Cachorro de caracal 3",
+        "fil-PH": "Kuting na Caracal 3",
+        "fr-FR": "Chaton caracal 3",
+        "hi-IN": "कैराकल बच्चा 3",
+        "id-ID": "Anak Karakal 3",
+        "pt-BR": "Filhote de caracal 3",
+        "ru-RU": "Детёныш каракала 3"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "druulian",
+      "source_url": "https://freesound.org/people/druulian/sounds/647633/"
+    },
+    {
+      "id": "bigcats-caracal-kitten-4",
+      "file": "sounds/bigcats/caracal-kitten-4.mp3",
+      "duration_ms": 985,
+      "titles": {
+        "en": "Caracal Kitten 4",
+        "en-US": "Caracal Kitten 4",
+        "ar-EG": "قطة كراكال صغيرة 4",
+        "de-DE": "Karakal-Junges 4",
+        "es-ES": "Cachorro de caracal 4",
+        "fil-PH": "Kuting na Caracal 4",
+        "fr-FR": "Chaton caracal 4",
+        "hi-IN": "कैराकल बच्चा 4",
+        "id-ID": "Anak Karakal 4",
+        "pt-BR": "Filhote de caracal 4",
+        "ru-RU": "Детёныш каракала 4"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "druulian",
+      "source_url": "https://freesound.org/people/druulian/sounds/647639/"
+    },
+    {
+      "id": "bigcats-caracal-kitten-5",
+      "file": "sounds/bigcats/caracal-kitten-5.mp3",
+      "duration_ms": 480,
+      "titles": {
+        "en": "Caracal Kitten 5",
+        "en-US": "Caracal Kitten 5",
+        "ar-EG": "قطة كراكال صغيرة 5",
+        "de-DE": "Karakal-Junges 5",
+        "es-ES": "Cachorro de caracal 5",
+        "fil-PH": "Kuting na Caracal 5",
+        "fr-FR": "Chaton caracal 5",
+        "hi-IN": "कैराकल बच्चा 5",
+        "id-ID": "Anak Karakal 5",
+        "pt-BR": "Filhote de caracal 5",
+        "ru-RU": "Детёныш каракала 5"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "druulian",
+      "source_url": "https://freesound.org/people/druulian/sounds/647638/"
+    }
+  ]
 }

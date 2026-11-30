@@ -17,5 +17,156 @@
     "pt-BR": "Mamãe e filhotes",
     "ru-RU": "Мама и котята"
   },
-  "sounds": []
+  "sounds": [
+    {
+      "id": "mama-calling-mom",
+      "file": "sounds/mama/calling-mom.mp3",
+      "duration_ms": 9787,
+      "titles": {
+        "en": "Calling Mom",
+        "en-US": "Calling Mom",
+        "ar-EG": "نداء الأم",
+        "de-DE": "Ruf nach Mama",
+        "es-ES": "Llamando a mamá",
+        "fil-PH": "Tawag kay Nanay",
+        "fr-FR": "Appel à maman",
+        "hi-IN": "मां को पुकारना",
+        "id-ID": "Memanggil Induk",
+        "pt-BR": "Chamando a mãe",
+        "ru-RU": "Зов мамы"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Tompalompa",
+      "source_url": "https://freesound.org/people/Tompalompa/sounds/475913/"
+    },
+    {
+      "id": "mama-nursing-purr",
+      "file": "sounds/mama/nursing-purr.mp3",
+      "duration_ms": 14000,
+      "titles": {
+        "en": "Nursing Purr",
+        "en-US": "Nursing Purr",
+        "ar-EG": "خرخرة الإرضاع",
+        "de-DE": "Stillschnurren",
+        "es-ES": "Ronroneo lactante",
+        "fil-PH": "Ungol ng Pagpapasuso",
+        "fr-FR": "Ronron d'allaitement",
+        "hi-IN": "दूध पिलाते घुरघुर",
+        "id-ID": "Dengkur Menyusui",
+        "pt-BR": "Ronronar amamentando",
+        "ru-RU": "Мурлыканье кормления"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "sounds_from_palestine",
+      "source_url": "https://freesound.org/people/sounds_from_palestine/sounds/811900/"
+    },
+    {
+      "id": "mama-feeding-purr",
+      "file": "sounds/mama/feeding-purr.mp3",
+      "duration_ms": 19852,
+      "titles": {
+        "en": "Feeding Purr",
+        "en-US": "Feeding Purr",
+        "ar-EG": "خرخرة الإطعام",
+        "de-DE": "Fütterschnurren",
+        "es-ES": "Ronroneo al alimentar",
+        "fil-PH": "Ungol sa Pagpapakain",
+        "fr-FR": "Ronron nourricier",
+        "hi-IN": "खिलाते समय घुरघुर",
+        "id-ID": "Dengkur Memberi Makan",
+        "pt-BR": "Ronronar alimentando",
+        "ru-RU": "Мурлыканье при кормлении"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "barkenov",
+      "source_url": "https://freesound.org/people/barkenov/sounds/440698/"
+    },
+    {
+      "id": "mama-kitten-chorus",
+      "file": "sounds/mama/kitten-chorus.mp3",
+      "duration_ms": 1162,
+      "titles": {
+        "en": "Kitten Chorus",
+        "en-US": "Kitten Chorus",
+        "ar-EG": "جوقة القطط الصغيرة",
+        "de-DE": "Kätzchenchor",
+        "es-ES": "Coro de gatitos",
+        "fil-PH": "Koro ng mga Kuting",
+        "fr-FR": "Chœur de chatons",
+        "hi-IN": "बिल्ली के बच्चों का कोरस",
+        "id-ID": "Paduan Anak Kucing",
+        "pt-BR": "Coro de gatinhos",
+        "ru-RU": "Хор котят"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Rehanjo",
+      "source_url": "https://freesound.org/people/Rehanjo/sounds/593604/"
+    },
+    {
+      "id": "mama-kitten-squeaks",
+      "file": "sounds/mama/kitten-squeaks.mp3",
+      "duration_ms": 9052,
+      "titles": {
+        "en": "Kitten Squeaks",
+        "en-US": "Kitten Squeaks",
+        "ar-EG": "صرير القطط الصغيرة",
+        "de-DE": "Kätzchenquieken",
+        "es-ES": "Chillidos de gatitos",
+        "fil-PH": "Tili ng mga Kuting",
+        "fr-FR": "Couinements de chatons",
+        "hi-IN": "बिल्ली के बच्चों की चीं-चीं",
+        "id-ID": "Cicit Anak Kucing",
+        "pt-BR": "Chiados de gatinhos",
+        "ru-RU": "Писк котят"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "videog",
+      "source_url": "https://freesound.org/people/videog/sounds/149191/"
+    },
+    {
+      "id": "mama-mother-purr",
+      "file": "sounds/mama/mother-purr.mp3",
+      "duration_ms": 1137,
+      "titles": {
+        "en": "Mother Purr",
+        "en-US": "Mother Purr",
+        "ar-EG": "خرخرة الأم",
+        "de-DE": "Mutterschnurren",
+        "es-ES": "Ronroneo de mamá",
+        "fil-PH": "Ungol ng Ina",
+        "fr-FR": "Ronron de maman",
+        "hi-IN": "मां की घुरघुर",
+        "id-ID": "Dengkur Induk",
+        "pt-BR": "Ronronar da mãe",
+        "ru-RU": "Мурлыканье мамы"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "SieuAmThanh",
+      "source_url": "https://freesound.org/people/SieuAmThanh/sounds/400574/"
+    }
+  ]
 }
