@@ -5,6 +5,101 @@
       "id": "f001",
       "url": "https://en.wikipedia.org/wiki/Cat",
       "note": "Says a group of cats can be referred to as a clowder, a glaring, or a colony."
+    },
+    {
+      "id": "f002",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-vision-problems-host-possible-causes",
+      "note": "Cornell: the tapetum lucidum reflects light not absorbed by the retina; a cat's light sensitivity is thought to be about six times a human's."
+    },
+    {
+      "id": "f003",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: a cat's pupil expands up to 300-fold in the dark, while human pupils grow only 15 times bigger."
+    },
+    {
+      "id": "f004",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: cat eyesight is blurrier than ours; what cats can see from 20 feet away, we can see at 100 feet."
+    },
+    {
+      "id": "f005",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-vision-problems-host-possible-causes",
+      "note": "Cornell: the third eyelid (nictitating membrane, the haw) is a thin pale membrane at the inner corner of the eye and helps keep the eyeball surface moist."
+    },
+    {
+      "id": "f006",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: cats' peripheral vision is also better than ours."
+    },
+    {
+      "id": "f007",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: cats are thought to see the world less vibrantly and in fewer hues than humans."
+    },
+    {
+      "id": "f008",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: ears rotate 180 degrees and let a cat locate a sound to within several inches, from up to three feet away, in six-hundredths of a second."
+    },
+    {
+      "id": "f009",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: cats' ultrasonic hearing is far superior to humans and even dogs."
+    },
+    {
+      "id": "f010",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: experts believe a cat's sense of smell is about 14 times better than ours."
+    },
+    {
+      "id": "f011",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: cats have up to 200 million specialized cells that detect smells, compared with about five million in people."
+    },
+    {
+      "id": "f012",
+      "url": "https://www.nationalgeographic.com/animals/article/what-its-like-to-be-a-cat",
+      "note": "National Geographic: smell, unlike the other senses, is fully developed straight out of the womb; newborn kittens use it to find their mother."
+    },
+    {
+      "id": "f013",
+      "url": "https://icatcare.org/articles/why-do-cats",
+      "note": "International Cat Care: the flehmen response draws air over the Jacobson's organ, located in the roof of the mouth behind the front teeth."
+    },
+    {
+      "id": "f014",
+      "url": "https://www.scientificamerican.com/article/strange-but-true-cats-cannot-taste-sweets/",
+      "note": "Scientific American: cats lack the ability to taste sweetness (Tas1r2 gene is a pseudogene); the loss affects lions, tigers and British longhairs."
+    },
+    {
+      "id": "f015",
+      "url": "https://icatcare.org/articles/why-do-cats",
+      "note": "International Cat Care: cats can taste sourness, saltiness, bitterness and umami."
+    },
+    {
+      "id": "f016",
+      "url": "https://icatcare.org/articles/why-do-cats",
+      "note": "International Cat Care: the tongue is covered in backward-facing, hook-shaped barbs that comb out loose fur and debris."
+    },
+    {
+      "id": "f017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077",
+      "note": "Georgia Tech PNAS study (PMC): cat papillae are scoop-shaped with a hollow cavity at the tip that wicks saliva, which is carried deep into the fur."
+    },
+    {
+      "id": "f018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298077",
+      "note": "PNAS study (PMC): six species were examined (domestic cat, bobcat, cougar, snow leopard, tiger, lion), all with hollow, backward-facing keratin spines."
+    },
+    {
+      "id": "f019",
+      "url": "https://news.mit.edu/2010/cat-lapping-1112",
+      "note": "MIT News: the smooth tip of the tongue barely touches the liquid, a column of liquid forms and the cat closes its mouth on it; domestic cats average about four laps per second."
+    },
+    {
+      "id": "f020",
+      "url": "https://news.mit.edu/2010/cat-lapping-1112",
+      "note": "MIT News: because their tongues are larger, big cats such as tigers lap more slowly to achieve the same balance of gravity and inertia."
     }
   ]
 }
