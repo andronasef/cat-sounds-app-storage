@@ -200,6 +200,106 @@
       "id": "f040",
       "title": "May glandula ng amoy sa mukha ang pusa",
       "body": "May mga glandula ng amoy ang pusa sa mukha, katawan at buntot. Ginagamit nila ang mga ito para markahan ang mga bagay at ang kasapi ng kanilang grupo."
+    },
+    {
+      "id": "f041",
+      "title": "Kilala ng pusa ang pangalan nila",
+      "body": "Natutukoy ng alagang pusa ang kanilang pangalan mula sa mga salitang magkatunog kung madalas itong gamitin ng may-ari. Sa pag-aaral sa 77 pusa, ginalaw nila ang tenga o ulo nang marinig ito."
+    },
+    {
+      "id": "f042",
+      "title": "Kilala ng pusa ang pangalan kahit sa estranghero",
+      "body": "Sa pag-aaral sa Japan, tumugon ang mga pusa sa sarili nilang pangalan kahit estranghero ang bumigkas. Hindi sila tumugon sa ibang salitang magkatunog."
+    },
+    {
+      "id": "f043",
+      "title": "Kilala ng pusa ang boses ng may-ari",
+      "body": "Natuklasan ng isang pag-aaral sa Japan na naiiba ng pusa ang boses ng may-ari sa boses ng estranghero. Kadalasan, ginagalaw nila ang ulo at tenga, hindi ngumingiyaw o gumagalaw ang buntot."
+    },
+    {
+      "id": "f044",
+      "title": "Pagbati ang mabagal na pagkurap",
+      "body": "Sa isang pag-aaral, mas madalas na dahan-dahang kumurap ang mga pusa sa taong dahan-dahang kumurap sa kanila. Ayon sa mga siyentipiko, magandang paraan ito ng pakikipag-usap sa pusa."
+    },
+    {
+      "id": "f045",
+      "title": "Lumalapit ang pusa pagkatapos ng mabagal na kurap",
+      "body": "Sa isang eksperimento, mas gusto ng mga pusa na lumapit sa estrangherong dahan-dahang kumurap sa kanila kaysa sa may walang ekspresyong mukha."
+    },
+    {
+      "id": "f046",
+      "title": "Pagbati ang buntot na nakatayo",
+      "body": "Ang pusang lumalapit na nakatayo nang tuwid ang buntot, kasinghalang sa lupa, ay nagpapakita ng magiliw na hangarin."
+    },
+    {
+      "id": "f047",
+      "title": "Humahalukay ang kuting para dumaloy ang gatas",
+      "body": "Tinutulak ng mga kuting ng kanilang paa ang tiyan ng ina para dumaloy ang gatas. May mga pusang nagpapatuloy nito hanggang paglaki."
+    },
+    {
+      "id": "f048",
+      "title": "Kumakatal ang bibig ng pusa sa ibon",
+      "body": "Madalas gumawa ang pusa ng tunog na parang kumakatal kapag may tinitingnang ibong hindi maabot. Maaaring pagkainis, pananabik sa huli, o paggaya sa tunog ng biktima."
+    },
+    {
+      "id": "f049",
+      "title": "Umuungol ang inang pusa para sabihing ligtas",
+      "body": "Umuungol ang inang pusa para sabihin sa mga kuting na ligtas ang lahat. Umuungol din ang mga kuting habang dumedede."
+    },
+    {
+      "id": "f050",
+      "title": "Umuungol ang pusa para bumati",
+      "body": "Madalas umungol ang mga pusang nasa hustong gulang bilang pagbati, gaya ng habang nagdidilaan sila. Nangyayari ang pag-ungol sa maraming iba't ibang sitwasyon."
+    },
+    {
+      "id": "f051",
+      "title": "Para sa tao ang karamihan ng ngiyaw",
+      "body": "Bihirang magngiyawan ang mga pusang nasa hustong gulang. Ang pagngiyaw ay kadalasang para sa mga tao."
+    },
+    {
+      "id": "f052",
+      "title": "Para sa pusa, tagapag-alaga ka",
+      "body": "Ayon sa mga siyentipiko, kapag ngumingiyaw ang pusa sa tao, maaaring itinuturing nito ang tao na tagapag-alaga, gaya ng kuting sa kanyang ina."
+    },
+    {
+      "id": "f053",
+      "title": "Pagbati ang pagkiskis sa binti",
+      "body": "Kapag kumikiskis sa binti mo ang pusa, binabati ka niya gaya ng pagbati sa ibang pusa sa kanyang grupo."
+    },
+    {
+      "id": "f054",
+      "title": "Mahinang ungol ang usapan ng pusa",
+      "body": "Gumagamit ang pusa ng mahihinang tunog na sarado ang bibig para bumati, humingi ng atensyon, tumugon at magpakita ng pagsang-ayon."
+    },
+    {
+      "id": "f055",
+      "title": "Nag-iiwan ng amoy ang pagkalmot",
+      "body": "May mga glandula ng amoy ang pusa sa paa at sa pagitan ng mga daliri. Kaya ang pagkalmot ay nag-iiwan ng amoy at markang nakikita."
+    },
+    {
+      "id": "f056",
+      "title": "Natutulog ang pusa nang mga 40% ng araw",
+      "body": "Ayon sa isang manwal ng beterinaryo, natutulog ang pusa nang mga 40% ng araw, nagpapahinga nang 22%, at naglilinis ng sarili nang mga 15% ng araw."
+    },
+    {
+      "id": "f057",
+      "title": "Pinakaaktibo ang pusa sa umaga at takipsilim",
+      "body": "Crepuscular ang pusa, ibig sabihin pinakaaktibo ito sa paligid ng bukang-liwayway at takipsilim."
+    },
+    {
+      "id": "f058",
+      "title": "Mag-isang manghuli ang karamihan ng pusa",
+      "body": "Maaaring palakaibigan ang mga pusa, pero karamihan sa kanila ay nangangaso nang mag-isa."
+    },
+    {
+      "id": "f059",
+      "title": "Naglalaro ng laruan ang kuting sa 6-8 linggo",
+      "body": "Nagsisimula ang paglalaro ng mga bagay kapag mga 6 hanggang 8 linggo na ang kuting, at pinakamarami sa mga 18 linggo. Ginagaya nito ang mga hakbang ng pangangaso."
+    },
+    {
+      "id": "f060",
+      "title": "Naglalaro ng habulan ang kuting sa 4 na linggo",
+      "body": "Nagsisimula ang paglalaro kasama ang iba, tulad ng habulan at laro-laro na away, kapag mga 4 na linggo na ang kuting, at pinakamarami sa mga 6 hanggang 9 na linggo."
     }
   ]
 }
