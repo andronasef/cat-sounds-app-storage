@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Eine Katzengruppe heißt „Clowder“",
+      "body": "Viele Katzen zusammen nennt man im Englischen „Clowder“. Ein anderer Name für eine Katzengruppe ist „Glaring“."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "f001",
+      "url": "https://en.wikipedia.org/wiki/Cat",
+      "note": "Says a group of cats can be referred to as a clowder, a glaring, or a colony."
+    }
+  ]
+}

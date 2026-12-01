@@ -50,6 +50,20 @@ expected label, no human face, no people label, no text, at least 400 px) and mu
 Review loop: `auto`, then `sheet`, look at every cell, `drop` the bad ones, `auto --only` again (or `search` + `pick`),
 repeat until the sheet is clean, then `build_catalog.py --check`.
 
+## Facts
+
+Fun Fact tab content: `facts/<locale>.json` for the 10 locales, each `{"version": 1, "facts": [{"id": "f001", "title": "...", "body": "..."}]}`,
+written canonically (`json.dumps(obj, ensure_ascii=False, indent=2) + "\n"`). Every locale has the same ids in the same order.
+Facts are append-only: never reorder, edit an id or delete one, because the app's day number picks `facts[(day-1) % N]`.
+`facts/sources.json` holds one `{id, url, note}` per fact (https only); it is never bundled in the app.
+Limits: en-US title 45 / body 200 chars, other locales 60 / 260; no `<` or `http` in text.
+
+```sh
+python3 -I tools/build_facts.py --check     # validate
+python3 -I tools/build_facts.py --selftest
+python3 -I tools/build_facts.py --format    # rewrite files canonically
+```
+
 ## Rebuild
 
 ```sh

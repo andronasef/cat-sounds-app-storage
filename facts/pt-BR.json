@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Um grupo de gatos é um \"clowder\"",
+      "body": "Vários gatos juntos podem ser chamados de \"clowder\" em inglês. Outro nome para um grupo de gatos é \"glaring\"."
+    }
+  ]
+}

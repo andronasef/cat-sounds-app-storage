@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "A group of cats is a clowder",
+      "body": "Lots of cats together can be called a clowder. Another name for a group of cats is a glaring."
+    }
+  ]
+}

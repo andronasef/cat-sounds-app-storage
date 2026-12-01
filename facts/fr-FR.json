@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Un groupe de chats est un « clowder »",
+      "body": "En anglais, plusieurs chats réunis forment un « clowder ». Un autre nom pour un groupe de chats est un « glaring »."
+    }
+  ]
+}
