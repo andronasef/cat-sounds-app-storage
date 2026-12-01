@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LOCALES = ["en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN", "id-ID", "pt-BR", "ru-RU"]
-MIN_FACTS = 1  # plan 04-05 raises this to 120
+MIN_FACTS = 120
 MAX_BYTES = 262144
 ID = re.compile(r"^f\d{3}$")
 
@@ -140,12 +140,12 @@ def selftest():
             errs = validate(r)
             assert any(needle in e for e in errs), f"{what}: expected {needle!r}, got {errs}"
 
-    with tempfile.TemporaryDirectory() as d:
-        mk(Path(d))
-        assert validate(Path(d)) == [], validate(Path(d))
     global MIN_FACTS
     saved = MIN_FACTS
     MIN_FACTS = 1
+    with tempfile.TemporaryDirectory() as d:
+        mk(Path(d))
+        assert validate(Path(d)) == [], validate(Path(d))
     expect("missing locale", None, "de-DE.json: missing", after=lambda r: (r / "facts/de-DE.json").unlink())
     expect("reordered", lambda d: d["fr-FR"]["facts"].reverse(), "expected id")
     expect("count", lambda d: d["fr-FR"]["facts"].pop(), "differ from en-US")
@@ -161,8 +161,8 @@ def selftest():
     expect("extra source", lambda d: d["sources"]["sources"].append({"id": "f009", "url": "https://x", "note": "n"}), "sources.json: ids")
     expect("non canonical", None, "not canonical",
            after=lambda r: (r / "facts/en-US.json").write_text(json.dumps(json.loads((r / "facts/en-US.json").read_text())), encoding="utf-8"))
-    MIN_FACTS = 3
-    expect("too few", None, "need at least 3")
+    MIN_FACTS = saved
+    expect("too few", None, f"need at least {saved}", n=saved - 1)
     MIN_FACTS = saved
     print("selftest ok")
     return 0
