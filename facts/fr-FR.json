@@ -100,6 +100,106 @@
       "id": "f020",
       "title": "Les tigres lapent plus lentement que les chats",
       "body": "Comme leur langue est plus grande, les tigres et les autres grands félins lapent plus lentement que les chats domestiques."
+    },
+    {
+      "id": "f021",
+      "title": "Les moustaches sont sensibles comme un bout de doigt",
+      "body": "Chaque moustache pousse dans un follicule riche en nerfs, ce qui la rend aussi sensible que le bout d'un doigt humain. Elle détecte même les petits mouvements de l'air."
+    },
+    {
+      "id": "f022",
+      "title": "Les chats ont des moustaches sur les pattes",
+      "body": "En plus des joues, les chats ont des moustaches au-dessus des yeux et à l'arrière des pattes avant."
+    },
+    {
+      "id": "f023",
+      "title": "Les moustaches disent au chat quand cligner",
+      "body": "Les moustaches du chat détectent les saletés qui approchent de son visage. Cela déclenche le clignement."
+    },
+    {
+      "id": "f024",
+      "title": "La plupart des chats ont 18 doigts",
+      "body": "Un chat typique a cinq doigts à chaque patte avant et quatre à chaque patte arrière, soit 18 doigts en tout."
+    },
+    {
+      "id": "f025",
+      "title": "Certains chats ont des doigts en plus",
+      "body": "Les chats avec des doigts en plus sont dits polydactyles. Ils ont un ou plusieurs doigts de plus que les 18 habituels."
+    },
+    {
+      "id": "f026",
+      "title": "Les coussinets sont pleins de nerfs",
+      "body": "Les coussinets du chat sont remplis de terminaisons nerveuses. Ils peuvent capter les vibrations, comme des pas."
+    },
+    {
+      "id": "f027",
+      "title": "Les coussinets sont des amortisseurs",
+      "body": "Les coussinets du chat aident à absorber le choc quand il saute vers le bas."
+    },
+    {
+      "id": "f028",
+      "title": "Griffer retire la couche externe de la griffe",
+      "body": "Quand un chat se griffe, il enlève l'enveloppe externe de ses griffes. Une nouvelle surface bien pointue apparaît dessous."
+    },
+    {
+      "id": "f029",
+      "title": "Les chats ont de minuscules clavicules",
+      "body": "Les clavicules du chat sont très petites et ne sont attachées qu'à des muscles, pas à des os. Cela l'aide à se faufiler dans les endroits étroits."
+    },
+    {
+      "id": "f030",
+      "title": "La colonne du chat a des disques amortisseurs",
+      "body": "Des disques amortisseurs entre les vertèbres donnent au corps du chat une souplesse et une vitesse exceptionnelles."
+    },
+    {
+      "id": "f031",
+      "title": "Le chat tourne d'abord l'avant du corps",
+      "body": "Dans une étude, des chats en chute tournaient d'abord l'avant du corps, puis l'arrière un instant après. Une colonne supérieure souple aide, mais les scientifiques débattent encore des détails."
+    },
+    {
+      "id": "f032",
+      "title": "La queue du chat aide à l'équilibre",
+      "body": "Les chats utilisent leur queue pour garder l'équilibre quand ils se déplacent."
+    },
+    {
+      "id": "f033",
+      "title": "Le chat domestique court jusqu'à 48 km/h",
+      "body": "Sur une courte distance, un chat domestique peut courir jusqu'à environ 48 kilomètres à l'heure."
+    },
+    {
+      "id": "f034",
+      "title": "Les chats ont deux jeux de dents",
+      "body": "Les chatons ont 26 dents de lait. Les chats adultes ont 30 dents définitives, qui commencent généralement à sortir vers 4 à 7 mois."
+    },
+    {
+      "id": "f035",
+      "title": "Les chatons naissent sans dents",
+      "body": "Un chaton nouveau-né n'a pas de dents. Les premières petites incisives poussent vers trois semaines, et toutes les dents de lait sont là vers sept semaines."
+    },
+    {
+      "id": "f036",
+      "title": "Les yeux des chatons s'ouvrent bleus",
+      "body": "Les yeux d'un chaton s'ouvrent vers deux semaines et sont d'abord bleus. Vers huit semaines, ils prennent leur couleur définitive."
+    },
+    {
+      "id": "f037",
+      "title": "Les chatons siamois naissent blancs",
+      "body": "Les chatons siamois naissent blancs. Les parties plus froides du corps, comme les oreilles, la queue et les pattes, foncent en grandissant."
+    },
+    {
+      "id": "f038",
+      "title": "Les chats calico et écaille sont surtout des femelles",
+      "body": "Le gène du pelage orange se trouve sur le chromosome X. Les robes tachetées d'orange demandent en général deux chromosomes X, donc ces chats sont le plus souvent des femelles."
+    },
+    {
+      "id": "f039",
+      "title": "La plupart des chats roux sont des mâles",
+      "body": "Les mâles n'ont qu'un chromosome X, donc une copie du gène orange suffit à les rendre roux. Une femelle en a besoin de deux pour être entièrement rousse."
+    },
+    {
+      "id": "f040",
+      "title": "Les chats ont des glandes odorantes sur le visage",
+      "body": "Les chats ont des glandes odorantes sur le visage, le corps et la queue. Ils s'en servent pour marquer des objets et les membres de leur groupe."
     }
   ]
 }
